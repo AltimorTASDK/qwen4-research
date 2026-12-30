@@ -1,5 +1,9 @@
 # Why both drafts use `flat.startswith`
 
+The [line 1290 revision study](revisions.md) tests the three proposals separately with live prompt edits and compares them with other revisions.
+
+The [follow-up on line 1511](tail-check.md) traces the repetition and prefix signals at `if _` and tests which earlier identifiers influenced the choice between `SC` and `url`.
+
 **Qwen retrieved the correction and implemented only part of it.** On the second pass, the earlier code influenced the choice to repeat `flat.startswith`. The prose correction influenced a separate condition that inspected the text after an equals sign. That condition called a narrower predicate than the one proposed in the correction.
 
 The evidence comes from [the trajectory](../../transcripts/base/terminal-bench-4.1/html-js-filter/trajectory.txt) and its [saved causal replay](../../transcripts/base/terminal-bench-4.1/html-js-filter/activations/README.md). Lines are one-based. Layers, heads, residual streams, and token positions are zero-based. Both positions occur in assistant step 5.

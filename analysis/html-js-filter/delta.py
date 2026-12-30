@@ -14,14 +14,15 @@ def unit(x):
     return x*(x.square().sum(-1,keepdim=True)+1e-6).rsqrt()
 
 
-def delta(l):
+def delta(l, targets=TARGETS, spans=None, return_values=False):
+    n = max(targets)+1
     def w(k):
         return weight(f"model.language_model.layers.{l}.linear_attn."+k).float()
-    x = TRACE.read_site(f"model.layers.{l}.linear_attn.input",0,N)[0].float()
+    x = TRACE.read_site(f"model.layers.{l}.linear_attn.input",0,n)[0].float()
     a = bf(x @ w("in_proj_a.weight").T)
     beta = bf(x @ w("in_proj_b.weight").T).sigmoid()
     decay = -w("A_log").exp()*F.softplus(a+w("dt_bias"))
-    z = bf(x[TARGETS] @ w("in_proj_z.weight").T).sigmoid().view(-1,32,128)
+    z = bf(x[targets] @ w("in_proj_z.weight").T).sigmoid().view(-1,32,128)
     filt = w("conv1d.weight").view(8192,4)
     mat = w("in_proj_qkv.weight")
     # Project the trailing states. Earlier states are irrelevant once even the slowest
@@ -29,24 +30,24 @@ def delta(l):
     def first(t):
         rev = decay[:t+1].flip(0).cumsum(0).amax(1)
         return max(0,t-int((rev>-28).sum())-1)
-    start = min(map(first,TARGETS))
+    start = min(map(first,targets))
     left = max(0,start-3)
-    # Only queries at the two targets are needed.
+    # Only queries at the selected targets are needed.
     def convolve(h, startdim, enddim):
         r = bf(h @ mat[startdim:enddim].T)
         kernel = filt[startdim:enddim]
         c = sum(r[i:len(r)-3+i]*kernel[:,i] for i in range(4))
         return bf(F.silu(c))
-    q = torch.stack([convolve(x[t-3:t+1],0,2048)[0] for t in TARGETS])
+    q = torch.stack([convolve(x[t-3:t+1],0,2048)[0] for t in targets])
     q = unit(q.view(-1,16,128)).repeat_interleave(2,dim=1)/(128**.5)
     kv = convolve(F.pad(x[left:],(0,0,max(0,3-start),0)),2048,8192)
     k = unit(kv[:,:2048].reshape(-1,16,128))
     v = kv[:,2048:].reshape(-1,32,128)
     # Work backwards from each query. For a fixed set of keys, beta and decay,
     # this is the effective coefficient of each post-convolution value in S_t^T q.
-    coeff = torch.zeros((2,N,32))
+    coeff = torch.zeros((len(targets),n,32))
     d = decay.exp()
-    for j,t in enumerate(TARGETS):
+    for j,t in enumerate(targets):
         r = q[j].clone()
         for i in range(t,first(t)-1,-1):
             ki = k[i-start].view(16,1,128)
@@ -61,15 +62,19 @@ def delta(l):
         return (scaled*norm*z).flatten(-2) @ out.T
     aout = project(y)
     masked = {}
-    for name in ("987","1107","1257","1257-start","1290","1290-exception","1290-fix"):
-        a,b = SPANS[name]
+    if spans is None:
+        spans = {k:SPANS[k] for k in ("987","1107","1257","1257-start","1290","1290-exception","1290-fix")}
+    for name,(a,b) in spans.items():
         a = max(a,start)
-        if b > a:
+        if b > a and a<n:
             part = torch.einsum("bth,thd->bhd",coeff[:,a:b],v[a-start:b-start])
             masked[name] = aout-project(y-part)
         else:
             masked[name] = torch.zeros_like(aout)
-    return dict(write=aout,masked=masked,start=start,coeff=coeff)
+    result = dict(write=aout,masked=masked,start=start,coeff=coeff)
+    if return_values:
+        result.update(v=v, y=y, norm=norm, z=z, out=out)
+    return result
 
 
 def main():

@@ -33,7 +33,8 @@ def fetch(n, a, b):
             time.sleep(2 ** attempt)
 
 
-def initialize():
+def initialize(layers=None, include_head=True, routers=()):
+    layers = QSA + DELTA if layers is None else layers
     groups = []
     index = {}
     for n in [2, 3, 4]:
@@ -47,9 +48,10 @@ def initialize():
             if key != "lm_head.weight" and not key.startswith("model.language_model."):
                 continue
             layer = re.search(r"layers\.(\d+)\.", key)
-            if key != "lm_head.weight" and ".hyper_connection_mixer." not in key and not (
-                layer and int(layer[1]) in QSA+DELTA and
-                (".self_attn." in key or ".linear_attn." in key or "_hyper_connection." in key)
+            if not (include_head and key == "lm_head.weight") and ".hyper_connection_mixer." not in key and not (
+                layer and int(layer[1]) in layers and
+                (".self_attn." in key or ".linear_attn." in key or "_hyper_connection." in key or
+                 (int(layer[1]) in routers and ".mlp." in key and ".experts." not in key))
             ):
                 continue
             assert m["dtype"] == "BF16"
