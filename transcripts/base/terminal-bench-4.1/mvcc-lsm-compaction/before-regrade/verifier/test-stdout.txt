@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.6.0
+rootdir: /tests
+configfile: pyproject.toml
+plugins: anyio-4.15.1, json-ctrf-0.5.2
+collected 15 items
+
+tests/test_visibility.py 
+
+============================ no tests ran in 6.00s =============================
+! _pytest.outcomes.Exit: Worker must run as root in a Linux verifier container; run the verifier as root !

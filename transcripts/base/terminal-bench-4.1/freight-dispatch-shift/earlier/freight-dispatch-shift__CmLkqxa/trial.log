@@ -1,0 +1,35 @@
+Skipping image OS validation for harborframework/terminal-bench:freight-dispatch-shift-environment-b3850906fb566773@sha256:5c5a14a6412227a6111be00b0dc933cf0ea8540d9592980ee3c733fea245b5c3: docker inspect returned 1
+Trial freight-dispatch-shift__CmLkqxa failed: Failed to start tmux session. Error: None
+Collecting main service artifacts
+Failed to download artifact '/workspace/dispatch' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 671, in _prepare
+    await self._setup_agent()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1990, in _setup_agent
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py", line 604, in setup
+    await self._session.start()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/tmux_session.py", line 511, in start
+    raise RuntimeError(
+RuntimeError: Failed to start tmux session. Error: None
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 351, in _download_artifact
+    await source_env.service_download_dir(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1468, in service_download_dir
+    await self.download_dir(source_dir, target_dir)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1443, in download_dir
+    await self._platform.download_dir(source_dir, target_dir)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 365, in download_dir
+    await self._archive_dir(service, source_dir, archive)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 401, in _archive_dir
+    raise RuntimeError(
+RuntimeError: Engine cp failed ('/workspace/dispatch' -> archive): Error response from daemon: Could not find the file /workspace/dispatch/. in container b3f20e2005be
+

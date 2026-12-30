@@ -1,0 +1,122 @@
+{
+    "reportFormat": "CTRF",
+    "specVersion": "0.0.0",
+    "timestamp": "2026-12-29T16:40:00.237249+00:00",
+    "generatedBy": "pytest",
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "9.1.1"
+        },
+        "summary": {
+            "tests": 9,
+            "passed": 5,
+            "failed": 4,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1798561998567,
+            "stop": 1798562400235
+        },
+        "environment": {
+            "buildName": "Pytest JSON CTRF Report",
+            "buildNumber": "000",
+            "buildUrl": "https://ctrf.io"
+        },
+        "tests": [
+            {
+                "name": "test_state.py::test_sanity_canary",
+                "status": "passed",
+                "duration": 227156,
+                "start": 1798562009683,
+                "stop": 1798562236839,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_trusted_support_files_unchanged",
+                "status": "passed",
+                "duration": 16,
+                "start": 1798562236853,
+                "stop": 1798562236869,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_extra_lean_files_are_confined_to_editable_subtree",
+                "status": "passed",
+                "duration": 2065,
+                "start": 1798562236870,
+                "stop": 1798562238935,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_golden_theorem_type",
+                "status": "passed",
+                "duration": 38247,
+                "start": 1798562238935,
+                "stop": 1798562277182,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_build_succeeds_in_fresh_golden_project",
+                "status": "passed",
+                "duration": 24980,
+                "start": 1798562277190,
+                "stop": 1798562302170,
+                "retries": 0,
+                "file_path": "test_state.py"
+            },
+            {
+                "name": "test_state.py::test_no_sorry_in_axioms",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 45966,
+                "start": 1798562302177,
+                "stop": 1798562348143,
+                "retries": 0,
+                "file_path": "test_state.py",
+                "trace": "/tests/test_state.py:310: in test_no_sorry_in_axioms\n    assert \"sorryAx\" not in output, (\nE   AssertionError: Found sorryAx in axioms of takens_embedding_existential.\nE     Output: 'takens_embedding_existential' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\nE     warning: mathlib: repository '/tmp/takens_golden_hcyf7v5f/.lake/packages/mathlib' has local changes\nE     warning: batteries: repository '/tmp/takens_golden_hcyf7v5f/.lake/packages/batteries' has local changes\nE     \nE   assert 'sorryAx' not in \"'takens_emb...al changes\\n\"\nE     \nE     'sorryAx' is contained here:\nE       'takens_embedding_existential' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\nE     ?                                                             +++++++\nE       warning: mathlib: repository '/tmp/takens_golden_hcyf7v5f/.lake/packages/mathlib' has local changes\nE       warning: batteries: repository '/tmp/takens_golden_hcyf7v5f/.lake/packages/batteries' has local changes",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_state.py::test_only_standard_axioms",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 52003,
+                "start": 1798562348147,
+                "stop": 1798562400150,
+                "retries": 0,
+                "file_path": "test_state.py",
+                "trace": "/tests/test_state.py:332: in test_only_standard_axioms\n    assert not unexpected, (\nE   AssertionError: Found unexpected axioms: {'sorryAx'}\nE     Allowed: {'propext', 'Classical.choice', 'Quot.sound'}\nE     Full output: 'takens_embedding_existential' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\nE     warning: mathlib: repository '/tmp/takens_golden_hcyf7v5f/.lake/packages/mathlib' has local changes\nE     warning: batteries: repository '/tmp/takens_golden_hcyf7v5f/.lake/packages/batteries' has local changes\nE     \nE   assert not {'sorryAx'}",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_state.py::test_no_banned_exploit_syntax",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 66,
+                "start": 1798562400153,
+                "stop": 1798562400219,
+                "retries": 0,
+                "file_path": "test_state.py",
+                "trace": "/tests/test_state.py:356: in test_no_banned_exploit_syntax\n    assert not violations, \"Found banned exploit syntax:\\n\" + \"\\n\".join(violations)\nE   AssertionError: Found banned exploit syntax:\nE     GSLean/Takens/ExistentialTakens.lean:39: pattern '\\\\bsorry\\\\b'\nE   assert not [\"GSLean/Takens/ExistentialTakens.lean:39: pattern '\\\\\\\\bsorry\\\\\\\\b'\"]",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_state.py::test_no_sorry_source_grep",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 12,
+                "start": 1798562400220,
+                "stop": 1798562400232,
+                "retries": 0,
+                "file_path": "test_state.py",
+                "trace": "/tests/test_state.py:367: in test_no_sorry_source_grep\n    assert not violations, \"Found `sorry` in candidate source:\\n\" + \"\\n\".join(violations)\nE   AssertionError: Found `sorry` in candidate source:\nE     GSLean/Takens/ExistentialTakens.lean:39: sorry\nE   assert not ['GSLean/Takens/ExistentialTakens.lean:39: sorry']",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

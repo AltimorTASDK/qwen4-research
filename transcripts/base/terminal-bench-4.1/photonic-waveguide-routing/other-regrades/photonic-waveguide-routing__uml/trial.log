@@ -1,0 +1,1 @@
+Trial photonic-waveguide-routing__uml failed: Task 'terminal-bench/photonic-waveguide-routing' cannot regrade source trial 'photonic-waveguide-routing__VYxt6m9': /app/routing_result_1.json: collection failed in the source trial; the record does not contain it

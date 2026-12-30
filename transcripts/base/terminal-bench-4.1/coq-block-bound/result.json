@@ -1,0 +1,178 @@
+{
+    "schema_version": 1,
+    "id": "7b00bd1e-8835-4bae-bba9-0ecc36e5cbd8",
+    "task_name": "terminal-bench/coq-block-bound",
+    "trial_name": "coq-block-bound__uml",
+    "trial_uri": "file:///root/tb/regrade/coq-block-bound__uml",
+    "task_id": {
+        "path": "tasks/terminal-bench/coq-block-bound"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "17e58850bc2fdcb00f38773deb7dd94417c0d678b3f3e92b7dae13341eb1ac55",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/coq-block-bound",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "coq-block-bound__uml",
+        "trials_dir": "regrade",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "umlguest:Guest",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": null,
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "f146af2e-8c2a-45cf-b35f-69eec3864f52",
+            "path": "/root/tb/jobs/coq-block-bound/coq-block-bound__SmiCz4f"
+        }
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 316285,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 204402,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 316285,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 204402,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 21,
+            "api_request_times_msec": [
+                2418.3554649353027,
+                433077.6081085205,
+                104189.01491165161,
+                12394.121170043945,
+                22156.67986869812,
+                96747.33686447144,
+                6149.340867996216,
+                740401.3683795929,
+                989320.6770420074,
+                258567.3758983612,
+                111363.12508583069,
+                11108.932733535767,
+                3925425.1873493195,
+                8449.474811553955,
+                3421799.102306366,
+                2709421.7822551727,
+                234251.43957138062,
+                96414.20364379883,
+                2211194.56410408,
+                1377067.332983017
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "AgentTimeoutError",
+        "exception_message": "Agent execution timed out after 28800.0 seconds",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py\", line 1834, in run\n    await self._run_agent_loop(\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py\", line 1501, in _run_agent_loop\n    ) = await self._handle_llm_interaction(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py\", line 1379, in _handle_llm_interaction\n    llm_response = await self._query_llm(\n                   ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 232, in async_wrapped\n    return await copy(fn, *args, **kwargs)  # type: ignore[type-var]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 126, in __call__\n    do = await self.iter(retry_state=retry_state)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 171, in iter\n    result = await action(retry_state)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/_utils.py\", line 130, in inner\n    return call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/__init__.py\", line 462, in <lambda>\n    self._add_action_func(lambda rs: rs.outcome.result())\n                                     ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 130, in __call__\n    result = await fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py\", line 1219, in _query_llm\n    llm_response = await chat.chat(\n                   ^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/llms/chat.py\", line 89, in chat\n    llm_response: LLMResponse = await self._model.call(\n                                ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 232, in async_wrapped\n    return await copy(fn, *args, **kwargs)  # type: ignore[type-var]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 126, in __call__\n    do = await self.iter(retry_state=retry_state)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 171, in iter\n    result = await action(retry_state)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/_utils.py\", line 130, in inner\n    return call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/__init__.py\", line 462, in <lambda>\n    self._add_action_func(lambda rs: rs.outcome.result())\n                                     ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/root/tb/venv/lib/python3.12/site-packages/tenacity/asyncio/__init__.py\", line 130, in __call__\n    result = await fn(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/llms/lite_llm.py\", line 391, in call\n    response = await litellm.acompletion(**completion_kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/chat_completions/dispatch.py\", line 130, in acompletion\n    return await _ADISPATCH.arun(\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/rust_bridge/dispatch.py\", line 108, in arun\n    return await python(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/utils.py\", line 3016, in wrapper_async\n    result = await original_function(*args, **call_kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/main.py\", line 1089, in acompletion\n    response = await _resolve_dispatched_chat_response(init_response)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/main.py\", line 1159, in _resolve_dispatched_chat_response\n    return await pending\n           ^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py\", line 1268, in acompletion\n    headers, response = await self.make_openai_chat_completion_request(\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/litellm_core_utils/logging_utils.py\", line 414, in async_wrapper\n    result: Final = await func(*args, **kwargs)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py\", line 708, in make_openai_chat_completion_request\n    await openai_aclient.post(\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/_base_client.py\", line 2914, in post\n    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/_base_client.py\", line 2506, in request\n    result, response = await self._request_with_retries(\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/_base_client.py\", line 2592, in _request_with_retries\n    response = await self._send_request(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/_client.py\", line 762, in _send_request\n    return await async_send_request(self, request, stream=stream, observation=observation, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/lib/_client_auth.py\", line 846, in async_send_request\n    response = await self._send_with_auth_retry(request, stream=stream, observation=observation, **kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/_client.py\", line 741, in _send_with_auth_retry\n    return await async_send_with_auth_retry(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/lib/_client_auth.py\", line 818, in async_send_with_auth_retry\n    response = await super(_owner, self)._send_request(request, stream=stream, observation=observation, **kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/openai/_base_client.py\", line 2421, in _send_request\n    response = await send(request, stream=stream or buffer, **kwargs)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/httpx/_client.py\", line 1629, in send\n    response = await self._send_handling_auth(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/httpx/_client.py\", line 1657, in _send_handling_auth\n    response = await self._send_handling_redirects(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/httpx/_client.py\", line 1694, in _send_handling_redirects\n    response = await self._send_single_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/httpx/_client.py\", line 1730, in _send_single_request\n    response = await transport.handle_async_request(request)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/llms/custom_httpx/aiohttp_transport.py\", line 482, in handle_async_request\n    response = await self._make_aiohttp_request(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/litellm/llms/custom_httpx/aiohttp_transport.py\", line 445, in _make_aiohttp_request\n    response: Final = await client_session.request(\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/aiohttp/client.py\", line 1756, in __aenter__\n    self._resp: _RetType_co = await self._coro\n                              ^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/aiohttp/client.py\", line 900, in _request\n    resp = await handler(req)\n           ^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/aiohttp/client.py\", line 878, in _connect_and_send_request\n    await resp.start(conn)\n  File \"/root/tb/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py\", line 745, in start\n    message, payload = await protocol.read()  # type: ignore[union-attr]\n                       ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/aiohttp/streams.py\", line 716, in read\n    await self._waiter\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 808, in _run_agent_phase\n    await wait_for_real_time(\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 43, in wait_for_real_time\n    async with asyncio.timeout(timeout) as cm:\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/timeouts.py\", line 115, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 817, in _run_agent_phase\n    raise AgentTimeoutError(\nharbor.trial.errors.AgentTimeoutError: Agent execution timed out after 28800.0 seconds\n",
+        "occurred_at": "2026-12-29T12:01:06.263461Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": true
+        }
+    },
+    "started_at": "2026-12-29T12:02:46.054396Z",
+    "finished_at": "2026-12-29T12:05:03.067618Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": {
+        "started_at": "2026-12-29T12:02:46.069105Z",
+        "finished_at": "2026-12-29T12:05:03.067283Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

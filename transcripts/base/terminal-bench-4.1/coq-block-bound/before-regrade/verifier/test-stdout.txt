@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.1.1, pluggy-1.7.0
+rootdir: /tests
+configfile: pyproject.toml
+plugins: anyio-4.15.1, json-ctrf-0.5.2
+collected 4 items
+
+../../tests/test_state.py 
+
+! _pytest.outcomes.Exit: Coq Worker setup failed: Worker must run as root in a Linux verifier container; run the verifier as root !
+============================ no tests ran in 9.05s =============================

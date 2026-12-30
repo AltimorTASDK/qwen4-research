@@ -1,0 +1,220 @@
+{
+    "schema_version": 1,
+    "id": "1cac3ece-788b-4749-b3f4-2a4a32642b21",
+    "task_name": "terminal-bench/embedding-drift-monitor",
+    "trial_name": "embedding-drift-monitor__ufBePoL",
+    "trial_uri": "file:///root/tb/jobs/embedding-drift-monitor/embedding-drift-monitor__ufBePoL",
+    "task_id": {
+        "path": "tasks/terminal-bench/embedding-drift-monitor"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "1f4a2d975fd284c80e20ab71d97983ab55520da91ffac577f3d94bf7113b145f",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/embedding-drift-monitor",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "embedding-drift-monitor__ufBePoL",
+        "trials_dir": "jobs/embedding-drift-monitor",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "58b2905e-352a-4a90-83de-3fdd265e08f6",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 3500995,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 306560,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 3500995,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 306560,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 62,
+            "api_request_times_msec": [
+                2189.657688140869,
+                2961.716651916504,
+                3015.3732299804688,
+                30204.69880104065,
+                42618.990421295166,
+                39923.90489578247,
+                186613.67440223694,
+                18425.498008728027,
+                195648.5252380371,
+                144644.948720932,
+                180401.40390396118,
+                115905.69806098938,
+                16468.499422073364,
+                173364.90845680237,
+                242318.27974319458,
+                196325.02055168152,
+                79871.81568145752,
+                2147.2556591033936,
+                249229.7875881195,
+                44418.32494735718,
+                288050.20475387573,
+                103800.90975761414,
+                83405.77483177185,
+                204390.89393615723,
+                120836.69590950012,
+                72363.09671401978,
+                15385.812997817993,
+                22296.31471633911,
+                56327.86011695862,
+                35299.00407791138,
+                40889.93501663208,
+                107993.27826499939,
+                51261.16490364075,
+                82594.88129615784,
+                40518.245458602905,
+                63661.845684051514,
+                6470.81446647644,
+                1780.1074981689453,
+                71752.80904769897,
+                17463.886260986328,
+                53754.19497489929,
+                78349.93195533752,
+                20419.41523551941,
+                8486.032724380493,
+                25504.14252281189,
+                21701.31516456604,
+                79740.70811271667,
+                20711.390495300293,
+                38207.11278915405,
+                16965.869426727295,
+                34318.249225616455,
+                15597.309589385986,
+                57101.99022293091,
+                5342.320203781128,
+                26741.894245147705,
+                7804.289817810059,
+                17446.571350097656,
+                103412.18709945679,
+                22713.096380233765,
+                6606.531620025635,
+                19596.384286880493,
+                4012.143611907959
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs/embedding-drift-monitor/embedding-drift-monitor__ufBePoL/verifier/reward.txt or jobs/embedding-drift-monitor/embedding-drift-monitor__ufBePoL/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 624, in run\n    await self._run()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 102, in _run_verifier\n    self.result.verifier_result = await self._run_separate_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1139, in _run_separate_verifier\n    return await self._verify_with_timeout(verifier, timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1032, in _verify_with_timeout\n    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/verifier/verifier.py\", line 306, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/embedding-drift-monitor/embedding-drift-monitor__ufBePoL/verifier/reward.txt or jobs/embedding-drift-monitor/embedding-drift-monitor__ufBePoL/verifier/reward.json\n",
+        "occurred_at": "2026-12-29T06:04:21.606338Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-29T04:08:52.074376Z",
+    "finished_at": "2026-12-29T06:04:21.608020Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T04:08:52.090224Z",
+        "finished_at": "2026-12-29T04:09:02.262693Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T04:09:02.262763Z",
+        "finished_at": "2026-12-29T04:09:02.656319Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-29T04:09:02.656808Z",
+        "finished_at": "2026-12-29T06:03:38.441887Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-29T06:03:38.813421Z",
+        "finished_at": "2026-12-29T06:04:21.603281Z"
+    },
+    "step_results": null,
+    "reward_valid": false
+}

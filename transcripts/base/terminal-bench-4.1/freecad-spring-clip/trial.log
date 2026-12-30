@@ -1,0 +1,42 @@
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.35 seconds
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.48 seconds
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.28 seconds
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.42 seconds
+Trajectory dumped to jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav/agent/trajectory.json
+Collecting main service artifacts
+Failed to download artifact '/app/answer.py' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 359, in _download_artifact
+    await source_env.service_download_file(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/base.py", line 1555, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/root/tb/native.py", line 97, in download_file
+    if not src.is_file(): raise FileNotFoundError(source_path)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: /app/answer.py
+Failed to download artifact '/app/answer_base.FCStd' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 359, in _download_artifact
+    await source_env.service_download_file(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/base.py", line 1555, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/root/tb/native.py", line 97, in download_file
+    if not src.is_file(): raise FileNotFoundError(source_path)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: /app/answer_base.FCStd
+Failed to download artifact '/app/answer_edit.FCStd' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 359, in _download_artifact
+    await source_env.service_download_file(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/base.py", line 1555, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/root/tb/native.py", line 97, in download_file
+    if not src.is_file(): raise FileNotFoundError(source_path)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: /app/answer_edit.FCStd

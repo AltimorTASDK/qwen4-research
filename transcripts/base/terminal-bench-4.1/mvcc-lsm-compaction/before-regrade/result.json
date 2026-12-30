@@ -1,0 +1,207 @@
+{
+    "schema_version": 1,
+    "id": "6f67c995-b614-4079-b3fa-4ae5ecd77832",
+    "task_name": "terminal-bench/mvcc-lsm-compaction",
+    "trial_name": "mvcc-lsm-compaction__uJCtT3F",
+    "trial_uri": "file:///root/tb/jobs/mvcc-lsm-compaction/mvcc-lsm-compaction__uJCtT3F",
+    "task_id": {
+        "path": "tasks/terminal-bench/mvcc-lsm-compaction"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "f1cdc06551b32b2366ebcb9bb6d6b3b14d49c5e4c67121dc35a48e5b0c63a4a5",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/mvcc-lsm-compaction",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "mvcc-lsm-compaction__uJCtT3F",
+        "trials_dir": "jobs/mvcc-lsm-compaction",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "77fc4e55-3646-40db-b6af-465eb0e576f1",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1784958,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 183265,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 1784958,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 183265,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 49,
+            "api_request_times_msec": [
+                1962.8303050994873,
+                6251.941919326782,
+                2243.370771408081,
+                1850.2044677734375,
+                1663.0001068115234,
+                1880.3236484527588,
+                2580.3236961364746,
+                12491.588354110718,
+                29284.156799316406,
+                25239.978313446045,
+                260741.1847114563,
+                390537.77527809143,
+                262620.2869415283,
+                66088.06252479553,
+                238004.43029403687,
+                192965.88397026062,
+                231676.5444278717,
+                168083.8701725006,
+                6751.504898071289,
+                60394.519567489624,
+                7192.196369171143,
+                5877.147197723389,
+                31188.058137893677,
+                5488.722324371338,
+                41774.93214607239,
+                20673.922061920166,
+                49356.43935203552,
+                6201.152086257935,
+                6514.971733093262,
+                46141.69883728027,
+                28077.091693878174,
+                5903.212070465088,
+                3328.8650512695312,
+                1916.3715839385986,
+                1925.025463104248,
+                3949.4593143463135,
+                2528.576135635376,
+                5285.434722900391,
+                6475.01277923584,
+                4447.829246520996,
+                47768.179416656494,
+                7596.9812870025635,
+                15346.513032913208,
+                44113.13056945801,
+                4021.4667320251465,
+                8832.629919052124,
+                15896.207809448242,
+                11249.35269355774,
+                9232.766389846802
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs/mvcc-lsm-compaction/mvcc-lsm-compaction__uJCtT3F/verifier/reward.txt or jobs/mvcc-lsm-compaction/mvcc-lsm-compaction__uJCtT3F/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 624, in run\n    await self._run()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 102, in _run_verifier\n    self.result.verifier_result = await self._run_separate_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1139, in _run_separate_verifier\n    return await self._verify_with_timeout(verifier, timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1032, in _verify_with_timeout\n    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/verifier/verifier.py\", line 306, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/mvcc-lsm-compaction/mvcc-lsm-compaction__uJCtT3F/verifier/reward.txt or jobs/mvcc-lsm-compaction/mvcc-lsm-compaction__uJCtT3F/verifier/reward.json\n",
+        "occurred_at": "2026-12-29T04:53:44.850536Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-29T03:59:50.686970Z",
+    "finished_at": "2026-12-29T04:53:44.851799Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T03:59:50.703895Z",
+        "finished_at": "2026-12-29T03:59:59.844916Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T03:59:59.845035Z",
+        "finished_at": "2026-12-29T04:00:00.240610Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-29T04:00:00.241133Z",
+        "finished_at": "2026-12-29T04:53:19.534069Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-29T04:53:20.123745Z",
+        "finished_at": "2026-12-29T04:53:44.847261Z"
+    },
+    "step_results": null,
+    "reward_valid": false
+}

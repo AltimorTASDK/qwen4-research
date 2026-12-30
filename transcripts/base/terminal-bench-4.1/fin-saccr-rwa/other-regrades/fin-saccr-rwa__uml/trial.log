@@ -1,0 +1,1 @@
+Trial fin-saccr-rwa__uml failed: Task 'terminal-bench/fin-saccr-rwa' cannot regrade source trial 'fin-saccr-rwa__RGXBzWB': /app/output/sa_ccr_results.csv: collection failed in the source trial; the record does not contain it; /app/output/sa_ccr_workings.xlsx: collection failed in the source trial; the record does not contain it

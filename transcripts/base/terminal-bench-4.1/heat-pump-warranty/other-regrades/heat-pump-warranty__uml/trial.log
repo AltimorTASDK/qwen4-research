@@ -1,0 +1,1 @@
+Trial heat-pump-warranty__uml failed: Task 'terminal-bench/heat-pump-warranty' cannot regrade source trial 'heat-pump-warranty__dGhhHHt': /audit/decision_events.jsonl: collection failed in the source trial; the record does not contain it

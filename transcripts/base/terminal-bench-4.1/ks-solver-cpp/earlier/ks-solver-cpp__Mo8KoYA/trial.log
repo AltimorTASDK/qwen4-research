@@ -1,0 +1,7 @@
+Trajectory dumped to jobs/ks-solver-cpp/ks-solver-cpp__Mo8KoYA/agent/trajectory.json
+Trajectory dumped to jobs/ks-solver-cpp/ks-solver-cpp__Mo8KoYA/agent/trajectory.json
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.48 seconds
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.46 seconds
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.29 seconds
+Trajectory dumped to jobs/ks-solver-cpp/ks-solver-cpp__Mo8KoYA/agent/trajectory.json
+Collecting main service artifacts

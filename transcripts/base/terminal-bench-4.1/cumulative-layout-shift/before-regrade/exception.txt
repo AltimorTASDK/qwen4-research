@@ -1,0 +1,40 @@
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py", line 1834, in run
+    await self._run_agent_loop(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py", line 1614, in _run_agent_loop
+    timeout_occurred, terminal_output = await self._execute_commands(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py", line 1430, in _execute_commands
+    await session.send_keys(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/tmux_session.py", line 825, in send_keys
+    await self._send_non_blocking_keys(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/tmux_session.py", line 785, in _send_non_blocking_keys
+    await asyncio.sleep(min_timeout_sec - elapsed_time_sec)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 665, in sleep
+    return await future
+           ^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 808, in _run_agent_phase
+    await wait_for_real_time(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py", line 43, in wait_for_real_time
+    async with asyncio.timeout(timeout) as cm:
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 817, in _run_agent_phase
+    raise AgentTimeoutError(
+harbor.trial.errors.AgentTimeoutError: Agent execution timed out after 28800.0 seconds

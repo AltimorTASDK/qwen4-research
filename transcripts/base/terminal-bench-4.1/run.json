@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-29T22:11:31.717292+00:00",
+  "benchmark": "terminal-bench/terminal-bench@5",
+  "version": "4.1.0",
+  "model": "nvidia/Qwen4-35B-A3B-NVFP4",
+  "agent": "terminus-2",
+  "harbor": "0.32.0",
+  "pod": "8ep4swkv8hiox5",
+  "volume": "cmy84d6cb000007labke114ng",
+  "image": "lmsysorg/sglang:nightly-dev-cu13-20261214-42783e2d",
+  "server_command": "exec python -m sglang.launch_server --model-path /root/tb/model --served-model-name nvidia/Qwen4-35B-A3B-NVFP4 --host 127.0.0.1 --port 18141 --tp 1 --trust-remote-code --reasoning-parser qwen4 --tool-call-parser qwen4 --ple-offload-embedding --ple-offload-backend pinned --mem-fraction-static 0.88 --disable-prefill-cuda-graph --disable-flashinfer-autotune --context-length 196608 --max-running-requests 16 --cuda-graph-max-bs-decode 16 --chunked-prefill-size 4096 --mamba-full-memory-ratio 0.5 ",
+  "counts": {
+    "excluded": 8,
+    "failed": 23,
+    "timeout": 28,
+    "error": 2,
+    "passed": 4,
+    "infrastructure": 1
+  },
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "reasoning_effort": "high",
+  "context_length": 196608,
+  "max_output_tokens_setting": 131072,
+  "weights_path": "/workspace-global/models/nvidia/Qwen4-35B-A3B-NVFP4",
+  "model_revision": "00b1f612ea8c24739c2fc38d010d92ce54349e22",
+  "valid_rewards": 52,
+  "valid_rewards_of_one": 4,
+  "valid_zero_rewards": 48,
+  "agent_timeouts": 27,
+  "transcripts": 58,
+  "rendering_counts": {
+    "reconstructed": 23,
+    "recorded": 35
+  },
+  "contexts_verified_against_tokenizer": 169,
+  "activation_replay": {
+    "task": "html-js-filter",
+    "index": "html-js-filter/activations/manifest.json",
+    "sha256_transcript": "191a589250b2ec4956bbc0ed9bd55ee1d6c7853ce896511b1880b9e497f9fe8c",
+    "shards": 547,
+    "tokens": 280031,
+    "dtype": "bfloat16",
+    "tensor_sites": 121,
+    "compressed_bytes": 193703823936,
+    "format": "NNsight 0.8.4 CacheView in ResponseModel, uncompressed .pt",
+    "uncompressed_bytes": 276455990389,
+    "compressed_index": "html-js-filter/activations/manifest.compressed.json"
+  }
+}

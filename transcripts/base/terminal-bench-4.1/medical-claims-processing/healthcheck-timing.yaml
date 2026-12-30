@@ -1,0 +1,13 @@
+services:
+  playwright-mcp:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  workspace:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s

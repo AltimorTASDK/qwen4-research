@@ -1,0 +1,1 @@
+Trial freight-dispatch-shift__uml failed: Task 'terminal-bench/freight-dispatch-shift' cannot regrade source trial 'freight-dispatch-shift__FHcvgNd': /workspace/dispatch: collection failed in the source trial; the record does not contain it

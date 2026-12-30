@@ -1,0 +1,181 @@
+{
+    "schema_version": 1,
+    "id": "d35d99d9-8279-4b67-8aba-3b90fe50d789",
+    "task_name": "terminal-bench/freecad-impeller",
+    "trial_name": "freecad-impeller__jKfrcDx",
+    "trial_uri": "file:///root/tb/jobs/freecad-impeller/freecad-impeller__jKfrcDx",
+    "task_id": {
+        "path": "tasks/terminal-bench/freecad-impeller"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "60108895fcc6b10a53d200fce907e9cfea9b8c578a6fa8768b77b7462daff8b8",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/freecad-impeller",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "freecad-impeller__jKfrcDx",
+        "trials_dir": "jobs/freecad-impeller",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "cd3e86e8-231e-49ad-9cf4-4f735babaf60",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 616470,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 174152,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 616470,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 174152,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 23,
+            "api_request_times_msec": [
+                3811.544179916382,
+                280377.0089149475,
+                250719.81978416443,
+                186129.33588027954,
+                313337.5172615051,
+                248074.12695884705,
+                184102.9613018036,
+                105084.1133594513,
+                128892.6420211792,
+                32921.419620513916,
+                80500.72860717773,
+                184370.4433441162,
+                74943.94373893738,
+                40268.44882965088,
+                2273.9007472991943,
+                43815.57655334473,
+                37925.811767578125,
+                32467.59605407715,
+                44636.88349723816,
+                15193.328380584717,
+                13265.484094619751,
+                33069.5321559906,
+                14800.132989883423
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs/freecad-impeller/freecad-impeller__jKfrcDx/verifier/reward.txt or jobs/freecad-impeller/freecad-impeller__jKfrcDx/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 624, in run\n    await self._run()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 102, in _run_verifier\n    self.result.verifier_result = await self._run_separate_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1139, in _run_separate_verifier\n    return await self._verify_with_timeout(verifier, timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1032, in _verify_with_timeout\n    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/verifier/verifier.py\", line 306, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/freecad-impeller/freecad-impeller__jKfrcDx/verifier/reward.txt or jobs/freecad-impeller/freecad-impeller__jKfrcDx/verifier/reward.json\n",
+        "occurred_at": "2026-12-29T05:49:04.681328Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-29T04:46:17.172297Z",
+    "finished_at": "2026-12-29T05:49:04.681872Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T04:46:17.188861Z",
+        "finished_at": "2026-12-29T04:47:41.004201Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T04:47:41.004296Z",
+        "finished_at": "2026-12-29T04:47:41.397758Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-29T04:47:41.398222Z",
+        "finished_at": "2026-12-29T05:44:56.854146Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-29T05:45:00.609371Z",
+        "finished_at": "2026-12-29T05:49:04.680133Z"
+    },
+    "step_results": null,
+    "reward_valid": false
+}

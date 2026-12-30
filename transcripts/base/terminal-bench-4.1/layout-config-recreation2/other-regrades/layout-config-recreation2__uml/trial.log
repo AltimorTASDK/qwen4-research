@@ -1,0 +1,1 @@
+Trial layout-config-recreation2__uml failed: Task 'terminal-bench/layout-config-recreation2' cannot regrade source trial 'layout-config-recreation2__JM6q5sD': /app/output/config.json: collection failed in the source trial; the record does not contain it

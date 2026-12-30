@@ -1,0 +1,158 @@
+{
+    "schema_version": 1,
+    "id": "890ee4a3-4f13-4af5-b349-0b613b2ea248",
+    "task_name": "terminal-bench/fin-saccr-rwa",
+    "trial_name": "fin-saccr-rwa__uml",
+    "trial_uri": "file:///root/tb/regrade/fin-saccr-rwa__uml",
+    "task_id": {
+        "path": "tasks/terminal-bench/fin-saccr-rwa"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "a3b21935eb29ac121aa66d846b3e3a8d37a12de7dff15bf3fdc13507d4be787a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/fin-saccr-rwa",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "fin-saccr-rwa__uml",
+        "trials_dir": "regrade",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "umlguest:Guest",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": null,
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "227cee64-4918-428f-9fe8-41fc3ff11dfc",
+            "path": "/root/tb/jobs/fin-saccr-rwa/fin-saccr-rwa__RGXBzWB"
+        }
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 47441,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 152390,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 47441,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 152390,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 8,
+            "api_request_times_msec": [
+                3371.037483215332,
+                4928.515434265137,
+                2996314.2466545105,
+                3192.988395690918,
+                3436762.5954151154,
+                566561.8367195129,
+                2948761.3620758057
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RegradeError",
+        "exception_message": "Task 'terminal-bench/fin-saccr-rwa' cannot regrade source trial 'fin-saccr-rwa__RGXBzWB': /app/output/sa_ccr_results.csv: collection failed in the source trial; the record does not contain it; /app/output/sa_ccr_workings.xlsx: collection failed in the source trial; the record does not contain it",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 621, in run\n    await self._prepare()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 393, in _prepare\n    self._validate_regradable()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 427, in _validate_regradable\n    self._validate_artifact_coverage()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 472, in _validate_artifact_coverage\n    self._raise_artifact_coverage_error(problems)\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 621, in _raise_artifact_coverage_error\n    raise RegradeError(\nharbor.trial.regrade.RegradeError: Task 'terminal-bench/fin-saccr-rwa' cannot regrade source trial 'fin-saccr-rwa__RGXBzWB': /app/output/sa_ccr_results.csv: collection failed in the source trial; the record does not contain it; /app/output/sa_ccr_workings.xlsx: collection failed in the source trial; the record does not contain it\n",
+        "occurred_at": "2026-12-29T11:17:00.688412Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": false,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-29T11:17:00.669959Z",
+    "finished_at": "2026-12-29T11:17:00.688717Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null,
+    "reward_valid": false
+}

@@ -1,0 +1,177 @@
+{
+    "schema_version": 1,
+    "id": "d080dd79-9231-4f30-8276-f272780332e8",
+    "task_name": "terminal-bench/session-window-debug",
+    "trial_name": "session-window-debug__uml",
+    "trial_uri": "file:///root/tb/regrade/session-window-debug__uml",
+    "task_id": {
+        "path": "tasks/terminal-bench/session-window-debug"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "08f5e5aa98a791c459a255b7072708984a4b9545b4cbccd0398e15eef71d3f06",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/session-window-debug",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "session-window-debug__uml",
+        "trials_dir": "regrade",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "umlguest:Guest",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": null,
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "68e695d6-945d-4e02-a3bb-2f0799b3dfbf",
+            "path": "/root/tb/jobs/session-window-debug/session-window-debug__jeMQyFe"
+        }
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 888953,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 138526,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 888953,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 138526,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 29,
+            "api_request_times_msec": [
+                5942.419528961182,
+                7569.1797733306885,
+                8500.742673873901,
+                2446.6919898986816,
+                85094.53964233398,
+                2287.132740020752,
+                431859.8265647888,
+                328416.69249534607,
+                10055.446147918701,
+                128945.61910629272,
+                131940.50526618958,
+                65276.092529296875,
+                64725.29077529907,
+                71030.9226512909,
+                66333.22405815125,
+                105084.792137146,
+                42699.27763938904,
+                22988.976001739502,
+                59915.05241394043,
+                8900.09069442749,
+                6933.39467048645,
+                37689.210653305054,
+                33227.16951370239,
+                30734.30323600769,
+                8781.328678131104,
+                18681.77580833435,
+                24077.170372009277,
+                7639.636754989624,
+                5780.046701431274
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-29T04:50:34.214733Z",
+    "finished_at": "2026-12-29T04:51:10.594575Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": {
+        "started_at": "2026-12-29T04:50:34.236320Z",
+        "finished_at": "2026-12-29T04:51:10.594509Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

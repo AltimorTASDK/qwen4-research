@@ -1,0 +1,157 @@
+{
+    "schema_version": 1,
+    "id": "d50ed3fa-1592-49b6-acb6-43b81948db41",
+    "task_name": "terminal-bench/freecad-spring-clip",
+    "trial_name": "freecad-spring-clip__uml",
+    "trial_uri": "file:///root/tb/regrade/freecad-spring-clip__uml",
+    "task_id": {
+        "path": "tasks/terminal-bench/freecad-spring-clip"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "71306901001ad2649f779ab32b91dadf6cc0077050a46c1679fdbee8a91c5cb6",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/freecad-spring-clip",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "freecad-spring-clip__uml",
+        "trials_dir": "regrade",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "umlguest:Guest",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": null,
+        "source_trial": {
+            "action": "regrade",
+            "type": "local",
+            "trial_id": "b951f814-61f8-4e78-a6c2-670563f50414",
+            "path": "/root/tb/jobs/freecad-spring-clip/freecad-spring-clip__UTt5Cav"
+        }
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 23926,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 50696,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 23926,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 50696,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 7,
+            "api_request_times_msec": [
+                117463.59252929688,
+                3117.7725791931152,
+                1286345.7639217377,
+                1197625.2133846283,
+                128087.7013206482,
+                40766.76630973816
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RegradeError",
+        "exception_message": "Task 'terminal-bench/freecad-spring-clip' cannot regrade source trial 'freecad-spring-clip__UTt5Cav': /app/answer.py: collection failed in the source trial; the record does not contain it; /app/answer_base.FCStd: collection failed in the source trial; the record does not contain it; /app/answer_edit.FCStd: collection failed in the source trial; the record does not contain it",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 621, in run\n    await self._prepare()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 393, in _prepare\n    self._validate_regradable()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 427, in _validate_regradable\n    self._validate_artifact_coverage()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 472, in _validate_artifact_coverage\n    self._raise_artifact_coverage_error(problems)\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py\", line 621, in _raise_artifact_coverage_error\n    raise RegradeError(\nharbor.trial.regrade.RegradeError: Task 'terminal-bench/freecad-spring-clip' cannot regrade source trial 'freecad-spring-clip__UTt5Cav': /app/answer.py: collection failed in the source trial; the record does not contain it; /app/answer_base.FCStd: collection failed in the source trial; the record does not contain it; /app/answer_edit.FCStd: collection failed in the source trial; the record does not contain it\n",
+        "occurred_at": "2026-12-29T12:58:08.651540Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": false,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-29T12:58:08.636272Z",
+    "finished_at": "2026-12-29T12:58:08.651815Z",
+    "environment_setup": null,
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null,
+    "reward_valid": false
+}

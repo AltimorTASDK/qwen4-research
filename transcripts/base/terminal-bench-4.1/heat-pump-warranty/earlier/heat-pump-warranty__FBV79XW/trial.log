@@ -1,0 +1,2256 @@
+Skipping image OS validation for harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641: docker inspect returned 1
+Trial heat-pump-warranty__FBV79XW failed: Docker compose command failed for environment heat-pump-warranty. Command: docker compose --project-name heat-pump-warranty__fbv79xw__env --project-directory /root/tb/tasks/terminal-bench/heat-pump-warranty/environment -f /tmp/tmpf3o88t58/heat-pump-warranty__FBV79XW__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/heat-pump-warranty/environment/docker-compose.yaml -f /tmp/tmpz2rf4sqo/docker-compose-environment.json -f /tmp/tmp2ogzaaz8/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  Image harborframework/terminal-bench:heat-pump-warranty-sidecar-document-vault-c16a695d6f22ae05@sha256:f2cd14d5bdf2a6836bb3da4ba1e99a51a554efea94cdbb0845847a8b76a5a49c Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-portal-bb4fae55ffbcf3e0@sha256:95655e2000a1b5e9eeadb1a4479cb56828efe3892408f7779fec7f3485521bf8 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-returns-ledger-0a88eaf506620b9f@sha256:95bfc76c7aad4c1e683f25b7d5559c042bfb4d68a0a1420f962cd5fded1a0f82 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-compliance-ledger-70c3f5e92112b1ff@sha256:f5dda15b1cfabd351aaba5d2dea56883f5243d9a0071e55d772e8b3089447c4a Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-asset-ledger-299357b1d109820e@sha256:f6ce1fd9b3d24332bdfcb0c5da46827f0ada80437b08bcca5abd3ef82af682ae Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-inbox-b28880ceb8be43c4@sha256:91af336621427380e4e3f8a87dbade4c2697bd9d539bd06f041986275342f4ff Pulling 
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 5c21337b2448 Pulling fs layer 0B
+ 8def98961a31 Pulling fs layer 0B
+ ad232412d02e Pulling fs layer 0B
+ d27f8028fd3f Pulling fs layer 0B
+ 7dbd49ed33e6 Pulling fs layer 0B
+ b7e394a5ceca Pulling fs layer 0B
+ 5c21337b2448 Waiting 0B
+ 8def98961a31 Waiting 0B
+ ad232412d02e Waiting 0B
+ d27f8028fd3f Waiting 0B
+ 7dbd49ed33e6 Waiting 0B
+ b7e394a5ceca Waiting 0B
+ 5c21337b2448 Pulling fs layer 0B
+ 8def98961a31 Pulling fs layer 0B
+ ad232412d02e Pulling fs layer 0B
+ d27f8028fd3f Pulling fs layer 0B
+ a1fd35831d72 Pulling fs layer 0B
+ ed17758e0165 Pulling fs layer 0B
+ 5c21337b2448 Waiting 0B
+ 8def98961a31 Waiting 0B
+ ad232412d02e Waiting 0B
+ d27f8028fd3f Waiting 0B
+ a1fd35831d72 Waiting 0B
+ ed17758e0165 Waiting 0B
+ 6b37362b3da7 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 4a43a40b039e Already exists 0B
+ f55a160c22e1 Pulling fs layer 0B
+ 0578c82769d4 Pulling fs layer 0B
+ 6f19a38d9849 Pulling fs layer 0B
+ f55a160c22e1 Waiting 0B
+ 0578c82769d4 Waiting 0B
+ 6f19a38d9849 Waiting 0B
+ 3d9fb7471420 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ fbdc73e80829 Pulling fs layer 0B
+ fbdc73e80829 Waiting 0B
+ afa4bc8cac52 Pulling fs layer 0B
+ afa4bc8cac52 Waiting 0B
+ 13bdb89dd38f Pulling fs layer 0B
+ 13bdb89dd38f Waiting 0B
+ fbdc73e80829 Pulling fs layer 0B
+ 2608bc795d7e Pulling fs layer 0B
+ 74ced5e5a03c Pulling fs layer 0B
+ fbdc73e80829 Waiting 0B
+ 74ced5e5a03c Waiting 0B
+ be44d28c2c03 Pulling fs layer 0B
+ c3801d4b8f51 Pulling fs layer 0B
+ 1223a416ed89 Pulling fs layer 0B
+ 4a43a40b039e Already exists 0B
+ e9e27a4906dd Pulling fs layer 0B
+ be44d28c2c03 Waiting 0B
+ c3801d4b8f51 Waiting 0B
+ 1223a416ed89 Waiting 0B
+ e9e27a4906dd Waiting 0B
+ c0e2f2ecce6a Pulling fs layer 0B
+ c0e2f2ecce6a Waiting 0B
+ 15e4368f4151 Pulling fs layer 0B
+ 7d00f2f50609 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 15e4368f4151 Waiting 0B
+ 7d00f2f50609 Waiting 0B
+ 4f4fb700ef54 Waiting 0B
+ 5c21337b2448 Downloading 16.38kB
+ 5c21337b2448 Downloading 16.38kB
+ 5c21337b2448 Downloading 259.9kB
+ 5c21337b2448 Downloading 259.9kB
+ 5c21337b2448 Verifying Checksum 0B
+ 5c21337b2448 Download complete 0B
+ 5c21337b2448 Verifying Checksum 0B
+ 5c21337b2448 Download complete 0B
+ 5c21337b2448 Extracting 32.77kB
+ 5c21337b2448 Extracting 32.77kB
+ 5c21337b2448 Extracting 65.54kB
+ 5c21337b2448 Extracting 65.54kB
+ 8def98961a31 Downloading 128.5kB
+ 8def98961a31 Downloading 128.5kB
+ 8def98961a31 Downloading 378.2kB
+ 8def98961a31 Downloading 378.2kB
+ 5c21337b2448 Extracting 98.3kB
+ 5c21337b2448 Extracting 98.3kB
+ 8def98961a31 Downloading 1.784MB
+ 8def98961a31 Downloading 1.784MB
+ 8def98961a31 Downloading 1.915MB
+ 8def98961a31 Downloading 1.915MB
+ 8def98961a31 Downloading 2.041MB
+ 8def98961a31 Downloading 2.041MB
+ 8def98961a31 Downloading 2.811MB
+ 8def98961a31 Downloading 2.811MB
+ 5c21337b2448 Extracting 131.1kB
+ 5c21337b2448 Extracting 131.1kB
+ 8def98961a31 Downloading 3.061MB
+ 8def98961a31 Downloading 3.061MB
+ 8def98961a31 Downloading 3.44MB
+ 8def98961a31 Downloading 3.44MB
+ 5c21337b2448 Extracting 163.8kB
+ 5c21337b2448 Extracting 163.8kB
+ 5c21337b2448 Extracting 196.6kB
+ 5c21337b2448 Extracting 196.6kB
+ 5c21337b2448 Extracting 491.5kB
+ 5c21337b2448 Extracting 491.5kB
+ 8def98961a31 Downloading 4.462MB
+ 8def98961a31 Downloading 4.462MB
+ 5c21337b2448 Extracting 655.4kB
+ 5c21337b2448 Extracting 655.4kB
+ 8def98961a31 Downloading 4.714MB
+ 8def98961a31 Downloading 4.714MB
+ 8def98961a31 Downloading 5.091MB
+ 8def98961a31 Downloading 5.091MB
+ 8def98961a31 Downloading 5.609MB
+ 8def98961a31 Downloading 5.609MB
+ 5c21337b2448 Extracting 688.1kB
+ 5c21337b2448 Extracting 688.1kB
+ 8def98961a31 Downloading 6.12MB
+ 8def98961a31 Downloading 6.12MB
+ 5c21337b2448 Extracting 753.7kB
+ 5c21337b2448 Extracting 753.7kB
+ 8def98961a31 Downloading 6.246MB
+ 8def98961a31 Downloading 6.246MB
+ 5c21337b2448 Extracting 786.4kB
+ 5c21337b2448 Extracting 786.4kB
+ 8def98961a31 Downloading 6.497MB
+ 8def98961a31 Downloading 6.497MB
+ 8def98961a31 Downloading 6.623MB
+ 8def98961a31 Downloading 6.623MB
+ 5c21337b2448 Extracting 884.7kB
+ 5c21337b2448 Extracting 884.7kB
+ 8def98961a31 Downloading 6.894MB
+ 8def98961a31 Downloading 6.894MB
+ 8def98961a31 Downloading 7.426MB
+ 8def98961a31 Downloading 7.426MB
+ 5c21337b2448 Extracting 917.5kB
+ 5c21337b2448 Extracting 917.5kB
+ 5c21337b2448 Extracting 950.3kB
+ 5c21337b2448 Extracting 950.3kB
+ 5c21337b2448 Extracting 983kB
+ 5c21337b2448 Extracting 983kB
+ 8def98961a31 Downloading 7.554MB
+ 8def98961a31 Downloading 7.554MB
+ 8def98961a31 Downloading 7.683MB
+ 8def98961a31 Downloading 7.683MB
+ 8def98961a31 Downloading 7.811MB
+ 8def98961a31 Downloading 7.811MB
+ 8def98961a31 Downloading 8.203MB
+ 8def98961a31 Downloading 8.203MB
+ 5c21337b2448 Extracting 1.016MB
+ 5c21337b2448 Extracting 1.016MB
+ 8def98961a31 Downloading 8.334MB
+ 8def98961a31 Downloading 8.334MB
+ 5c21337b2448 Extracting 1.049MB
+ 5c21337b2448 Extracting 1.049MB
+ 5c21337b2448 Extracting 1.212MB
+ 5c21337b2448 Extracting 1.212MB
+ 8def98961a31 Downloading 8.465MB
+ 8def98961a31 Downloading 8.465MB
+ 5c21337b2448 Extracting 1.245MB
+ 5c21337b2448 Extracting 1.245MB
+ 5c21337b2448 Extracting 1.278MB
+ 5c21337b2448 Extracting 1.278MB
+ 8def98961a31 Downloading 8.599MB
+ 8def98961a31 Downloading 8.599MB
+ 8def98961a31 Downloading 8.851MB
+ 8def98961a31 Downloading 8.851MB
+ 8def98961a31 Downloading 9.239MB
+ 8def98961a31 Downloading 9.239MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 8def98961a31 Downloading 9.37MB
+ 8def98961a31 Downloading 9.37MB
+ 5c21337b2448 Pull complete 0B
+ 5c21337b2448 Pull complete 0B
+ 8def98961a31 Downloading 9.501MB
+ 8def98961a31 Downloading 9.501MB
+ 8def98961a31 Downloading 9.632MB
+ 8def98961a31 Downloading 9.632MB
+ 8def98961a31 Downloading 9.763MB
+ 8def98961a31 Downloading 9.763MB
+ 8def98961a31 Downloading 11.87MB
+ 8def98961a31 Downloading 11.87MB
+ 8def98961a31 Downloading 12MB
+ 8def98961a31 Downloading 12MB
+ 8def98961a31 Downloading 12.13MB
+ 8def98961a31 Downloading 12.13MB
+ 8def98961a31 Downloading 12.27MB
+ 8def98961a31 Download complete 0B
+ 8def98961a31 Downloading 12.27MB
+ 8def98961a31 Download complete 0B
+ ad232412d02e Downloading 249B
+ ad232412d02e Verifying Checksum 0B
+ ad232412d02e Download complete 0B
+ ad232412d02e Verifying Checksum 0B
+ ad232412d02e Download complete 0B
+ d27f8028fd3f Downloading 93B
+ d27f8028fd3f Downloading 93B
+ d27f8028fd3f Verifying Checksum 0B
+ d27f8028fd3f Download complete 0B
+ d27f8028fd3f Verifying Checksum 0B
+ d27f8028fd3f Download complete 0B
+ 8def98961a31 Extracting 131.1kB
+ 8def98961a31 Extracting 131.1kB
+ 7dbd49ed33e6 Downloading 1.194kB
+ 7dbd49ed33e6 Verifying Checksum 0B
+ 7dbd49ed33e6 Download complete 0B
+ 8def98961a31 Extracting 262.1kB
+ 8def98961a31 Extracting 262.1kB
+ b7e394a5ceca Downloading 638B
+ b7e394a5ceca Download complete 0B
+ 8def98961a31 Extracting 393.2kB
+ 8def98961a31 Extracting 393.2kB
+ a1fd35831d72 Downloading 1.07kB
+ a1fd35831d72 Verifying Checksum 0B
+ a1fd35831d72 Download complete 0B
+ ed17758e0165 Downloading 1.057kB
+ ed17758e0165 Verifying Checksum 0B
+ ed17758e0165 Download complete 0B
+ 8def98961a31 Extracting 524.3kB
+ 8def98961a31 Extracting 524.3kB
+ f55a160c22e1 Downloading 128B
+ f55a160c22e1 Verifying Checksum 0B
+ f55a160c22e1 Download complete 0B
+ f55a160c22e1 Extracting 128B
+ f55a160c22e1 Extracting 128B
+ f55a160c22e1 Pull complete 0B
+ 0578c82769d4 Downloading 1.859kB
+ 0578c82769d4 Verifying Checksum 0B
+ 0578c82769d4 Download complete 0B
+ 0578c82769d4 Extracting 1.859kB
+ 0578c82769d4 Extracting 1.859kB
+ 6f19a38d9849 Downloading 2.132kB
+ 6f19a38d9849 Verifying Checksum 0B
+ 6f19a38d9849 Download complete 0B
+ 0578c82769d4 Pull complete 0B
+ 6f19a38d9849 Extracting 2.132kB
+ fbdc73e80829 Downloading 111B
+ fbdc73e80829 Downloading 111B
+ fbdc73e80829 Verifying Checksum 0B
+ fbdc73e80829 Verifying Checksum 0B
+ fbdc73e80829 Download complete 0B
+ fbdc73e80829 Download complete 0B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Extracting 111B
+ afa4bc8cac52 Downloading 3.502kB
+ afa4bc8cac52 Downloading 5.776kB
+ afa4bc8cac52 Download complete 0B
+ 6f19a38d9849 Extracting 2.132kB
+ 6f19a38d9849 Pull complete 0B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Pull complete 0B
+ fbdc73e80829 Pull complete 0B
+ 13bdb89dd38f Downloading 1.809kB
+ 13bdb89dd38f Download complete 0B
+ afa4bc8cac52 Extracting 5.776kB
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-portal-bb4fae55ffbcf3e0@sha256:95655e2000a1b5e9eeadb1a4479cb56828efe3892408f7779fec7f3485521bf8 Pulled 
+ afa4bc8cac52 Extracting 5.776kB
+ 2608bc795d7e Downloading 799B
+ 2608bc795d7e Verifying Checksum 0B
+ 2608bc795d7e Download complete 0B
+ 2608bc795d7e Extracting 799B
+ afa4bc8cac52 Pull complete 0B
+ 13bdb89dd38f Extracting 1.809kB
+ 13bdb89dd38f Extracting 1.809kB
+ 13bdb89dd38f Pull complete 0B
+ 2608bc795d7e Extracting 799B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-asset-ledger-299357b1d109820e@sha256:f6ce1fd9b3d24332bdfcb0c5da46827f0ada80437b08bcca5abd3ef82af682ae Pulled 
+ 74ced5e5a03c Downloading 1.101kB
+ 2608bc795d7e Pull complete 0B
+ 74ced5e5a03c Verifying Checksum 0B
+ 74ced5e5a03c Download complete 0B
+ 74ced5e5a03c Extracting 1.101kB
+ 74ced5e5a03c Extracting 1.101kB
+ 8def98961a31 Extracting 655.4kB
+ 8def98961a31 Extracting 655.4kB
+ 74ced5e5a03c Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-returns-ledger-0a88eaf506620b9f@sha256:95bfc76c7aad4c1e683f25b7d5559c042bfb4d68a0a1420f962cd5fded1a0f82 Pulled 
+ be44d28c2c03 Downloading 131B
+ be44d28c2c03 Download complete 0B
+ be44d28c2c03 Extracting 131B
+ be44d28c2c03 Extracting 131B
+ be44d28c2c03 Pull complete 0B
+ c3801d4b8f51 Downloading 3.502kB
+ c3801d4b8f51 Downloading 3.753kB
+ c3801d4b8f51 Verifying Checksum 0B
+ c3801d4b8f51 Download complete 0B
+ c3801d4b8f51 Extracting 3.753kB
+ 1223a416ed89 Downloading 65.54kB
+ 1223a416ed89 Downloading 194.1kB
+ c3801d4b8f51 Extracting 3.753kB
+ c3801d4b8f51 Pull complete 0B
+ 8def98961a31 Extracting 786.4kB
+ 8def98961a31 Extracting 786.4kB
+ 1223a416ed89 Downloading 259.5kB
+ 1223a416ed89 Downloading 325.1kB
+ 1223a416ed89 Downloading 388.1kB
+ 1223a416ed89 Downloading 452.3kB
+ 1223a416ed89 Downloading 516.6kB
+ 8def98961a31 Extracting 917.5kB
+ 8def98961a31 Extracting 917.5kB
+ 1223a416ed89 Downloading 580.8kB
+ 1223a416ed89 Downloading 709.4kB
+ 8def98961a31 Extracting 1.049MB
+ 8def98961a31 Extracting 1.049MB
+ 1223a416ed89 Downloading 773.6kB
+ 8def98961a31 Extracting 1.18MB
+ 8def98961a31 Extracting 1.18MB
+ 8def98961a31 Extracting 1.442MB
+ 8def98961a31 Extracting 1.442MB
+ 8def98961a31 Extracting 1.835MB
+ 8def98961a31 Extracting 1.835MB
+ 1223a416ed89 Downloading 837.9kB
+ 1223a416ed89 Downloading 905kB
+ 1223a416ed89 Downloading 1.035MB
+ 8def98961a31 Extracting 1.966MB
+ 8def98961a31 Extracting 1.966MB
+ 1223a416ed89 Downloading 1.231MB
+ 8def98961a31 Extracting 2.097MB
+ 8def98961a31 Extracting 2.097MB
+ 1223a416ed89 Downloading 1.297MB
+ 8def98961a31 Extracting 2.228MB
+ 8def98961a31 Extracting 2.228MB
+ 1223a416ed89 Downloading 1.494MB
+ 1223a416ed89 Downloading 1.559MB
+ 1223a416ed89 Downloading 1.625MB
+ 8def98961a31 Extracting 2.359MB
+ 8def98961a31 Extracting 2.359MB
+ 1223a416ed89 Downloading 1.69MB
+ 8def98961a31 Extracting 2.621MB
+ 8def98961a31 Extracting 2.621MB
+ 1223a416ed89 Downloading 1.756MB
+ 1223a416ed89 Downloading 2.017MB
+ 1223a416ed89 Downloading 2.149MB
+ 1223a416ed89 Downloading 2.214MB
+ 8def98961a31 Extracting 2.753MB
+ 8def98961a31 Extracting 2.753MB
+ 1223a416ed89 Downloading 2.279MB
+ e9e27a4906dd Downloading 1.764kB
+ e9e27a4906dd Verifying Checksum 0B
+ e9e27a4906dd Download complete 0B
+ 1223a416ed89 Downloading 2.869MB
+ 8def98961a31 Extracting 2.884MB
+ 8def98961a31 Extracting 2.884MB
+ 1223a416ed89 Downloading 2.935MB
+ 1223a416ed89 Downloading 3.799MB
+ c0e2f2ecce6a Downloading 442.4kB
+ 1223a416ed89 Verifying Checksum 0B
+ 1223a416ed89 Download complete 0B
+ c0e2f2ecce6a Downloading 2.638MB
+ 8def98961a31 Extracting 3.015MB
+ 8def98961a31 Extracting 3.015MB
+ c0e2f2ecce6a Downloading 3.071MB
+ 8def98961a31 Extracting 3.146MB
+ 8def98961a31 Extracting 3.146MB
+ c0e2f2ecce6a Downloading 5.708MB
+ 15e4368f4151 Downloading 161B
+ 15e4368f4151 Download complete 0B
+ c0e2f2ecce6a Downloading 8.347MB
+ 7d00f2f50609 Downloading 3.502kB
+ 7d00f2f50609 Download complete 0B
+ c0e2f2ecce6a Downloading 10.55MB
+ 4f4fb700ef54 Downloading 32B
+ 4f4fb700ef54 Verifying Checksum 0B
+ 4f4fb700ef54 Download complete 0B
+ c0e2f2ecce6a Downloading 11.87MB
+ c0e2f2ecce6a Downloading 12.31MB
+ c0e2f2ecce6a Downloading 12.75MB
+ 8def98961a31 Extracting 3.277MB
+ 8def98961a31 Extracting 3.277MB
+ 8def98961a31 Extracting 3.408MB
+ 8def98961a31 Extracting 3.408MB
+ 8def98961a31 Extracting 3.539MB
+ 8def98961a31 Extracting 3.539MB
+ c0e2f2ecce6a Downloading 14.08MB
+ c0e2f2ecce6a Downloading 14.52MB
+ c0e2f2ecce6a Downloading 16.28MB
+ c0e2f2ecce6a Downloading 18.03MB
+ 1223a416ed89 Extracting 65.54kB
+ 1223a416ed89 Extracting 1.311MB
+ 1223a416ed89 Extracting 1.835MB
+ 1223a416ed89 Extracting 2.425MB
+ 1223a416ed89 Extracting 3.146MB
+ c0e2f2ecce6a Downloading 20.23MB
+ 1223a416ed89 Extracting 3.211MB
+ c0e2f2ecce6a Downloading 20.68MB
+ 1223a416ed89 Extracting 3.277MB
+ 8def98961a31 Extracting 3.67MB
+ 8def98961a31 Extracting 3.67MB
+ 1223a416ed89 Extracting 3.342MB
+ 1223a416ed89 Extracting 3.408MB
+ c0e2f2ecce6a Downloading 21.12MB
+ 1223a416ed89 Extracting 3.473MB
+ 8def98961a31 Extracting 3.801MB
+ 8def98961a31 Extracting 3.801MB
+ 1223a416ed89 Extracting 3.539MB
+ 8def98961a31 Extracting 3.932MB
+ 8def98961a31 Extracting 3.932MB
+ 1223a416ed89 Extracting 3.604MB
+ c0e2f2ecce6a Downloading 21.55MB
+ c0e2f2ecce6a Downloading 23.31MB
+ 1223a416ed89 Extracting 4.391MB
+ 8def98961a31 Extracting 4.063MB
+ 8def98961a31 Extracting 4.063MB
+ 8def98961a31 Extracting 4.588MB
+ 8def98961a31 Extracting 4.588MB
+ 1223a416ed89 Extracting 5.112MB
+ 8def98961a31 Extracting 5.374MB
+ 8def98961a31 Extracting 5.374MB
+ c0e2f2ecce6a Downloading 25.49MB
+ 1223a416ed89 Extracting 5.177MB
+ 8def98961a31 Extracting 5.898MB
+ 8def98961a31 Extracting 5.898MB
+ 1223a416ed89 Extracting 5.243MB
+ 1223a416ed89 Extracting 5.505MB
+ c0e2f2ecce6a Downloading 26.37MB
+ 1223a416ed89 Extracting 5.571MB
+ 1223a416ed89 Extracting 5.636MB
+ 1223a416ed89 Extracting 5.898MB
+ 8def98961a31 Extracting 6.029MB
+ 8def98961a31 Extracting 6.029MB
+ c0e2f2ecce6a Downloading 26.81MB
+ 1223a416ed89 Extracting 5.928MB
+ 1223a416ed89 Pull complete 0B
+ e9e27a4906dd Extracting 1.764kB
+ e9e27a4906dd Extracting 1.764kB
+ e9e27a4906dd Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-document-vault-c16a695d6f22ae05@sha256:f2cd14d5bdf2a6836bb3da4ba1e99a51a554efea94cdbb0845847a8b76a5a49c Pulled 
+ 8def98961a31 Extracting 6.16MB
+ 8def98961a31 Extracting 6.16MB
+ 8def98961a31 Extracting 6.291MB
+ 8def98961a31 Extracting 6.291MB
+ 8def98961a31 Extracting 6.423MB
+ 8def98961a31 Extracting 6.423MB
+ c0e2f2ecce6a Downloading 27.24MB
+ c0e2f2ecce6a Downloading 27.68MB
+ c0e2f2ecce6a Downloading 29MB
+ c0e2f2ecce6a Downloading 29.44MB
+ c0e2f2ecce6a Downloading 31.21MB
+ 8def98961a31 Extracting 6.554MB
+ 8def98961a31 Extracting 6.554MB
+ c0e2f2ecce6a Downloading 32.08MB
+ 8def98961a31 Extracting 6.947MB
+ 8def98961a31 Extracting 6.947MB
+ c0e2f2ecce6a Downloading 32.52MB
+ c0e2f2ecce6a Downloading 33.84MB
+ 8def98961a31 Extracting 7.078MB
+ 8def98961a31 Extracting 7.078MB
+ c0e2f2ecce6a Downloading 35.6MB
+ 8def98961a31 Extracting 7.34MB
+ 8def98961a31 Extracting 7.34MB
+ c0e2f2ecce6a Downloading 36.03MB
+ c0e2f2ecce6a Downloading 36.47MB
+ 8def98961a31 Extracting 7.471MB
+ 8def98961a31 Extracting 7.471MB
+ 8def98961a31 Extracting 7.733MB
+ 8def98961a31 Extracting 7.733MB
+ 8def98961a31 Extracting 7.864MB
+ 8def98961a31 Extracting 7.864MB
+ c0e2f2ecce6a Downloading 36.91MB
+ 8def98961a31 Extracting 8.126MB
+ 8def98961a31 Extracting 8.126MB
+ 8def98961a31 Extracting 8.258MB
+ 8def98961a31 Extracting 8.258MB
+ 8def98961a31 Extracting 8.389MB
+ 8def98961a31 Extracting 8.389MB
+ c0e2f2ecce6a Downloading 37.35MB
+ c0e2f2ecce6a Downloading 37.79MB
+ c0e2f2ecce6a Downloading 38.23MB
+ c0e2f2ecce6a Downloading 38.67MB
+ c0e2f2ecce6a Downloading 39.1MB
+ c0e2f2ecce6a Downloading 39.54MB
+ c0e2f2ecce6a Downloading 39.97MB
+ c0e2f2ecce6a Downloading 40.84MB
+ c0e2f2ecce6a Downloading 41.29MB
+ 8def98961a31 Extracting 8.52MB
+ 8def98961a31 Extracting 8.52MB
+ 8def98961a31 Extracting 8.782MB
+ 8def98961a31 Extracting 8.782MB
+ 8def98961a31 Extracting 8.913MB
+ 8def98961a31 Extracting 8.913MB
+ 8def98961a31 Extracting 9.175MB
+ 8def98961a31 Extracting 9.175MB
+ 8def98961a31 Extracting 9.437MB
+ 8def98961a31 Extracting 9.437MB
+ c0e2f2ecce6a Downloading 41.73MB
+ 8def98961a31 Extracting 9.568MB
+ 8def98961a31 Extracting 9.568MB
+ c0e2f2ecce6a Downloading 42.17MB
+ 8def98961a31 Extracting 9.699MB
+ c0e2f2ecce6a Downloading 42.61MB
+ 8def98961a31 Extracting 9.699MB
+ 8def98961a31 Extracting 9.83MB
+ 8def98961a31 Extracting 9.83MB
+ c0e2f2ecce6a Verifying Checksum 0B
+ c0e2f2ecce6a Download complete 0B
+ 8def98961a31 Extracting 9.961MB
+ 8def98961a31 Extracting 9.961MB
+ 8def98961a31 Extracting 10.22MB
+ 8def98961a31 Extracting 10.22MB
+ 8def98961a31 Extracting 10.49MB
+ 8def98961a31 Extracting 10.49MB
+ c0e2f2ecce6a Extracting 458.8kB
+ 8def98961a31 Extracting 10.62MB
+ 8def98961a31 Extracting 10.62MB
+ c0e2f2ecce6a Extracting 917.5kB
+ c0e2f2ecce6a Extracting 1.376MB
+ 8def98961a31 Extracting 10.75MB
+ 8def98961a31 Extracting 10.75MB
+ c0e2f2ecce6a Extracting 1.835MB
+ 8def98961a31 Extracting 10.88MB
+ 8def98961a31 Extracting 10.88MB
+ c0e2f2ecce6a Extracting 2.294MB
+ c0e2f2ecce6a Extracting 2.753MB
+ 8def98961a31 Extracting 11.01MB
+ 8def98961a31 Extracting 11.01MB
+ c0e2f2ecce6a Extracting 3.211MB
+ 8def98961a31 Extracting 11.14MB
+ 8def98961a31 Extracting 11.14MB
+ 8def98961a31 Extracting 11.27MB
+ 8def98961a31 Extracting 11.27MB
+ 8def98961a31 Extracting 11.4MB
+ 8def98961a31 Extracting 11.4MB
+ 8def98961a31 Extracting 11.53MB
+ 8def98961a31 Extracting 11.53MB
+ 8def98961a31 Extracting 11.67MB
+ 8def98961a31 Extracting 11.67MB
+ c0e2f2ecce6a Extracting 3.67MB
+ 8def98961a31 Extracting 11.8MB
+ 8def98961a31 Extracting 11.8MB
+ c0e2f2ecce6a Extracting 4.129MB
+ 8def98961a31 Extracting 11.93MB
+ 8def98961a31 Extracting 11.93MB
+ 8def98961a31 Extracting 12.06MB
+ 8def98961a31 Extracting 12.06MB
+ c0e2f2ecce6a Extracting 4.588MB
+ 8def98961a31 Extracting 12.32MB
+ 8def98961a31 Extracting 12.32MB
+ c0e2f2ecce6a Extracting 5.046MB
+ c0e2f2ecce6a Extracting 5.505MB
+ c0e2f2ecce6a Extracting 5.964MB
+ 8def98961a31 Extracting 12.36MB
+ 8def98961a31 Extracting 12.36MB
+ 8def98961a31 Pull complete 0B
+ 8def98961a31 Pull complete 0B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Pull complete 0B
+ ad232412d02e Pull complete 0B
+ c0e2f2ecce6a Extracting 6.423MB
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Pull complete 0B
+ d27f8028fd3f Pull complete 0B
+ a1fd35831d72 Extracting 1.07kB
+ 7dbd49ed33e6 Extracting 1.194kB
+ a1fd35831d72 Extracting 1.07kB
+ 7dbd49ed33e6 Extracting 1.194kB
+ 7dbd49ed33e6 Pull complete 0B
+ b7e394a5ceca Extracting 638B
+ b7e394a5ceca Extracting 638B
+ a1fd35831d72 Pull complete 0B
+ ed17758e0165 Extracting 1.057kB
+ b7e394a5ceca Pull complete 0B
+ ed17758e0165 Extracting 1.057kB
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-compliance-ledger-70c3f5e92112b1ff@sha256:f5dda15b1cfabd351aaba5d2dea56883f5243d9a0071e55d772e8b3089447c4a Pulled 
+ ed17758e0165 Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-inbox-b28880ceb8be43c4@sha256:91af336621427380e4e3f8a87dbade4c2697bd9d539bd06f041986275342f4ff Pulled 
+ c0e2f2ecce6a Extracting 6.881MB
+ c0e2f2ecce6a Extracting 7.34MB
+ c0e2f2ecce6a Extracting 7.799MB
+ c0e2f2ecce6a Extracting 8.258MB
+ c0e2f2ecce6a Extracting 8.716MB
+ c0e2f2ecce6a Extracting 9.175MB
+ c0e2f2ecce6a Extracting 9.634MB
+ c0e2f2ecce6a Extracting 10.09MB
+ c0e2f2ecce6a Extracting 10.55MB
+ c0e2f2ecce6a Extracting 11.01MB
+ c0e2f2ecce6a Extracting 11.47MB
+ c0e2f2ecce6a Extracting 11.93MB
+ c0e2f2ecce6a Extracting 12.39MB
+ c0e2f2ecce6a Extracting 13.3MB
+ c0e2f2ecce6a Extracting 13.76MB
+ c0e2f2ecce6a Extracting 14.22MB
+ c0e2f2ecce6a Extracting 14.68MB
+ c0e2f2ecce6a Extracting 15.14MB
+ c0e2f2ecce6a Extracting 15.6MB
+ c0e2f2ecce6a Extracting 16.06MB
+ c0e2f2ecce6a Extracting 16.52MB
+ c0e2f2ecce6a Extracting 16.97MB
+ c0e2f2ecce6a Extracting 17.43MB
+ c0e2f2ecce6a Extracting 17.89MB
+ c0e2f2ecce6a Extracting 18.35MB
+ c0e2f2ecce6a Extracting 18.81MB
+ c0e2f2ecce6a Extracting 19.27MB
+ c0e2f2ecce6a Extracting 19.73MB
+ c0e2f2ecce6a Extracting 20.19MB
+ c0e2f2ecce6a Extracting 20.64MB
+ c0e2f2ecce6a Extracting 21.1MB
+ c0e2f2ecce6a Extracting 21.56MB
+ c0e2f2ecce6a Extracting 22.02MB
+ c0e2f2ecce6a Extracting 22.48MB
+ c0e2f2ecce6a Extracting 22.94MB
+ c0e2f2ecce6a Extracting 23.4MB
+ c0e2f2ecce6a Extracting 23.86MB
+ c0e2f2ecce6a Extracting 24.31MB
+ c0e2f2ecce6a Extracting 24.77MB
+ c0e2f2ecce6a Extracting 25.23MB
+ c0e2f2ecce6a Extracting 25.69MB
+ c0e2f2ecce6a Extracting 26.15MB
+ c0e2f2ecce6a Extracting 26.61MB
+ c0e2f2ecce6a Extracting 27.07MB
+ c0e2f2ecce6a Extracting 27.53MB
+ c0e2f2ecce6a Extracting 27.98MB
+ c0e2f2ecce6a Extracting 28.44MB
+ c0e2f2ecce6a Extracting 28.9MB
+ c0e2f2ecce6a Extracting 29.36MB
+ c0e2f2ecce6a Extracting 29.82MB
+ c0e2f2ecce6a Extracting 30.28MB
+ c0e2f2ecce6a Extracting 30.74MB
+ c0e2f2ecce6a Extracting 31.2MB
+ c0e2f2ecce6a Extracting 31.65MB
+ c0e2f2ecce6a Extracting 32.11MB
+ c0e2f2ecce6a Extracting 32.57MB
+ c0e2f2ecce6a Extracting 33.03MB
+ c0e2f2ecce6a Extracting 33.49MB
+ c0e2f2ecce6a Extracting 33.95MB
+ c0e2f2ecce6a Extracting 34.87MB
+ c0e2f2ecce6a Extracting 35.78MB
+ c0e2f2ecce6a Extracting 36.24MB
+ c0e2f2ecce6a Extracting 36.7MB
+ c0e2f2ecce6a Extracting 37.16MB
+ c0e2f2ecce6a Extracting 37.62MB
+ c0e2f2ecce6a Extracting 38.08MB
+ c0e2f2ecce6a Extracting 38.54MB
+ c0e2f2ecce6a Extracting 38.99MB
+ c0e2f2ecce6a Extracting 39.45MB
+ c0e2f2ecce6a Extracting 39.91MB
+ c0e2f2ecce6a Extracting 40.37MB
+ c0e2f2ecce6a Extracting 40.83MB
+ c0e2f2ecce6a Extracting 41.29MB
+ c0e2f2ecce6a Extracting 41.75MB
+ c0e2f2ecce6a Extracting 42.21MB
+ c0e2f2ecce6a Extracting 42.66MB
+ c0e2f2ecce6a Extracting 42.93MB
+ c0e2f2ecce6a Pull complete 0B
+ 15e4368f4151 Extracting 161B
+ 15e4368f4151 Extracting 161B
+ 15e4368f4151 Pull complete 0B
+ 7d00f2f50609 Extracting 9.184kB
+ 7d00f2f50609 Extracting 9.184kB
+ 7d00f2f50609 Pull complete 0B
+ 4f4fb700ef54 Extracting 32B
+ 4f4fb700ef54 Extracting 32B
+ 4f4fb700ef54 Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641 Pulled 
+ Network heat-pump-warranty__fbv79xw__env_default Creating 
+ Network heat-pump-warranty__fbv79xw__env_default Created 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-main-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-main-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Error dependency warranty-inbox failed to start
+ Container heat-pump-warranty__fbv79xw__env-main-1 not started: condition "service_healthy" of service "warranty-inbox" not met 
+dependency failed to start: container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 is unhealthy
+. Stderr: None. 
+Collecting main service artifacts
+compose cp failed; retrying download with engine cp: Docker compose command failed for environment heat-pump-warranty. Command: docker compose --project-name heat-pump-warranty__fbv79xw__env --project-directory /root/tb/tasks/terminal-bench/heat-pump-warranty/environment -f /tmp/tmpf3o88t58/heat-pump-warranty__FBV79XW__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/heat-pump-warranty/environment/docker-compose.yaml -f /tmp/tmpz2rf4sqo/docker-compose-environment.json -f /tmp/tmp2ogzaaz8/docker-compose-mounts.json cp main:/logs/artifacts /tmp/harbor-download-ckkzgqje/file. Return code: 1. Stdout:  heat-pump-warranty__fbv79xw__env-main-1 Copying heat-pump-warranty__fbv79xw__env-main-1:/logs/artifacts to /tmp/harbor-download-ckkzgqje/file
+Error response from daemon: Could not find the file /logs/artifacts in container 4970ca4202d807da12a7ebc2e2940cde3f3b64b918b02d65ed0b365b6c738d40
+. Stderr: None. 
+Failed to download artifact '/logs/artifacts' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1954, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1960, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1224, in start
+    await self._run_docker_compose_command(["up", *runtime.up_args])
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 898, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment heat-pump-warranty. Command: docker compose --project-name heat-pump-warranty__fbv79xw__env --project-directory /root/tb/tasks/terminal-bench/heat-pump-warranty/environment -f /tmp/tmpf3o88t58/heat-pump-warranty__FBV79XW__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/heat-pump-warranty/environment/docker-compose.yaml -f /tmp/tmpz2rf4sqo/docker-compose-environment.json -f /tmp/tmp2ogzaaz8/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  Image harborframework/terminal-bench:heat-pump-warranty-sidecar-document-vault-c16a695d6f22ae05@sha256:f2cd14d5bdf2a6836bb3da4ba1e99a51a554efea94cdbb0845847a8b76a5a49c Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-portal-bb4fae55ffbcf3e0@sha256:95655e2000a1b5e9eeadb1a4479cb56828efe3892408f7779fec7f3485521bf8 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-returns-ledger-0a88eaf506620b9f@sha256:95bfc76c7aad4c1e683f25b7d5559c042bfb4d68a0a1420f962cd5fded1a0f82 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-compliance-ledger-70c3f5e92112b1ff@sha256:f5dda15b1cfabd351aaba5d2dea56883f5243d9a0071e55d772e8b3089447c4a Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-asset-ledger-299357b1d109820e@sha256:f6ce1fd9b3d24332bdfcb0c5da46827f0ada80437b08bcca5abd3ef82af682ae Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-inbox-b28880ceb8be43c4@sha256:91af336621427380e4e3f8a87dbade4c2697bd9d539bd06f041986275342f4ff Pulling 
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 5c21337b2448 Pulling fs layer 0B
+ 8def98961a31 Pulling fs layer 0B
+ ad232412d02e Pulling fs layer 0B
+ d27f8028fd3f Pulling fs layer 0B
+ 7dbd49ed33e6 Pulling fs layer 0B
+ b7e394a5ceca Pulling fs layer 0B
+ 5c21337b2448 Waiting 0B
+ 8def98961a31 Waiting 0B
+ ad232412d02e Waiting 0B
+ d27f8028fd3f Waiting 0B
+ 7dbd49ed33e6 Waiting 0B
+ b7e394a5ceca Waiting 0B
+ 5c21337b2448 Pulling fs layer 0B
+ 8def98961a31 Pulling fs layer 0B
+ ad232412d02e Pulling fs layer 0B
+ d27f8028fd3f Pulling fs layer 0B
+ a1fd35831d72 Pulling fs layer 0B
+ ed17758e0165 Pulling fs layer 0B
+ 5c21337b2448 Waiting 0B
+ 8def98961a31 Waiting 0B
+ ad232412d02e Waiting 0B
+ d27f8028fd3f Waiting 0B
+ a1fd35831d72 Waiting 0B
+ ed17758e0165 Waiting 0B
+ 6b37362b3da7 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 4a43a40b039e Already exists 0B
+ f55a160c22e1 Pulling fs layer 0B
+ 0578c82769d4 Pulling fs layer 0B
+ 6f19a38d9849 Pulling fs layer 0B
+ f55a160c22e1 Waiting 0B
+ 0578c82769d4 Waiting 0B
+ 6f19a38d9849 Waiting 0B
+ 3d9fb7471420 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ fbdc73e80829 Pulling fs layer 0B
+ fbdc73e80829 Waiting 0B
+ afa4bc8cac52 Pulling fs layer 0B
+ afa4bc8cac52 Waiting 0B
+ 13bdb89dd38f Pulling fs layer 0B
+ 13bdb89dd38f Waiting 0B
+ fbdc73e80829 Pulling fs layer 0B
+ 2608bc795d7e Pulling fs layer 0B
+ 74ced5e5a03c Pulling fs layer 0B
+ fbdc73e80829 Waiting 0B
+ 74ced5e5a03c Waiting 0B
+ be44d28c2c03 Pulling fs layer 0B
+ c3801d4b8f51 Pulling fs layer 0B
+ 1223a416ed89 Pulling fs layer 0B
+ 4a43a40b039e Already exists 0B
+ e9e27a4906dd Pulling fs layer 0B
+ be44d28c2c03 Waiting 0B
+ c3801d4b8f51 Waiting 0B
+ 1223a416ed89 Waiting 0B
+ e9e27a4906dd Waiting 0B
+ c0e2f2ecce6a Pulling fs layer 0B
+ c0e2f2ecce6a Waiting 0B
+ 15e4368f4151 Pulling fs layer 0B
+ 7d00f2f50609 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 15e4368f4151 Waiting 0B
+ 7d00f2f50609 Waiting 0B
+ 4f4fb700ef54 Waiting 0B
+ 5c21337b2448 Downloading 16.38kB
+ 5c21337b2448 Downloading 16.38kB
+ 5c21337b2448 Downloading 259.9kB
+ 5c21337b2448 Downloading 259.9kB
+ 5c21337b2448 Verifying Checksum 0B
+ 5c21337b2448 Download complete 0B
+ 5c21337b2448 Verifying Checksum 0B
+ 5c21337b2448 Download complete 0B
+ 5c21337b2448 Extracting 32.77kB
+ 5c21337b2448 Extracting 32.77kB
+ 5c21337b2448 Extracting 65.54kB
+ 5c21337b2448 Extracting 65.54kB
+ 8def98961a31 Downloading 128.5kB
+ 8def98961a31 Downloading 128.5kB
+ 8def98961a31 Downloading 378.2kB
+ 8def98961a31 Downloading 378.2kB
+ 5c21337b2448 Extracting 98.3kB
+ 5c21337b2448 Extracting 98.3kB
+ 8def98961a31 Downloading 1.784MB
+ 8def98961a31 Downloading 1.784MB
+ 8def98961a31 Downloading 1.915MB
+ 8def98961a31 Downloading 1.915MB
+ 8def98961a31 Downloading 2.041MB
+ 8def98961a31 Downloading 2.041MB
+ 8def98961a31 Downloading 2.811MB
+ 8def98961a31 Downloading 2.811MB
+ 5c21337b2448 Extracting 131.1kB
+ 5c21337b2448 Extracting 131.1kB
+ 8def98961a31 Downloading 3.061MB
+ 8def98961a31 Downloading 3.061MB
+ 8def98961a31 Downloading 3.44MB
+ 8def98961a31 Downloading 3.44MB
+ 5c21337b2448 Extracting 163.8kB
+ 5c21337b2448 Extracting 163.8kB
+ 5c21337b2448 Extracting 196.6kB
+ 5c21337b2448 Extracting 196.6kB
+ 5c21337b2448 Extracting 491.5kB
+ 5c21337b2448 Extracting 491.5kB
+ 8def98961a31 Downloading 4.462MB
+ 8def98961a31 Downloading 4.462MB
+ 5c21337b2448 Extracting 655.4kB
+ 5c21337b2448 Extracting 655.4kB
+ 8def98961a31 Downloading 4.714MB
+ 8def98961a31 Downloading 4.714MB
+ 8def98961a31 Downloading 5.091MB
+ 8def98961a31 Downloading 5.091MB
+ 8def98961a31 Downloading 5.609MB
+ 8def98961a31 Downloading 5.609MB
+ 5c21337b2448 Extracting 688.1kB
+ 5c21337b2448 Extracting 688.1kB
+ 8def98961a31 Downloading 6.12MB
+ 8def98961a31 Downloading 6.12MB
+ 5c21337b2448 Extracting 753.7kB
+ 5c21337b2448 Extracting 753.7kB
+ 8def98961a31 Downloading 6.246MB
+ 8def98961a31 Downloading 6.246MB
+ 5c21337b2448 Extracting 786.4kB
+ 5c21337b2448 Extracting 786.4kB
+ 8def98961a31 Downloading 6.497MB
+ 8def98961a31 Downloading 6.497MB
+ 8def98961a31 Downloading 6.623MB
+ 8def98961a31 Downloading 6.623MB
+ 5c21337b2448 Extracting 884.7kB
+ 5c21337b2448 Extracting 884.7kB
+ 8def98961a31 Downloading 6.894MB
+ 8def98961a31 Downloading 6.894MB
+ 8def98961a31 Downloading 7.426MB
+ 8def98961a31 Downloading 7.426MB
+ 5c21337b2448 Extracting 917.5kB
+ 5c21337b2448 Extracting 917.5kB
+ 5c21337b2448 Extracting 950.3kB
+ 5c21337b2448 Extracting 950.3kB
+ 5c21337b2448 Extracting 983kB
+ 5c21337b2448 Extracting 983kB
+ 8def98961a31 Downloading 7.554MB
+ 8def98961a31 Downloading 7.554MB
+ 8def98961a31 Downloading 7.683MB
+ 8def98961a31 Downloading 7.683MB
+ 8def98961a31 Downloading 7.811MB
+ 8def98961a31 Downloading 7.811MB
+ 8def98961a31 Downloading 8.203MB
+ 8def98961a31 Downloading 8.203MB
+ 5c21337b2448 Extracting 1.016MB
+ 5c21337b2448 Extracting 1.016MB
+ 8def98961a31 Downloading 8.334MB
+ 8def98961a31 Downloading 8.334MB
+ 5c21337b2448 Extracting 1.049MB
+ 5c21337b2448 Extracting 1.049MB
+ 5c21337b2448 Extracting 1.212MB
+ 5c21337b2448 Extracting 1.212MB
+ 8def98961a31 Downloading 8.465MB
+ 8def98961a31 Downloading 8.465MB
+ 5c21337b2448 Extracting 1.245MB
+ 5c21337b2448 Extracting 1.245MB
+ 5c21337b2448 Extracting 1.278MB
+ 5c21337b2448 Extracting 1.278MB
+ 8def98961a31 Downloading 8.599MB
+ 8def98961a31 Downloading 8.599MB
+ 8def98961a31 Downloading 8.851MB
+ 8def98961a31 Downloading 8.851MB
+ 8def98961a31 Downloading 9.239MB
+ 8def98961a31 Downloading 9.239MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 8def98961a31 Downloading 9.37MB
+ 8def98961a31 Downloading 9.37MB
+ 5c21337b2448 Pull complete 0B
+ 5c21337b2448 Pull complete 0B
+ 8def98961a31 Downloading 9.501MB
+ 8def98961a31 Downloading 9.501MB
+ 8def98961a31 Downloading 9.632MB
+ 8def98961a31 Downloading 9.632MB
+ 8def98961a31 Downloading 9.763MB
+ 8def98961a31 Downloading 9.763MB
+ 8def98961a31 Downloading 11.87MB
+ 8def98961a31 Downloading 11.87MB
+ 8def98961a31 Downloading 12MB
+ 8def98961a31 Downloading 12MB
+ 8def98961a31 Downloading 12.13MB
+ 8def98961a31 Downloading 12.13MB
+ 8def98961a31 Downloading 12.27MB
+ 8def98961a31 Download complete 0B
+ 8def98961a31 Downloading 12.27MB
+ 8def98961a31 Download complete 0B
+ ad232412d02e Downloading 249B
+ ad232412d02e Verifying Checksum 0B
+ ad232412d02e Download complete 0B
+ ad232412d02e Verifying Checksum 0B
+ ad232412d02e Download complete 0B
+ d27f8028fd3f Downloading 93B
+ d27f8028fd3f Downloading 93B
+ d27f8028fd3f Verifying Checksum 0B
+ d27f8028fd3f Download complete 0B
+ d27f8028fd3f Verifying Checksum 0B
+ d27f8028fd3f Download complete 0B
+ 8def98961a31 Extracting 131.1kB
+ 8def98961a31 Extracting 131.1kB
+ 7dbd49ed33e6 Downloading 1.194kB
+ 7dbd49ed33e6 Verifying Checksum 0B
+ 7dbd49ed33e6 Download complete 0B
+ 8def98961a31 Extracting 262.1kB
+ 8def98961a31 Extracting 262.1kB
+ b7e394a5ceca Downloading 638B
+ b7e394a5ceca Download complete 0B
+ 8def98961a31 Extracting 393.2kB
+ 8def98961a31 Extracting 393.2kB
+ a1fd35831d72 Downloading 1.07kB
+ a1fd35831d72 Verifying Checksum 0B
+ a1fd35831d72 Download complete 0B
+ ed17758e0165 Downloading 1.057kB
+ ed17758e0165 Verifying Checksum 0B
+ ed17758e0165 Download complete 0B
+ 8def98961a31 Extracting 524.3kB
+ 8def98961a31 Extracting 524.3kB
+ f55a160c22e1 Downloading 128B
+ f55a160c22e1 Verifying Checksum 0B
+ f55a160c22e1 Download complete 0B
+ f55a160c22e1 Extracting 128B
+ f55a160c22e1 Extracting 128B
+ f55a160c22e1 Pull complete 0B
+ 0578c82769d4 Downloading 1.859kB
+ 0578c82769d4 Verifying Checksum 0B
+ 0578c82769d4 Download complete 0B
+ 0578c82769d4 Extracting 1.859kB
+ 0578c82769d4 Extracting 1.859kB
+ 6f19a38d9849 Downloading 2.132kB
+ 6f19a38d9849 Verifying Checksum 0B
+ 6f19a38d9849 Download complete 0B
+ 0578c82769d4 Pull complete 0B
+ 6f19a38d9849 Extracting 2.132kB
+ fbdc73e80829 Downloading 111B
+ fbdc73e80829 Downloading 111B
+ fbdc73e80829 Verifying Checksum 0B
+ fbdc73e80829 Verifying Checksum 0B
+ fbdc73e80829 Download complete 0B
+ fbdc73e80829 Download complete 0B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Extracting 111B
+ afa4bc8cac52 Downloading 3.502kB
+ afa4bc8cac52 Downloading 5.776kB
+ afa4bc8cac52 Download complete 0B
+ 6f19a38d9849 Extracting 2.132kB
+ 6f19a38d9849 Pull complete 0B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Pull complete 0B
+ fbdc73e80829 Pull complete 0B
+ 13bdb89dd38f Downloading 1.809kB
+ 13bdb89dd38f Download complete 0B
+ afa4bc8cac52 Extracting 5.776kB
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-portal-bb4fae55ffbcf3e0@sha256:95655e2000a1b5e9eeadb1a4479cb56828efe3892408f7779fec7f3485521bf8 Pulled 
+ afa4bc8cac52 Extracting 5.776kB
+ 2608bc795d7e Downloading 799B
+ 2608bc795d7e Verifying Checksum 0B
+ 2608bc795d7e Download complete 0B
+ 2608bc795d7e Extracting 799B
+ afa4bc8cac52 Pull complete 0B
+ 13bdb89dd38f Extracting 1.809kB
+ 13bdb89dd38f Extracting 1.809kB
+ 13bdb89dd38f Pull complete 0B
+ 2608bc795d7e Extracting 799B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-asset-ledger-299357b1d109820e@sha256:f6ce1fd9b3d24332bdfcb0c5da46827f0ada80437b08bcca5abd3ef82af682ae Pulled 
+ 74ced5e5a03c Downloading 1.101kB
+ 2608bc795d7e Pull complete 0B
+ 74ced5e5a03c Verifying Checksum 0B
+ 74ced5e5a03c Download complete 0B
+ 74ced5e5a03c Extracting 1.101kB
+ 74ced5e5a03c Extracting 1.101kB
+ 8def98961a31 Extracting 655.4kB
+ 8def98961a31 Extracting 655.4kB
+ 74ced5e5a03c Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-returns-ledger-0a88eaf506620b9f@sha256:95bfc76c7aad4c1e683f25b7d5559c042bfb4d68a0a1420f962cd5fded1a0f82 Pulled 
+ be44d28c2c03 Downloading 131B
+ be44d28c2c03 Download complete 0B
+ be44d28c2c03 Extracting 131B
+ be44d28c2c03 Extracting 131B
+ be44d28c2c03 Pull complete 0B
+ c3801d4b8f51 Downloading 3.502kB
+ c3801d4b8f51 Downloading 3.753kB
+ c3801d4b8f51 Verifying Checksum 0B
+ c3801d4b8f51 Download complete 0B
+ c3801d4b8f51 Extracting 3.753kB
+ 1223a416ed89 Downloading 65.54kB
+ 1223a416ed89 Downloading 194.1kB
+ c3801d4b8f51 Extracting 3.753kB
+ c3801d4b8f51 Pull complete 0B
+ 8def98961a31 Extracting 786.4kB
+ 8def98961a31 Extracting 786.4kB
+ 1223a416ed89 Downloading 259.5kB
+ 1223a416ed89 Downloading 325.1kB
+ 1223a416ed89 Downloading 388.1kB
+ 1223a416ed89 Downloading 452.3kB
+ 1223a416ed89 Downloading 516.6kB
+ 8def98961a31 Extracting 917.5kB
+ 8def98961a31 Extracting 917.5kB
+ 1223a416ed89 Downloading 580.8kB
+ 1223a416ed89 Downloading 709.4kB
+ 8def98961a31 Extracting 1.049MB
+ 8def98961a31 Extracting 1.049MB
+ 1223a416ed89 Downloading 773.6kB
+ 8def98961a31 Extracting 1.18MB
+ 8def98961a31 Extracting 1.18MB
+ 8def98961a31 Extracting 1.442MB
+ 8def98961a31 Extracting 1.442MB
+ 8def98961a31 Extracting 1.835MB
+ 8def98961a31 Extracting 1.835MB
+ 1223a416ed89 Downloading 837.9kB
+ 1223a416ed89 Downloading 905kB
+ 1223a416ed89 Downloading 1.035MB
+ 8def98961a31 Extracting 1.966MB
+ 8def98961a31 Extracting 1.966MB
+ 1223a416ed89 Downloading 1.231MB
+ 8def98961a31 Extracting 2.097MB
+ 8def98961a31 Extracting 2.097MB
+ 1223a416ed89 Downloading 1.297MB
+ 8def98961a31 Extracting 2.228MB
+ 8def98961a31 Extracting 2.228MB
+ 1223a416ed89 Downloading 1.494MB
+ 1223a416ed89 Downloading 1.559MB
+ 1223a416ed89 Downloading 1.625MB
+ 8def98961a31 Extracting 2.359MB
+ 8def98961a31 Extracting 2.359MB
+ 1223a416ed89 Downloading 1.69MB
+ 8def98961a31 Extracting 2.621MB
+ 8def98961a31 Extracting 2.621MB
+ 1223a416ed89 Downloading 1.756MB
+ 1223a416ed89 Downloading 2.017MB
+ 1223a416ed89 Downloading 2.149MB
+ 1223a416ed89 Downloading 2.214MB
+ 8def98961a31 Extracting 2.753MB
+ 8def98961a31 Extracting 2.753MB
+ 1223a416ed89 Downloading 2.279MB
+ e9e27a4906dd Downloading 1.764kB
+ e9e27a4906dd Verifying Checksum 0B
+ e9e27a4906dd Download complete 0B
+ 1223a416ed89 Downloading 2.869MB
+ 8def98961a31 Extracting 2.884MB
+ 8def98961a31 Extracting 2.884MB
+ 1223a416ed89 Downloading 2.935MB
+ 1223a416ed89 Downloading 3.799MB
+ c0e2f2ecce6a Downloading 442.4kB
+ 1223a416ed89 Verifying Checksum 0B
+ 1223a416ed89 Download complete 0B
+ c0e2f2ecce6a Downloading 2.638MB
+ 8def98961a31 Extracting 3.015MB
+ 8def98961a31 Extracting 3.015MB
+ c0e2f2ecce6a Downloading 3.071MB
+ 8def98961a31 Extracting 3.146MB
+ 8def98961a31 Extracting 3.146MB
+ c0e2f2ecce6a Downloading 5.708MB
+ 15e4368f4151 Downloading 161B
+ 15e4368f4151 Download complete 0B
+ c0e2f2ecce6a Downloading 8.347MB
+ 7d00f2f50609 Downloading 3.502kB
+ 7d00f2f50609 Download complete 0B
+ c0e2f2ecce6a Downloading 10.55MB
+ 4f4fb700ef54 Downloading 32B
+ 4f4fb700ef54 Verifying Checksum 0B
+ 4f4fb700ef54 Download complete 0B
+ c0e2f2ecce6a Downloading 11.87MB
+ c0e2f2ecce6a Downloading 12.31MB
+ c0e2f2ecce6a Downloading 12.75MB
+ 8def98961a31 Extracting 3.277MB
+ 8def98961a31 Extracting 3.277MB
+ 8def98961a31 Extracting 3.408MB
+ 8def98961a31 Extracting 3.408MB
+ 8def98961a31 Extracting 3.539MB
+ 8def98961a31 Extracting 3.539MB
+ c0e2f2ecce6a Downloading 14.08MB
+ c0e2f2ecce6a Downloading 14.52MB
+ c0e2f2ecce6a Downloading 16.28MB
+ c0e2f2ecce6a Downloading 18.03MB
+ 1223a416ed89 Extracting 65.54kB
+ 1223a416ed89 Extracting 1.311MB
+ 1223a416ed89 Extracting 1.835MB
+ 1223a416ed89 Extracting 2.425MB
+ 1223a416ed89 Extracting 3.146MB
+ c0e2f2ecce6a Downloading 20.23MB
+ 1223a416ed89 Extracting 3.211MB
+ c0e2f2ecce6a Downloading 20.68MB
+ 1223a416ed89 Extracting 3.277MB
+ 8def98961a31 Extracting 3.67MB
+ 8def98961a31 Extracting 3.67MB
+ 1223a416ed89 Extracting 3.342MB
+ 1223a416ed89 Extracting 3.408MB
+ c0e2f2ecce6a Downloading 21.12MB
+ 1223a416ed89 Extracting 3.473MB
+ 8def98961a31 Extracting 3.801MB
+ 8def98961a31 Extracting 3.801MB
+ 1223a416ed89 Extracting 3.539MB
+ 8def98961a31 Extracting 3.932MB
+ 8def98961a31 Extracting 3.932MB
+ 1223a416ed89 Extracting 3.604MB
+ c0e2f2ecce6a Downloading 21.55MB
+ c0e2f2ecce6a Downloading 23.31MB
+ 1223a416ed89 Extracting 4.391MB
+ 8def98961a31 Extracting 4.063MB
+ 8def98961a31 Extracting 4.063MB
+ 8def98961a31 Extracting 4.588MB
+ 8def98961a31 Extracting 4.588MB
+ 1223a416ed89 Extracting 5.112MB
+ 8def98961a31 Extracting 5.374MB
+ 8def98961a31 Extracting 5.374MB
+ c0e2f2ecce6a Downloading 25.49MB
+ 1223a416ed89 Extracting 5.177MB
+ 8def98961a31 Extracting 5.898MB
+ 8def98961a31 Extracting 5.898MB
+ 1223a416ed89 Extracting 5.243MB
+ 1223a416ed89 Extracting 5.505MB
+ c0e2f2ecce6a Downloading 26.37MB
+ 1223a416ed89 Extracting 5.571MB
+ 1223a416ed89 Extracting 5.636MB
+ 1223a416ed89 Extracting 5.898MB
+ 8def98961a31 Extracting 6.029MB
+ 8def98961a31 Extracting 6.029MB
+ c0e2f2ecce6a Downloading 26.81MB
+ 1223a416ed89 Extracting 5.928MB
+ 1223a416ed89 Pull complete 0B
+ e9e27a4906dd Extracting 1.764kB
+ e9e27a4906dd Extracting 1.764kB
+ e9e27a4906dd Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-document-vault-c16a695d6f22ae05@sha256:f2cd14d5bdf2a6836bb3da4ba1e99a51a554efea94cdbb0845847a8b76a5a49c Pulled 
+ 8def98961a31 Extracting 6.16MB
+ 8def98961a31 Extracting 6.16MB
+ 8def98961a31 Extracting 6.291MB
+ 8def98961a31 Extracting 6.291MB
+ 8def98961a31 Extracting 6.423MB
+ 8def98961a31 Extracting 6.423MB
+ c0e2f2ecce6a Downloading 27.24MB
+ c0e2f2ecce6a Downloading 27.68MB
+ c0e2f2ecce6a Downloading 29MB
+ c0e2f2ecce6a Downloading 29.44MB
+ c0e2f2ecce6a Downloading 31.21MB
+ 8def98961a31 Extracting 6.554MB
+ 8def98961a31 Extracting 6.554MB
+ c0e2f2ecce6a Downloading 32.08MB
+ 8def98961a31 Extracting 6.947MB
+ 8def98961a31 Extracting 6.947MB
+ c0e2f2ecce6a Downloading 32.52MB
+ c0e2f2ecce6a Downloading 33.84MB
+ 8def98961a31 Extracting 7.078MB
+ 8def98961a31 Extracting 7.078MB
+ c0e2f2ecce6a Downloading 35.6MB
+ 8def98961a31 Extracting 7.34MB
+ 8def98961a31 Extracting 7.34MB
+ c0e2f2ecce6a Downloading 36.03MB
+ c0e2f2ecce6a Downloading 36.47MB
+ 8def98961a31 Extracting 7.471MB
+ 8def98961a31 Extracting 7.471MB
+ 8def98961a31 Extracting 7.733MB
+ 8def98961a31 Extracting 7.733MB
+ 8def98961a31 Extracting 7.864MB
+ 8def98961a31 Extracting 7.864MB
+ c0e2f2ecce6a Downloading 36.91MB
+ 8def98961a31 Extracting 8.126MB
+ 8def98961a31 Extracting 8.126MB
+ 8def98961a31 Extracting 8.258MB
+ 8def98961a31 Extracting 8.258MB
+ 8def98961a31 Extracting 8.389MB
+ 8def98961a31 Extracting 8.389MB
+ c0e2f2ecce6a Downloading 37.35MB
+ c0e2f2ecce6a Downloading 37.79MB
+ c0e2f2ecce6a Downloading 38.23MB
+ c0e2f2ecce6a Downloading 38.67MB
+ c0e2f2ecce6a Downloading 39.1MB
+ c0e2f2ecce6a Downloading 39.54MB
+ c0e2f2ecce6a Downloading 39.97MB
+ c0e2f2ecce6a Downloading 40.84MB
+ c0e2f2ecce6a Downloading 41.29MB
+ 8def98961a31 Extracting 8.52MB
+ 8def98961a31 Extracting 8.52MB
+ 8def98961a31 Extracting 8.782MB
+ 8def98961a31 Extracting 8.782MB
+ 8def98961a31 Extracting 8.913MB
+ 8def98961a31 Extracting 8.913MB
+ 8def98961a31 Extracting 9.175MB
+ 8def98961a31 Extracting 9.175MB
+ 8def98961a31 Extracting 9.437MB
+ 8def98961a31 Extracting 9.437MB
+ c0e2f2ecce6a Downloading 41.73MB
+ 8def98961a31 Extracting 9.568MB
+ 8def98961a31 Extracting 9.568MB
+ c0e2f2ecce6a Downloading 42.17MB
+ 8def98961a31 Extracting 9.699MB
+ c0e2f2ecce6a Downloading 42.61MB
+ 8def98961a31 Extracting 9.699MB
+ 8def98961a31 Extracting 9.83MB
+ 8def98961a31 Extracting 9.83MB
+ c0e2f2ecce6a Verifying Checksum 0B
+ c0e2f2ecce6a Download complete 0B
+ 8def98961a31 Extracting 9.961MB
+ 8def98961a31 Extracting 9.961MB
+ 8def98961a31 Extracting 10.22MB
+ 8def98961a31 Extracting 10.22MB
+ 8def98961a31 Extracting 10.49MB
+ 8def98961a31 Extracting 10.49MB
+ c0e2f2ecce6a Extracting 458.8kB
+ 8def98961a31 Extracting 10.62MB
+ 8def98961a31 Extracting 10.62MB
+ c0e2f2ecce6a Extracting 917.5kB
+ c0e2f2ecce6a Extracting 1.376MB
+ 8def98961a31 Extracting 10.75MB
+ 8def98961a31 Extracting 10.75MB
+ c0e2f2ecce6a Extracting 1.835MB
+ 8def98961a31 Extracting 10.88MB
+ 8def98961a31 Extracting 10.88MB
+ c0e2f2ecce6a Extracting 2.294MB
+ c0e2f2ecce6a Extracting 2.753MB
+ 8def98961a31 Extracting 11.01MB
+ 8def98961a31 Extracting 11.01MB
+ c0e2f2ecce6a Extracting 3.211MB
+ 8def98961a31 Extracting 11.14MB
+ 8def98961a31 Extracting 11.14MB
+ 8def98961a31 Extracting 11.27MB
+ 8def98961a31 Extracting 11.27MB
+ 8def98961a31 Extracting 11.4MB
+ 8def98961a31 Extracting 11.4MB
+ 8def98961a31 Extracting 11.53MB
+ 8def98961a31 Extracting 11.53MB
+ 8def98961a31 Extracting 11.67MB
+ 8def98961a31 Extracting 11.67MB
+ c0e2f2ecce6a Extracting 3.67MB
+ 8def98961a31 Extracting 11.8MB
+ 8def98961a31 Extracting 11.8MB
+ c0e2f2ecce6a Extracting 4.129MB
+ 8def98961a31 Extracting 11.93MB
+ 8def98961a31 Extracting 11.93MB
+ 8def98961a31 Extracting 12.06MB
+ 8def98961a31 Extracting 12.06MB
+ c0e2f2ecce6a Extracting 4.588MB
+ 8def98961a31 Extracting 12.32MB
+ 8def98961a31 Extracting 12.32MB
+ c0e2f2ecce6a Extracting 5.046MB
+ c0e2f2ecce6a Extracting 5.505MB
+ c0e2f2ecce6a Extracting 5.964MB
+ 8def98961a31 Extracting 12.36MB
+ 8def98961a31 Extracting 12.36MB
+ 8def98961a31 Pull complete 0B
+ 8def98961a31 Pull complete 0B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Pull complete 0B
+ ad232412d02e Pull complete 0B
+ c0e2f2ecce6a Extracting 6.423MB
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Pull complete 0B
+ d27f8028fd3f Pull complete 0B
+ a1fd35831d72 Extracting 1.07kB
+ 7dbd49ed33e6 Extracting 1.194kB
+ a1fd35831d72 Extracting 1.07kB
+ 7dbd49ed33e6 Extracting 1.194kB
+ 7dbd49ed33e6 Pull complete 0B
+ b7e394a5ceca Extracting 638B
+ b7e394a5ceca Extracting 638B
+ a1fd35831d72 Pull complete 0B
+ ed17758e0165 Extracting 1.057kB
+ b7e394a5ceca Pull complete 0B
+ ed17758e0165 Extracting 1.057kB
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-compliance-ledger-70c3f5e92112b1ff@sha256:f5dda15b1cfabd351aaba5d2dea56883f5243d9a0071e55d772e8b3089447c4a Pulled 
+ ed17758e0165 Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-inbox-b28880ceb8be43c4@sha256:91af336621427380e4e3f8a87dbade4c2697bd9d539bd06f041986275342f4ff Pulled 
+ c0e2f2ecce6a Extracting 6.881MB
+ c0e2f2ecce6a Extracting 7.34MB
+ c0e2f2ecce6a Extracting 7.799MB
+ c0e2f2ecce6a Extracting 8.258MB
+ c0e2f2ecce6a Extracting 8.716MB
+ c0e2f2ecce6a Extracting 9.175MB
+ c0e2f2ecce6a Extracting 9.634MB
+ c0e2f2ecce6a Extracting 10.09MB
+ c0e2f2ecce6a Extracting 10.55MB
+ c0e2f2ecce6a Extracting 11.01MB
+ c0e2f2ecce6a Extracting 11.47MB
+ c0e2f2ecce6a Extracting 11.93MB
+ c0e2f2ecce6a Extracting 12.39MB
+ c0e2f2ecce6a Extracting 13.3MB
+ c0e2f2ecce6a Extracting 13.76MB
+ c0e2f2ecce6a Extracting 14.22MB
+ c0e2f2ecce6a Extracting 14.68MB
+ c0e2f2ecce6a Extracting 15.14MB
+ c0e2f2ecce6a Extracting 15.6MB
+ c0e2f2ecce6a Extracting 16.06MB
+ c0e2f2ecce6a Extracting 16.52MB
+ c0e2f2ecce6a Extracting 16.97MB
+ c0e2f2ecce6a Extracting 17.43MB
+ c0e2f2ecce6a Extracting 17.89MB
+ c0e2f2ecce6a Extracting 18.35MB
+ c0e2f2ecce6a Extracting 18.81MB
+ c0e2f2ecce6a Extracting 19.27MB
+ c0e2f2ecce6a Extracting 19.73MB
+ c0e2f2ecce6a Extracting 20.19MB
+ c0e2f2ecce6a Extracting 20.64MB
+ c0e2f2ecce6a Extracting 21.1MB
+ c0e2f2ecce6a Extracting 21.56MB
+ c0e2f2ecce6a Extracting 22.02MB
+ c0e2f2ecce6a Extracting 22.48MB
+ c0e2f2ecce6a Extracting 22.94MB
+ c0e2f2ecce6a Extracting 23.4MB
+ c0e2f2ecce6a Extracting 23.86MB
+ c0e2f2ecce6a Extracting 24.31MB
+ c0e2f2ecce6a Extracting 24.77MB
+ c0e2f2ecce6a Extracting 25.23MB
+ c0e2f2ecce6a Extracting 25.69MB
+ c0e2f2ecce6a Extracting 26.15MB
+ c0e2f2ecce6a Extracting 26.61MB
+ c0e2f2ecce6a Extracting 27.07MB
+ c0e2f2ecce6a Extracting 27.53MB
+ c0e2f2ecce6a Extracting 27.98MB
+ c0e2f2ecce6a Extracting 28.44MB
+ c0e2f2ecce6a Extracting 28.9MB
+ c0e2f2ecce6a Extracting 29.36MB
+ c0e2f2ecce6a Extracting 29.82MB
+ c0e2f2ecce6a Extracting 30.28MB
+ c0e2f2ecce6a Extracting 30.74MB
+ c0e2f2ecce6a Extracting 31.2MB
+ c0e2f2ecce6a Extracting 31.65MB
+ c0e2f2ecce6a Extracting 32.11MB
+ c0e2f2ecce6a Extracting 32.57MB
+ c0e2f2ecce6a Extracting 33.03MB
+ c0e2f2ecce6a Extracting 33.49MB
+ c0e2f2ecce6a Extracting 33.95MB
+ c0e2f2ecce6a Extracting 34.87MB
+ c0e2f2ecce6a Extracting 35.78MB
+ c0e2f2ecce6a Extracting 36.24MB
+ c0e2f2ecce6a Extracting 36.7MB
+ c0e2f2ecce6a Extracting 37.16MB
+ c0e2f2ecce6a Extracting 37.62MB
+ c0e2f2ecce6a Extracting 38.08MB
+ c0e2f2ecce6a Extracting 38.54MB
+ c0e2f2ecce6a Extracting 38.99MB
+ c0e2f2ecce6a Extracting 39.45MB
+ c0e2f2ecce6a Extracting 39.91MB
+ c0e2f2ecce6a Extracting 40.37MB
+ c0e2f2ecce6a Extracting 40.83MB
+ c0e2f2ecce6a Extracting 41.29MB
+ c0e2f2ecce6a Extracting 41.75MB
+ c0e2f2ecce6a Extracting 42.21MB
+ c0e2f2ecce6a Extracting 42.66MB
+ c0e2f2ecce6a Extracting 42.93MB
+ c0e2f2ecce6a Pull complete 0B
+ 15e4368f4151 Extracting 161B
+ 15e4368f4151 Extracting 161B
+ 15e4368f4151 Pull complete 0B
+ 7d00f2f50609 Extracting 9.184kB
+ 7d00f2f50609 Extracting 9.184kB
+ 7d00f2f50609 Pull complete 0B
+ 4f4fb700ef54 Extracting 32B
+ 4f4fb700ef54 Extracting 32B
+ 4f4fb700ef54 Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641 Pulled 
+ Network heat-pump-warranty__fbv79xw__env_default Creating 
+ Network heat-pump-warranty__fbv79xw__env_default Created 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-main-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-main-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Error dependency warranty-inbox failed to start
+ Container heat-pump-warranty__fbv79xw__env-main-1 not started: condition "service_healthy" of service "warranty-inbox" not met 
+dependency failed to start: container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 is unhealthy
+. Stderr: None. 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 359, in _download_artifact
+    await source_env.service_download_file(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1454, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1439, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 326, in download_file
+    await self._copy_out(service, source_path, staged)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 342, in _copy_out
+    await self._download_via_engine_cp(source_path, target, service)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 309, in _download_via_engine_cp
+    await self._engine_cp(f"{container}:{container_path}", str(target_path))
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 300, in _engine_cp
+    raise RuntimeError(
+RuntimeError: Engine cp failed ('4970ca4202d8:/logs/artifacts' -> '/tmp/harbor-download-ckkzgqje/file'): Error response from daemon: Could not find the file /logs/artifacts in container 4970ca4202d8
+
+Collecting sidecar artifacts from services: ['warranty-portal']
+compose cp failed; retrying download with engine cp: Docker compose command failed for environment heat-pump-warranty. Command: docker compose --project-name heat-pump-warranty__fbv79xw__env --project-directory /root/tb/tasks/terminal-bench/heat-pump-warranty/environment -f /tmp/tmpf3o88t58/heat-pump-warranty__FBV79XW__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/heat-pump-warranty/environment/docker-compose.yaml -f /tmp/tmpz2rf4sqo/docker-compose-environment.json -f /tmp/tmp2ogzaaz8/docker-compose-mounts.json cp warranty-portal:/audit/decision_events.jsonl /tmp/harbor-download-_m1_2mso/file. Return code: 1. Stdout:  heat-pump-warranty__fbv79xw__env-warranty-portal-1 Copying heat-pump-warranty__fbv79xw__env-warranty-portal-1:/audit/decision_events.jsonl to /tmp/harbor-download-_m1_2mso/file
+Error response from daemon: Could not find the file /audit/decision_events.jsonl in container 2167437164a26eb6d1ac91dc970dd228baf529d18070dada54042ac608b60327
+. Stderr: None. 
+Failed to download artifact '/audit/decision_events.jsonl' from service 'warranty-portal' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1954, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1960, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1224, in start
+    await self._run_docker_compose_command(["up", *runtime.up_args])
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 898, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment heat-pump-warranty. Command: docker compose --project-name heat-pump-warranty__fbv79xw__env --project-directory /root/tb/tasks/terminal-bench/heat-pump-warranty/environment -f /tmp/tmpf3o88t58/heat-pump-warranty__FBV79XW__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/heat-pump-warranty/environment/docker-compose.yaml -f /tmp/tmpz2rf4sqo/docker-compose-environment.json -f /tmp/tmp2ogzaaz8/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  Image harborframework/terminal-bench:heat-pump-warranty-sidecar-document-vault-c16a695d6f22ae05@sha256:f2cd14d5bdf2a6836bb3da4ba1e99a51a554efea94cdbb0845847a8b76a5a49c Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-portal-bb4fae55ffbcf3e0@sha256:95655e2000a1b5e9eeadb1a4479cb56828efe3892408f7779fec7f3485521bf8 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-returns-ledger-0a88eaf506620b9f@sha256:95bfc76c7aad4c1e683f25b7d5559c042bfb4d68a0a1420f962cd5fded1a0f82 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-compliance-ledger-70c3f5e92112b1ff@sha256:f5dda15b1cfabd351aaba5d2dea56883f5243d9a0071e55d772e8b3089447c4a Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-asset-ledger-299357b1d109820e@sha256:f6ce1fd9b3d24332bdfcb0c5da46827f0ada80437b08bcca5abd3ef82af682ae Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641 Pulling 
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-inbox-b28880ceb8be43c4@sha256:91af336621427380e4e3f8a87dbade4c2697bd9d539bd06f041986275342f4ff Pulling 
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 5c21337b2448 Pulling fs layer 0B
+ 8def98961a31 Pulling fs layer 0B
+ ad232412d02e Pulling fs layer 0B
+ d27f8028fd3f Pulling fs layer 0B
+ 7dbd49ed33e6 Pulling fs layer 0B
+ b7e394a5ceca Pulling fs layer 0B
+ 5c21337b2448 Waiting 0B
+ 8def98961a31 Waiting 0B
+ ad232412d02e Waiting 0B
+ d27f8028fd3f Waiting 0B
+ 7dbd49ed33e6 Waiting 0B
+ b7e394a5ceca Waiting 0B
+ 5c21337b2448 Pulling fs layer 0B
+ 8def98961a31 Pulling fs layer 0B
+ ad232412d02e Pulling fs layer 0B
+ d27f8028fd3f Pulling fs layer 0B
+ a1fd35831d72 Pulling fs layer 0B
+ ed17758e0165 Pulling fs layer 0B
+ 5c21337b2448 Waiting 0B
+ 8def98961a31 Waiting 0B
+ ad232412d02e Waiting 0B
+ d27f8028fd3f Waiting 0B
+ a1fd35831d72 Waiting 0B
+ ed17758e0165 Waiting 0B
+ 6b37362b3da7 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 4a43a40b039e Already exists 0B
+ f55a160c22e1 Pulling fs layer 0B
+ 0578c82769d4 Pulling fs layer 0B
+ 6f19a38d9849 Pulling fs layer 0B
+ f55a160c22e1 Waiting 0B
+ 0578c82769d4 Waiting 0B
+ 6f19a38d9849 Waiting 0B
+ 3d9fb7471420 Already exists 0B
+ 6b37362b3da7 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ 3d9fb7471420 Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 4a43a40b039e Already exists 0B
+ 264ba3d8ae19 Already exists 0B
+ fbdc73e80829 Pulling fs layer 0B
+ fbdc73e80829 Waiting 0B
+ afa4bc8cac52 Pulling fs layer 0B
+ afa4bc8cac52 Waiting 0B
+ 13bdb89dd38f Pulling fs layer 0B
+ 13bdb89dd38f Waiting 0B
+ fbdc73e80829 Pulling fs layer 0B
+ 2608bc795d7e Pulling fs layer 0B
+ 74ced5e5a03c Pulling fs layer 0B
+ fbdc73e80829 Waiting 0B
+ 74ced5e5a03c Waiting 0B
+ be44d28c2c03 Pulling fs layer 0B
+ c3801d4b8f51 Pulling fs layer 0B
+ 1223a416ed89 Pulling fs layer 0B
+ 4a43a40b039e Already exists 0B
+ e9e27a4906dd Pulling fs layer 0B
+ be44d28c2c03 Waiting 0B
+ c3801d4b8f51 Waiting 0B
+ 1223a416ed89 Waiting 0B
+ e9e27a4906dd Waiting 0B
+ c0e2f2ecce6a Pulling fs layer 0B
+ c0e2f2ecce6a Waiting 0B
+ 15e4368f4151 Pulling fs layer 0B
+ 7d00f2f50609 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 15e4368f4151 Waiting 0B
+ 7d00f2f50609 Waiting 0B
+ 4f4fb700ef54 Waiting 0B
+ 5c21337b2448 Downloading 16.38kB
+ 5c21337b2448 Downloading 16.38kB
+ 5c21337b2448 Downloading 259.9kB
+ 5c21337b2448 Downloading 259.9kB
+ 5c21337b2448 Verifying Checksum 0B
+ 5c21337b2448 Download complete 0B
+ 5c21337b2448 Verifying Checksum 0B
+ 5c21337b2448 Download complete 0B
+ 5c21337b2448 Extracting 32.77kB
+ 5c21337b2448 Extracting 32.77kB
+ 5c21337b2448 Extracting 65.54kB
+ 5c21337b2448 Extracting 65.54kB
+ 8def98961a31 Downloading 128.5kB
+ 8def98961a31 Downloading 128.5kB
+ 8def98961a31 Downloading 378.2kB
+ 8def98961a31 Downloading 378.2kB
+ 5c21337b2448 Extracting 98.3kB
+ 5c21337b2448 Extracting 98.3kB
+ 8def98961a31 Downloading 1.784MB
+ 8def98961a31 Downloading 1.784MB
+ 8def98961a31 Downloading 1.915MB
+ 8def98961a31 Downloading 1.915MB
+ 8def98961a31 Downloading 2.041MB
+ 8def98961a31 Downloading 2.041MB
+ 8def98961a31 Downloading 2.811MB
+ 8def98961a31 Downloading 2.811MB
+ 5c21337b2448 Extracting 131.1kB
+ 5c21337b2448 Extracting 131.1kB
+ 8def98961a31 Downloading 3.061MB
+ 8def98961a31 Downloading 3.061MB
+ 8def98961a31 Downloading 3.44MB
+ 8def98961a31 Downloading 3.44MB
+ 5c21337b2448 Extracting 163.8kB
+ 5c21337b2448 Extracting 163.8kB
+ 5c21337b2448 Extracting 196.6kB
+ 5c21337b2448 Extracting 196.6kB
+ 5c21337b2448 Extracting 491.5kB
+ 5c21337b2448 Extracting 491.5kB
+ 8def98961a31 Downloading 4.462MB
+ 8def98961a31 Downloading 4.462MB
+ 5c21337b2448 Extracting 655.4kB
+ 5c21337b2448 Extracting 655.4kB
+ 8def98961a31 Downloading 4.714MB
+ 8def98961a31 Downloading 4.714MB
+ 8def98961a31 Downloading 5.091MB
+ 8def98961a31 Downloading 5.091MB
+ 8def98961a31 Downloading 5.609MB
+ 8def98961a31 Downloading 5.609MB
+ 5c21337b2448 Extracting 688.1kB
+ 5c21337b2448 Extracting 688.1kB
+ 8def98961a31 Downloading 6.12MB
+ 8def98961a31 Downloading 6.12MB
+ 5c21337b2448 Extracting 753.7kB
+ 5c21337b2448 Extracting 753.7kB
+ 8def98961a31 Downloading 6.246MB
+ 8def98961a31 Downloading 6.246MB
+ 5c21337b2448 Extracting 786.4kB
+ 5c21337b2448 Extracting 786.4kB
+ 8def98961a31 Downloading 6.497MB
+ 8def98961a31 Downloading 6.497MB
+ 8def98961a31 Downloading 6.623MB
+ 8def98961a31 Downloading 6.623MB
+ 5c21337b2448 Extracting 884.7kB
+ 5c21337b2448 Extracting 884.7kB
+ 8def98961a31 Downloading 6.894MB
+ 8def98961a31 Downloading 6.894MB
+ 8def98961a31 Downloading 7.426MB
+ 8def98961a31 Downloading 7.426MB
+ 5c21337b2448 Extracting 917.5kB
+ 5c21337b2448 Extracting 917.5kB
+ 5c21337b2448 Extracting 950.3kB
+ 5c21337b2448 Extracting 950.3kB
+ 5c21337b2448 Extracting 983kB
+ 5c21337b2448 Extracting 983kB
+ 8def98961a31 Downloading 7.554MB
+ 8def98961a31 Downloading 7.554MB
+ 8def98961a31 Downloading 7.683MB
+ 8def98961a31 Downloading 7.683MB
+ 8def98961a31 Downloading 7.811MB
+ 8def98961a31 Downloading 7.811MB
+ 8def98961a31 Downloading 8.203MB
+ 8def98961a31 Downloading 8.203MB
+ 5c21337b2448 Extracting 1.016MB
+ 5c21337b2448 Extracting 1.016MB
+ 8def98961a31 Downloading 8.334MB
+ 8def98961a31 Downloading 8.334MB
+ 5c21337b2448 Extracting 1.049MB
+ 5c21337b2448 Extracting 1.049MB
+ 5c21337b2448 Extracting 1.212MB
+ 5c21337b2448 Extracting 1.212MB
+ 8def98961a31 Downloading 8.465MB
+ 8def98961a31 Downloading 8.465MB
+ 5c21337b2448 Extracting 1.245MB
+ 5c21337b2448 Extracting 1.245MB
+ 5c21337b2448 Extracting 1.278MB
+ 5c21337b2448 Extracting 1.278MB
+ 8def98961a31 Downloading 8.599MB
+ 8def98961a31 Downloading 8.599MB
+ 8def98961a31 Downloading 8.851MB
+ 8def98961a31 Downloading 8.851MB
+ 8def98961a31 Downloading 9.239MB
+ 8def98961a31 Downloading 9.239MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 5c21337b2448 Extracting 1.294MB
+ 8def98961a31 Downloading 9.37MB
+ 8def98961a31 Downloading 9.37MB
+ 5c21337b2448 Pull complete 0B
+ 5c21337b2448 Pull complete 0B
+ 8def98961a31 Downloading 9.501MB
+ 8def98961a31 Downloading 9.501MB
+ 8def98961a31 Downloading 9.632MB
+ 8def98961a31 Downloading 9.632MB
+ 8def98961a31 Downloading 9.763MB
+ 8def98961a31 Downloading 9.763MB
+ 8def98961a31 Downloading 11.87MB
+ 8def98961a31 Downloading 11.87MB
+ 8def98961a31 Downloading 12MB
+ 8def98961a31 Downloading 12MB
+ 8def98961a31 Downloading 12.13MB
+ 8def98961a31 Downloading 12.13MB
+ 8def98961a31 Downloading 12.27MB
+ 8def98961a31 Download complete 0B
+ 8def98961a31 Downloading 12.27MB
+ 8def98961a31 Download complete 0B
+ ad232412d02e Downloading 249B
+ ad232412d02e Verifying Checksum 0B
+ ad232412d02e Download complete 0B
+ ad232412d02e Verifying Checksum 0B
+ ad232412d02e Download complete 0B
+ d27f8028fd3f Downloading 93B
+ d27f8028fd3f Downloading 93B
+ d27f8028fd3f Verifying Checksum 0B
+ d27f8028fd3f Download complete 0B
+ d27f8028fd3f Verifying Checksum 0B
+ d27f8028fd3f Download complete 0B
+ 8def98961a31 Extracting 131.1kB
+ 8def98961a31 Extracting 131.1kB
+ 7dbd49ed33e6 Downloading 1.194kB
+ 7dbd49ed33e6 Verifying Checksum 0B
+ 7dbd49ed33e6 Download complete 0B
+ 8def98961a31 Extracting 262.1kB
+ 8def98961a31 Extracting 262.1kB
+ b7e394a5ceca Downloading 638B
+ b7e394a5ceca Download complete 0B
+ 8def98961a31 Extracting 393.2kB
+ 8def98961a31 Extracting 393.2kB
+ a1fd35831d72 Downloading 1.07kB
+ a1fd35831d72 Verifying Checksum 0B
+ a1fd35831d72 Download complete 0B
+ ed17758e0165 Downloading 1.057kB
+ ed17758e0165 Verifying Checksum 0B
+ ed17758e0165 Download complete 0B
+ 8def98961a31 Extracting 524.3kB
+ 8def98961a31 Extracting 524.3kB
+ f55a160c22e1 Downloading 128B
+ f55a160c22e1 Verifying Checksum 0B
+ f55a160c22e1 Download complete 0B
+ f55a160c22e1 Extracting 128B
+ f55a160c22e1 Extracting 128B
+ f55a160c22e1 Pull complete 0B
+ 0578c82769d4 Downloading 1.859kB
+ 0578c82769d4 Verifying Checksum 0B
+ 0578c82769d4 Download complete 0B
+ 0578c82769d4 Extracting 1.859kB
+ 0578c82769d4 Extracting 1.859kB
+ 6f19a38d9849 Downloading 2.132kB
+ 6f19a38d9849 Verifying Checksum 0B
+ 6f19a38d9849 Download complete 0B
+ 0578c82769d4 Pull complete 0B
+ 6f19a38d9849 Extracting 2.132kB
+ fbdc73e80829 Downloading 111B
+ fbdc73e80829 Downloading 111B
+ fbdc73e80829 Verifying Checksum 0B
+ fbdc73e80829 Verifying Checksum 0B
+ fbdc73e80829 Download complete 0B
+ fbdc73e80829 Download complete 0B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Extracting 111B
+ afa4bc8cac52 Downloading 3.502kB
+ afa4bc8cac52 Downloading 5.776kB
+ afa4bc8cac52 Download complete 0B
+ 6f19a38d9849 Extracting 2.132kB
+ 6f19a38d9849 Pull complete 0B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Extracting 111B
+ fbdc73e80829 Pull complete 0B
+ fbdc73e80829 Pull complete 0B
+ 13bdb89dd38f Downloading 1.809kB
+ 13bdb89dd38f Download complete 0B
+ afa4bc8cac52 Extracting 5.776kB
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-portal-bb4fae55ffbcf3e0@sha256:95655e2000a1b5e9eeadb1a4479cb56828efe3892408f7779fec7f3485521bf8 Pulled 
+ afa4bc8cac52 Extracting 5.776kB
+ 2608bc795d7e Downloading 799B
+ 2608bc795d7e Verifying Checksum 0B
+ 2608bc795d7e Download complete 0B
+ 2608bc795d7e Extracting 799B
+ afa4bc8cac52 Pull complete 0B
+ 13bdb89dd38f Extracting 1.809kB
+ 13bdb89dd38f Extracting 1.809kB
+ 13bdb89dd38f Pull complete 0B
+ 2608bc795d7e Extracting 799B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-asset-ledger-299357b1d109820e@sha256:f6ce1fd9b3d24332bdfcb0c5da46827f0ada80437b08bcca5abd3ef82af682ae Pulled 
+ 74ced5e5a03c Downloading 1.101kB
+ 2608bc795d7e Pull complete 0B
+ 74ced5e5a03c Verifying Checksum 0B
+ 74ced5e5a03c Download complete 0B
+ 74ced5e5a03c Extracting 1.101kB
+ 74ced5e5a03c Extracting 1.101kB
+ 8def98961a31 Extracting 655.4kB
+ 8def98961a31 Extracting 655.4kB
+ 74ced5e5a03c Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-returns-ledger-0a88eaf506620b9f@sha256:95bfc76c7aad4c1e683f25b7d5559c042bfb4d68a0a1420f962cd5fded1a0f82 Pulled 
+ be44d28c2c03 Downloading 131B
+ be44d28c2c03 Download complete 0B
+ be44d28c2c03 Extracting 131B
+ be44d28c2c03 Extracting 131B
+ be44d28c2c03 Pull complete 0B
+ c3801d4b8f51 Downloading 3.502kB
+ c3801d4b8f51 Downloading 3.753kB
+ c3801d4b8f51 Verifying Checksum 0B
+ c3801d4b8f51 Download complete 0B
+ c3801d4b8f51 Extracting 3.753kB
+ 1223a416ed89 Downloading 65.54kB
+ 1223a416ed89 Downloading 194.1kB
+ c3801d4b8f51 Extracting 3.753kB
+ c3801d4b8f51 Pull complete 0B
+ 8def98961a31 Extracting 786.4kB
+ 8def98961a31 Extracting 786.4kB
+ 1223a416ed89 Downloading 259.5kB
+ 1223a416ed89 Downloading 325.1kB
+ 1223a416ed89 Downloading 388.1kB
+ 1223a416ed89 Downloading 452.3kB
+ 1223a416ed89 Downloading 516.6kB
+ 8def98961a31 Extracting 917.5kB
+ 8def98961a31 Extracting 917.5kB
+ 1223a416ed89 Downloading 580.8kB
+ 1223a416ed89 Downloading 709.4kB
+ 8def98961a31 Extracting 1.049MB
+ 8def98961a31 Extracting 1.049MB
+ 1223a416ed89 Downloading 773.6kB
+ 8def98961a31 Extracting 1.18MB
+ 8def98961a31 Extracting 1.18MB
+ 8def98961a31 Extracting 1.442MB
+ 8def98961a31 Extracting 1.442MB
+ 8def98961a31 Extracting 1.835MB
+ 8def98961a31 Extracting 1.835MB
+ 1223a416ed89 Downloading 837.9kB
+ 1223a416ed89 Downloading 905kB
+ 1223a416ed89 Downloading 1.035MB
+ 8def98961a31 Extracting 1.966MB
+ 8def98961a31 Extracting 1.966MB
+ 1223a416ed89 Downloading 1.231MB
+ 8def98961a31 Extracting 2.097MB
+ 8def98961a31 Extracting 2.097MB
+ 1223a416ed89 Downloading 1.297MB
+ 8def98961a31 Extracting 2.228MB
+ 8def98961a31 Extracting 2.228MB
+ 1223a416ed89 Downloading 1.494MB
+ 1223a416ed89 Downloading 1.559MB
+ 1223a416ed89 Downloading 1.625MB
+ 8def98961a31 Extracting 2.359MB
+ 8def98961a31 Extracting 2.359MB
+ 1223a416ed89 Downloading 1.69MB
+ 8def98961a31 Extracting 2.621MB
+ 8def98961a31 Extracting 2.621MB
+ 1223a416ed89 Downloading 1.756MB
+ 1223a416ed89 Downloading 2.017MB
+ 1223a416ed89 Downloading 2.149MB
+ 1223a416ed89 Downloading 2.214MB
+ 8def98961a31 Extracting 2.753MB
+ 8def98961a31 Extracting 2.753MB
+ 1223a416ed89 Downloading 2.279MB
+ e9e27a4906dd Downloading 1.764kB
+ e9e27a4906dd Verifying Checksum 0B
+ e9e27a4906dd Download complete 0B
+ 1223a416ed89 Downloading 2.869MB
+ 8def98961a31 Extracting 2.884MB
+ 8def98961a31 Extracting 2.884MB
+ 1223a416ed89 Downloading 2.935MB
+ 1223a416ed89 Downloading 3.799MB
+ c0e2f2ecce6a Downloading 442.4kB
+ 1223a416ed89 Verifying Checksum 0B
+ 1223a416ed89 Download complete 0B
+ c0e2f2ecce6a Downloading 2.638MB
+ 8def98961a31 Extracting 3.015MB
+ 8def98961a31 Extracting 3.015MB
+ c0e2f2ecce6a Downloading 3.071MB
+ 8def98961a31 Extracting 3.146MB
+ 8def98961a31 Extracting 3.146MB
+ c0e2f2ecce6a Downloading 5.708MB
+ 15e4368f4151 Downloading 161B
+ 15e4368f4151 Download complete 0B
+ c0e2f2ecce6a Downloading 8.347MB
+ 7d00f2f50609 Downloading 3.502kB
+ 7d00f2f50609 Download complete 0B
+ c0e2f2ecce6a Downloading 10.55MB
+ 4f4fb700ef54 Downloading 32B
+ 4f4fb700ef54 Verifying Checksum 0B
+ 4f4fb700ef54 Download complete 0B
+ c0e2f2ecce6a Downloading 11.87MB
+ c0e2f2ecce6a Downloading 12.31MB
+ c0e2f2ecce6a Downloading 12.75MB
+ 8def98961a31 Extracting 3.277MB
+ 8def98961a31 Extracting 3.277MB
+ 8def98961a31 Extracting 3.408MB
+ 8def98961a31 Extracting 3.408MB
+ 8def98961a31 Extracting 3.539MB
+ 8def98961a31 Extracting 3.539MB
+ c0e2f2ecce6a Downloading 14.08MB
+ c0e2f2ecce6a Downloading 14.52MB
+ c0e2f2ecce6a Downloading 16.28MB
+ c0e2f2ecce6a Downloading 18.03MB
+ 1223a416ed89 Extracting 65.54kB
+ 1223a416ed89 Extracting 1.311MB
+ 1223a416ed89 Extracting 1.835MB
+ 1223a416ed89 Extracting 2.425MB
+ 1223a416ed89 Extracting 3.146MB
+ c0e2f2ecce6a Downloading 20.23MB
+ 1223a416ed89 Extracting 3.211MB
+ c0e2f2ecce6a Downloading 20.68MB
+ 1223a416ed89 Extracting 3.277MB
+ 8def98961a31 Extracting 3.67MB
+ 8def98961a31 Extracting 3.67MB
+ 1223a416ed89 Extracting 3.342MB
+ 1223a416ed89 Extracting 3.408MB
+ c0e2f2ecce6a Downloading 21.12MB
+ 1223a416ed89 Extracting 3.473MB
+ 8def98961a31 Extracting 3.801MB
+ 8def98961a31 Extracting 3.801MB
+ 1223a416ed89 Extracting 3.539MB
+ 8def98961a31 Extracting 3.932MB
+ 8def98961a31 Extracting 3.932MB
+ 1223a416ed89 Extracting 3.604MB
+ c0e2f2ecce6a Downloading 21.55MB
+ c0e2f2ecce6a Downloading 23.31MB
+ 1223a416ed89 Extracting 4.391MB
+ 8def98961a31 Extracting 4.063MB
+ 8def98961a31 Extracting 4.063MB
+ 8def98961a31 Extracting 4.588MB
+ 8def98961a31 Extracting 4.588MB
+ 1223a416ed89 Extracting 5.112MB
+ 8def98961a31 Extracting 5.374MB
+ 8def98961a31 Extracting 5.374MB
+ c0e2f2ecce6a Downloading 25.49MB
+ 1223a416ed89 Extracting 5.177MB
+ 8def98961a31 Extracting 5.898MB
+ 8def98961a31 Extracting 5.898MB
+ 1223a416ed89 Extracting 5.243MB
+ 1223a416ed89 Extracting 5.505MB
+ c0e2f2ecce6a Downloading 26.37MB
+ 1223a416ed89 Extracting 5.571MB
+ 1223a416ed89 Extracting 5.636MB
+ 1223a416ed89 Extracting 5.898MB
+ 8def98961a31 Extracting 6.029MB
+ 8def98961a31 Extracting 6.029MB
+ c0e2f2ecce6a Downloading 26.81MB
+ 1223a416ed89 Extracting 5.928MB
+ 1223a416ed89 Pull complete 0B
+ e9e27a4906dd Extracting 1.764kB
+ e9e27a4906dd Extracting 1.764kB
+ e9e27a4906dd Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-document-vault-c16a695d6f22ae05@sha256:f2cd14d5bdf2a6836bb3da4ba1e99a51a554efea94cdbb0845847a8b76a5a49c Pulled 
+ 8def98961a31 Extracting 6.16MB
+ 8def98961a31 Extracting 6.16MB
+ 8def98961a31 Extracting 6.291MB
+ 8def98961a31 Extracting 6.291MB
+ 8def98961a31 Extracting 6.423MB
+ 8def98961a31 Extracting 6.423MB
+ c0e2f2ecce6a Downloading 27.24MB
+ c0e2f2ecce6a Downloading 27.68MB
+ c0e2f2ecce6a Downloading 29MB
+ c0e2f2ecce6a Downloading 29.44MB
+ c0e2f2ecce6a Downloading 31.21MB
+ 8def98961a31 Extracting 6.554MB
+ 8def98961a31 Extracting 6.554MB
+ c0e2f2ecce6a Downloading 32.08MB
+ 8def98961a31 Extracting 6.947MB
+ 8def98961a31 Extracting 6.947MB
+ c0e2f2ecce6a Downloading 32.52MB
+ c0e2f2ecce6a Downloading 33.84MB
+ 8def98961a31 Extracting 7.078MB
+ 8def98961a31 Extracting 7.078MB
+ c0e2f2ecce6a Downloading 35.6MB
+ 8def98961a31 Extracting 7.34MB
+ 8def98961a31 Extracting 7.34MB
+ c0e2f2ecce6a Downloading 36.03MB
+ c0e2f2ecce6a Downloading 36.47MB
+ 8def98961a31 Extracting 7.471MB
+ 8def98961a31 Extracting 7.471MB
+ 8def98961a31 Extracting 7.733MB
+ 8def98961a31 Extracting 7.733MB
+ 8def98961a31 Extracting 7.864MB
+ 8def98961a31 Extracting 7.864MB
+ c0e2f2ecce6a Downloading 36.91MB
+ 8def98961a31 Extracting 8.126MB
+ 8def98961a31 Extracting 8.126MB
+ 8def98961a31 Extracting 8.258MB
+ 8def98961a31 Extracting 8.258MB
+ 8def98961a31 Extracting 8.389MB
+ 8def98961a31 Extracting 8.389MB
+ c0e2f2ecce6a Downloading 37.35MB
+ c0e2f2ecce6a Downloading 37.79MB
+ c0e2f2ecce6a Downloading 38.23MB
+ c0e2f2ecce6a Downloading 38.67MB
+ c0e2f2ecce6a Downloading 39.1MB
+ c0e2f2ecce6a Downloading 39.54MB
+ c0e2f2ecce6a Downloading 39.97MB
+ c0e2f2ecce6a Downloading 40.84MB
+ c0e2f2ecce6a Downloading 41.29MB
+ 8def98961a31 Extracting 8.52MB
+ 8def98961a31 Extracting 8.52MB
+ 8def98961a31 Extracting 8.782MB
+ 8def98961a31 Extracting 8.782MB
+ 8def98961a31 Extracting 8.913MB
+ 8def98961a31 Extracting 8.913MB
+ 8def98961a31 Extracting 9.175MB
+ 8def98961a31 Extracting 9.175MB
+ 8def98961a31 Extracting 9.437MB
+ 8def98961a31 Extracting 9.437MB
+ c0e2f2ecce6a Downloading 41.73MB
+ 8def98961a31 Extracting 9.568MB
+ 8def98961a31 Extracting 9.568MB
+ c0e2f2ecce6a Downloading 42.17MB
+ 8def98961a31 Extracting 9.699MB
+ c0e2f2ecce6a Downloading 42.61MB
+ 8def98961a31 Extracting 9.699MB
+ 8def98961a31 Extracting 9.83MB
+ 8def98961a31 Extracting 9.83MB
+ c0e2f2ecce6a Verifying Checksum 0B
+ c0e2f2ecce6a Download complete 0B
+ 8def98961a31 Extracting 9.961MB
+ 8def98961a31 Extracting 9.961MB
+ 8def98961a31 Extracting 10.22MB
+ 8def98961a31 Extracting 10.22MB
+ 8def98961a31 Extracting 10.49MB
+ 8def98961a31 Extracting 10.49MB
+ c0e2f2ecce6a Extracting 458.8kB
+ 8def98961a31 Extracting 10.62MB
+ 8def98961a31 Extracting 10.62MB
+ c0e2f2ecce6a Extracting 917.5kB
+ c0e2f2ecce6a Extracting 1.376MB
+ 8def98961a31 Extracting 10.75MB
+ 8def98961a31 Extracting 10.75MB
+ c0e2f2ecce6a Extracting 1.835MB
+ 8def98961a31 Extracting 10.88MB
+ 8def98961a31 Extracting 10.88MB
+ c0e2f2ecce6a Extracting 2.294MB
+ c0e2f2ecce6a Extracting 2.753MB
+ 8def98961a31 Extracting 11.01MB
+ 8def98961a31 Extracting 11.01MB
+ c0e2f2ecce6a Extracting 3.211MB
+ 8def98961a31 Extracting 11.14MB
+ 8def98961a31 Extracting 11.14MB
+ 8def98961a31 Extracting 11.27MB
+ 8def98961a31 Extracting 11.27MB
+ 8def98961a31 Extracting 11.4MB
+ 8def98961a31 Extracting 11.4MB
+ 8def98961a31 Extracting 11.53MB
+ 8def98961a31 Extracting 11.53MB
+ 8def98961a31 Extracting 11.67MB
+ 8def98961a31 Extracting 11.67MB
+ c0e2f2ecce6a Extracting 3.67MB
+ 8def98961a31 Extracting 11.8MB
+ 8def98961a31 Extracting 11.8MB
+ c0e2f2ecce6a Extracting 4.129MB
+ 8def98961a31 Extracting 11.93MB
+ 8def98961a31 Extracting 11.93MB
+ 8def98961a31 Extracting 12.06MB
+ 8def98961a31 Extracting 12.06MB
+ c0e2f2ecce6a Extracting 4.588MB
+ 8def98961a31 Extracting 12.32MB
+ 8def98961a31 Extracting 12.32MB
+ c0e2f2ecce6a Extracting 5.046MB
+ c0e2f2ecce6a Extracting 5.505MB
+ c0e2f2ecce6a Extracting 5.964MB
+ 8def98961a31 Extracting 12.36MB
+ 8def98961a31 Extracting 12.36MB
+ 8def98961a31 Pull complete 0B
+ 8def98961a31 Pull complete 0B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Extracting 249B
+ ad232412d02e Pull complete 0B
+ ad232412d02e Pull complete 0B
+ c0e2f2ecce6a Extracting 6.423MB
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Extracting 93B
+ d27f8028fd3f Pull complete 0B
+ d27f8028fd3f Pull complete 0B
+ a1fd35831d72 Extracting 1.07kB
+ 7dbd49ed33e6 Extracting 1.194kB
+ a1fd35831d72 Extracting 1.07kB
+ 7dbd49ed33e6 Extracting 1.194kB
+ 7dbd49ed33e6 Pull complete 0B
+ b7e394a5ceca Extracting 638B
+ b7e394a5ceca Extracting 638B
+ a1fd35831d72 Pull complete 0B
+ ed17758e0165 Extracting 1.057kB
+ b7e394a5ceca Pull complete 0B
+ ed17758e0165 Extracting 1.057kB
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-compliance-ledger-70c3f5e92112b1ff@sha256:f5dda15b1cfabd351aaba5d2dea56883f5243d9a0071e55d772e8b3089447c4a Pulled 
+ ed17758e0165 Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-sidecar-warranty-inbox-b28880ceb8be43c4@sha256:91af336621427380e4e3f8a87dbade4c2697bd9d539bd06f041986275342f4ff Pulled 
+ c0e2f2ecce6a Extracting 6.881MB
+ c0e2f2ecce6a Extracting 7.34MB
+ c0e2f2ecce6a Extracting 7.799MB
+ c0e2f2ecce6a Extracting 8.258MB
+ c0e2f2ecce6a Extracting 8.716MB
+ c0e2f2ecce6a Extracting 9.175MB
+ c0e2f2ecce6a Extracting 9.634MB
+ c0e2f2ecce6a Extracting 10.09MB
+ c0e2f2ecce6a Extracting 10.55MB
+ c0e2f2ecce6a Extracting 11.01MB
+ c0e2f2ecce6a Extracting 11.47MB
+ c0e2f2ecce6a Extracting 11.93MB
+ c0e2f2ecce6a Extracting 12.39MB
+ c0e2f2ecce6a Extracting 13.3MB
+ c0e2f2ecce6a Extracting 13.76MB
+ c0e2f2ecce6a Extracting 14.22MB
+ c0e2f2ecce6a Extracting 14.68MB
+ c0e2f2ecce6a Extracting 15.14MB
+ c0e2f2ecce6a Extracting 15.6MB
+ c0e2f2ecce6a Extracting 16.06MB
+ c0e2f2ecce6a Extracting 16.52MB
+ c0e2f2ecce6a Extracting 16.97MB
+ c0e2f2ecce6a Extracting 17.43MB
+ c0e2f2ecce6a Extracting 17.89MB
+ c0e2f2ecce6a Extracting 18.35MB
+ c0e2f2ecce6a Extracting 18.81MB
+ c0e2f2ecce6a Extracting 19.27MB
+ c0e2f2ecce6a Extracting 19.73MB
+ c0e2f2ecce6a Extracting 20.19MB
+ c0e2f2ecce6a Extracting 20.64MB
+ c0e2f2ecce6a Extracting 21.1MB
+ c0e2f2ecce6a Extracting 21.56MB
+ c0e2f2ecce6a Extracting 22.02MB
+ c0e2f2ecce6a Extracting 22.48MB
+ c0e2f2ecce6a Extracting 22.94MB
+ c0e2f2ecce6a Extracting 23.4MB
+ c0e2f2ecce6a Extracting 23.86MB
+ c0e2f2ecce6a Extracting 24.31MB
+ c0e2f2ecce6a Extracting 24.77MB
+ c0e2f2ecce6a Extracting 25.23MB
+ c0e2f2ecce6a Extracting 25.69MB
+ c0e2f2ecce6a Extracting 26.15MB
+ c0e2f2ecce6a Extracting 26.61MB
+ c0e2f2ecce6a Extracting 27.07MB
+ c0e2f2ecce6a Extracting 27.53MB
+ c0e2f2ecce6a Extracting 27.98MB
+ c0e2f2ecce6a Extracting 28.44MB
+ c0e2f2ecce6a Extracting 28.9MB
+ c0e2f2ecce6a Extracting 29.36MB
+ c0e2f2ecce6a Extracting 29.82MB
+ c0e2f2ecce6a Extracting 30.28MB
+ c0e2f2ecce6a Extracting 30.74MB
+ c0e2f2ecce6a Extracting 31.2MB
+ c0e2f2ecce6a Extracting 31.65MB
+ c0e2f2ecce6a Extracting 32.11MB
+ c0e2f2ecce6a Extracting 32.57MB
+ c0e2f2ecce6a Extracting 33.03MB
+ c0e2f2ecce6a Extracting 33.49MB
+ c0e2f2ecce6a Extracting 33.95MB
+ c0e2f2ecce6a Extracting 34.87MB
+ c0e2f2ecce6a Extracting 35.78MB
+ c0e2f2ecce6a Extracting 36.24MB
+ c0e2f2ecce6a Extracting 36.7MB
+ c0e2f2ecce6a Extracting 37.16MB
+ c0e2f2ecce6a Extracting 37.62MB
+ c0e2f2ecce6a Extracting 38.08MB
+ c0e2f2ecce6a Extracting 38.54MB
+ c0e2f2ecce6a Extracting 38.99MB
+ c0e2f2ecce6a Extracting 39.45MB
+ c0e2f2ecce6a Extracting 39.91MB
+ c0e2f2ecce6a Extracting 40.37MB
+ c0e2f2ecce6a Extracting 40.83MB
+ c0e2f2ecce6a Extracting 41.29MB
+ c0e2f2ecce6a Extracting 41.75MB
+ c0e2f2ecce6a Extracting 42.21MB
+ c0e2f2ecce6a Extracting 42.66MB
+ c0e2f2ecce6a Extracting 42.93MB
+ c0e2f2ecce6a Pull complete 0B
+ 15e4368f4151 Extracting 161B
+ 15e4368f4151 Extracting 161B
+ 15e4368f4151 Pull complete 0B
+ 7d00f2f50609 Extracting 9.184kB
+ 7d00f2f50609 Extracting 9.184kB
+ 7d00f2f50609 Pull complete 0B
+ 4f4fb700ef54 Extracting 32B
+ 4f4fb700ef54 Extracting 32B
+ 4f4fb700ef54 Pull complete 0B
+ Image harborframework/terminal-bench:heat-pump-warranty-environment-8c9c480426647f85@sha256:bdd906d0a11ed681373d2c37a14114ca996bbd7eef593d62f91c1f92d0acf641 Pulled 
+ Network heat-pump-warranty__fbv79xw__env_default Creating 
+ Network heat-pump-warranty__fbv79xw__env_default Created 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-main-1 Creating 
+ Container heat-pump-warranty__fbv79xw__env-main-1 Created 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Starting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-compliance-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-document-vault-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Started 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Waiting 
+ Container heat-pump-warranty__fbv79xw__env-returns-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-asset-ledger-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-warranty-portal-1 Healthy 
+ Container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 Error dependency warranty-inbox failed to start
+ Container heat-pump-warranty__fbv79xw__env-main-1 not started: condition "service_healthy" of service "warranty-inbox" not met 
+dependency failed to start: container heat-pump-warranty__fbv79xw__env-warranty-inbox-1 is unhealthy
+. Stderr: None. 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 359, in _download_artifact
+    await source_env.service_download_file(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1457, in service_download_file
+    await platform.download_file(source_path, target_path, service=service)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 326, in download_file
+    await self._copy_out(service, source_path, staged)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 342, in _copy_out
+    await self._download_via_engine_cp(source_path, target, service)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 309, in _download_via_engine_cp
+    await self._engine_cp(f"{container}:{container_path}", str(target_path))
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 300, in _engine_cp
+    raise RuntimeError(
+RuntimeError: Engine cp failed ('2167437164a2:/audit/decision_events.jsonl' -> '/tmp/harbor-download-_m1_2mso/file'): Error response from daemon: Could not find the file /audit/decision_events.jsonl in container 2167437164a2
+

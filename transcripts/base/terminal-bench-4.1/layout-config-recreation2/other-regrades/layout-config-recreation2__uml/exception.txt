@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py", line 393, in _prepare
+    self._validate_regradable()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py", line 427, in _validate_regradable
+    self._validate_artifact_coverage()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py", line 472, in _validate_artifact_coverage
+    self._raise_artifact_coverage_error(problems)
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py", line 621, in _raise_artifact_coverage_error
+    raise RegradeError(
+harbor.trial.regrade.RegradeError: Task 'terminal-bench/layout-config-recreation2' cannot regrade source trial 'layout-config-recreation2__JM6q5sD': /app/output/config.json: collection failed in the source trial; the record does not contain it

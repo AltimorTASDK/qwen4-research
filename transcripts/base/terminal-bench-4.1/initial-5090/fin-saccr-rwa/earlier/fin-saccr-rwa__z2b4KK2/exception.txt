@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 671, in _prepare
+    await self._setup_agent()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1990, in _setup_agent
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py", line 604, in setup
+    await self._session.start()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/tmux_session.py", line 511, in start
+    raise RuntimeError(
+RuntimeError: Failed to start tmux session. Error: /bin/bash: line 1: tmux: command not found
+

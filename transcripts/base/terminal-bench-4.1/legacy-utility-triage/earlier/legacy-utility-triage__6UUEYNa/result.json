@@ -1,0 +1,140 @@
+{
+    "schema_version": 1,
+    "id": "8dbddd36-5c49-42bb-beb4-87c6d486a042",
+    "task_name": "terminal-bench/legacy-utility-triage",
+    "trial_name": "legacy-utility-triage__6UUEYNa",
+    "trial_uri": "file:///root/tb/jobs/legacy-utility-triage-r3/legacy-utility-triage__6UUEYNa",
+    "task_id": {
+        "path": "tasks/terminal-bench/legacy-utility-triage"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "ab680bfbcf21a93f3826c3b139864d2c07d97a4bd5a14eef3db5ee5b5f4416ac",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/legacy-utility-triage",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "legacy-utility-triage__6UUEYNa",
+        "trials_dir": "jobs/legacy-utility-triage-r3",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": 3.0,
+        "environment_build_timeout_multiplier": 16.0,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "llm_call_kwargs": {
+                    "timeout": 4500
+                },
+                "store_all_messages": true,
+                "trajectory_config": {
+                    "raw_content": true
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [
+                "/root/tb/healthchecks/legacy-utility-triage.yaml"
+            ],
+            "kwargs": {
+                "auto_mounting": false
+            },
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "5b3c6f7f-50ae-4dd2-975a-8085e9bfb1a6",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment legacy-utility-triage. Command: docker compose --project-name legacy-utility-triage__6uueyna__env --project-directory /root/tb/tasks/terminal-bench/legacy-utility-triage/environment -f /tmp/tmp4jhpwscs/legacy-utility-triage__6UUEYNa__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/legacy-utility-triage/environment/docker-compose.yaml -f /root/tb/healthchecks/legacy-utility-triage.yaml -f /tmp/tmp1ikq4fks/docker-compose-environment.json -f /tmp/tmpd421dtgq/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  Network legacy-utility-triage__6uueyna__env_default Creating \n Network legacy-utility-triage__6uueyna__env_default Created \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Creating \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Created \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Creating \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Created \n Container legacy-utility-triage__6uueyna__env-main-1 Creating \n Container legacy-utility-triage__6uueyna__env-main-1 Created \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Starting \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Started \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Waiting \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Healthy \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Starting \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Started \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Waiting \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Error dependency legacy-workstation failed to start\n Container legacy-utility-triage__6uueyna__env-main-1 not started: condition \"service_healthy\" of service \"legacy-workstation\" not met \ndependency failed to start: container legacy-utility-triage__6uueyna__env-legacy-workstation-1 exited (2)\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 621, in run\n    await self._prepare()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 664, in _prepare\n    await self._setup_agent_environment()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1954, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1960, in _start_agent_environment\n    await asyncio.wait_for(\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 1224, in start\n    await self._run_docker_compose_command([\"up\", *runtime.up_args])\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker.py\", line 898, in _run_docker_compose_command\n    raise RuntimeError(\nRuntimeError: Docker compose command failed for environment legacy-utility-triage. Command: docker compose --project-name legacy-utility-triage__6uueyna__env --project-directory /root/tb/tasks/terminal-bench/legacy-utility-triage/environment -f /tmp/tmp4jhpwscs/legacy-utility-triage__6UUEYNa__env-docker-compose-resources.json -f /root/tb/venv/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-prebuilt.yaml -f /root/tb/tasks/terminal-bench/legacy-utility-triage/environment/docker-compose.yaml -f /root/tb/healthchecks/legacy-utility-triage.yaml -f /tmp/tmp1ikq4fks/docker-compose-environment.json -f /tmp/tmpd421dtgq/docker-compose-mounts.json up --detach --wait. Return code: 1. Stdout:  Network legacy-utility-triage__6uueyna__env_default Creating \n Network legacy-utility-triage__6uueyna__env_default Created \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Creating \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Created \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Creating \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Created \n Container legacy-utility-triage__6uueyna__env-main-1 Creating \n Container legacy-utility-triage__6uueyna__env-main-1 Created \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Starting \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Started \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Waiting \n Container legacy-utility-triage__6uueyna__env-legacy-app-1 Healthy \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Starting \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Started \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Waiting \n Container legacy-utility-triage__6uueyna__env-legacy-workstation-1 Error dependency legacy-workstation failed to start\n Container legacy-utility-triage__6uueyna__env-main-1 not started: condition \"service_healthy\" of service \"legacy-workstation\" not met \ndependency failed to start: container legacy-utility-triage__6uueyna__env-legacy-workstation-1 exited (2)\n. Stderr: None. \n",
+        "occurred_at": "2026-12-29T13:27:14.490734Z",
+        "policy": {
+            "should_retry": true,
+            "should_grade": true,
+            "has_valid_reward": true
+        }
+    },
+    "started_at": "2026-12-29T12:30:47.075305Z",
+    "finished_at": "2026-12-29T13:28:26.405191Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T12:30:47.089732Z",
+        "finished_at": "2026-12-29T13:27:14.486531Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null,
+    "reward_valid": false
+}

@@ -1,0 +1,1 @@
+Verifier worker isolation failed: Worker must run as root in a Linux verifier container; run the verifier as root

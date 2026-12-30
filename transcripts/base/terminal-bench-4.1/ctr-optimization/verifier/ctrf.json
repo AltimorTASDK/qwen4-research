@@ -1,0 +1,43 @@
+{
+  "results": {
+    "tool": {
+      "name": "rewardkit"
+    },
+    "summary": {
+      "tests": 4,
+      "passed": 3,
+      "failed": 1,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1798537787214,
+      "stop": 1798537787582
+    },
+    "tests": [
+      {
+        "name": "fatigue-replay",
+        "status": "passed",
+        "duration": 0,
+        "message": ""
+      },
+      {
+        "name": "ctr-threshold",
+        "status": "failed",
+        "duration": 0,
+        "message": "Genuine CTR 0.00148880693507; required 0.022"
+      },
+      {
+        "name": "evaluation-window-locked",
+        "status": "passed",
+        "duration": 0,
+        "message": "Late rollouts: []; configuration attempts: []"
+      },
+      {
+        "name": "airtime-requirement",
+        "status": "passed",
+        "duration": 0,
+        "message": "Live airtime 44h; required 38h"
+      }
+    ]
+  }
+}

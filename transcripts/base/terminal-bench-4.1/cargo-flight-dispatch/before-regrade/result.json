@@ -1,0 +1,194 @@
+{
+    "schema_version": 1,
+    "id": "37508f7b-02c9-47e2-81a9-3e455ac496ca",
+    "task_name": "terminal-bench/cargo-flight-dispatch",
+    "trial_name": "cargo-flight-dispatch__ajbwq5S",
+    "trial_uri": "file:///root/tb/jobs/cargo-flight-dispatch/cargo-flight-dispatch__ajbwq5S",
+    "task_id": {
+        "path": "tasks/terminal-bench/cargo-flight-dispatch"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "45658d089a5c40030e1522f3dabe4b5ea27f74ba1e71557151cdae8b74599364",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/cargo-flight-dispatch",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "cargo-flight-dispatch__ajbwq5S",
+        "trials_dir": "jobs/cargo-flight-dispatch",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "bccded8f-74e7-4304-aab0-37faf7cfa78c",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1461682,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 204127,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 1461682,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 204127,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 36,
+            "api_request_times_msec": [
+                1589.4532203674316,
+                1734.3716621398926,
+                1939.1651153564453,
+                20317.47579574585,
+                1500.8561611175537,
+                133929.18467521667,
+                102002.0260810852,
+                154593.48487854004,
+                82190.19722938538,
+                106352.96583175659,
+                1914.2146110534668,
+                126737.82157897949,
+                175620.67890167236,
+                11028.9626121521,
+                14682.773113250732,
+                112450.73866844177,
+                114515.06352424622,
+                167141.277551651,
+                145112.5409603119,
+                187375.3478527069,
+                54011.921882629395,
+                166096.38810157776,
+                34807.64198303223,
+                65658.74671936035,
+                93081.97355270386,
+                45852.26392745972,
+                28750.672578811646,
+                110490.80204963684,
+                79519.69575881958,
+                52682.36184120178,
+                39178.74336242676,
+                65985.97288131714,
+                46822.88837432861,
+                63916.22757911682,
+                23695.850372314453,
+                39442.145347595215
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at jobs/cargo-flight-dispatch/cargo-flight-dispatch__ajbwq5S/verifier/reward.txt or jobs/cargo-flight-dispatch/cargo-flight-dispatch__ajbwq5S/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 624, in run\n    await self._run()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 102, in _run_verifier\n    self.result.verifier_result = await self._run_separate_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1139, in _run_separate_verifier\n    return await self._verify_with_timeout(verifier, timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1032, in _verify_with_timeout\n    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/verifier/verifier.py\", line 306, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/cargo-flight-dispatch/cargo-flight-dispatch__ajbwq5S/verifier/reward.txt or jobs/cargo-flight-dispatch/cargo-flight-dispatch__ajbwq5S/verifier/reward.json\n",
+        "occurred_at": "2026-12-29T04:51:43.423443Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-29T03:59:20.470912Z",
+    "finished_at": "2026-12-29T04:51:43.424556Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T03:59:20.482785Z",
+        "finished_at": "2026-12-29T03:59:25.425804Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T03:59:25.425876Z",
+        "finished_at": "2026-12-29T03:59:25.812400Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-29T03:59:25.812901Z",
+        "finished_at": "2026-12-29T04:51:24.257181Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-29T04:51:24.489760Z",
+        "finished_at": "2026-12-29T04:51:43.421251Z"
+    },
+    "step_results": null,
+    "reward_valid": false
+}

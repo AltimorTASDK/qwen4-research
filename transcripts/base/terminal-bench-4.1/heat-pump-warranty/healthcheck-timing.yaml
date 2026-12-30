@@ -1,0 +1,37 @@
+services:
+  asset-ledger:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  compliance-ledger:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  document-vault:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  returns-ledger:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  warranty-inbox:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  warranty-portal:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s

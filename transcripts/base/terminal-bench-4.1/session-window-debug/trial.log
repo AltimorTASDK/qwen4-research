@@ -1,0 +1,34 @@
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Trajectory dumped to jobs/session-window-debug/session-window-debug__jeMQyFe/agent/trajectory.json
+Collecting main service artifacts
+Skipping image OS validation for harborframework/terminal-bench:session-window-debug-verifier-b15c5820597dd33d@sha256:ae6248a5d486bbdf600f0133c8440910b437f1dc9b734e7b8240fe26e3f603d1: docker inspect returned 1
+Trial session-window-debug__jeMQyFe failed: No reward file found at jobs/session-window-debug/session-window-debug__jeMQyFe/verifier/reward.txt or jobs/session-window-debug/session-window-debug__jeMQyFe/verifier/reward.json

@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-29T03:46:48.532047+00:00",
+  "benchmark": "terminal-bench/terminal-bench@5",
+  "version": "4.1.0",
+  "model": "nvidia/Qwen4-35B-A3B-NVFP4",
+  "agent": "terminus-2",
+  "harbor": "0.32.0",
+  "pod": "994jk4t949n6r3",
+  "volume": "cmy84d6cb000007labke114ng",
+  "image": "lmsysorg/sglang:nightly-dev-cu13-20261214-42783e2d",
+  "server_command": "exec python -m sglang.launch_server --model-path /root/tb/model --served-model-name nvidia/Qwen4-35B-A3B-NVFP4 --host 127.0.0.1 --port 18141 --tp 1 --trust-remote-code --reasoning-parser qwen4 --tool-call-parser qwen4 --ple-offload-embedding --ple-offload-backend pinned --mem-fraction-static 0.865 --disable-prefill-cuda-graph --disable-flashinfer-autotune --context-length 32768 --max-running-requests 4 --cuda-graph-max-bs-decode 4 --chunked-prefill-size 2048 --mamba-full-memory-ratio 0.5 ",
+  "counts": {
+    "excluded": 8,
+    "interrupted": 5,
+    "pending": 53
+  }
+}

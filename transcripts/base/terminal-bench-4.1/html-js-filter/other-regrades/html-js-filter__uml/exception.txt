@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 624, in run
+    await self._run()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/regrade.py", line 721, in _run
+    self.result.verifier_result = await self._run_separate_verifier(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1139, in _run_separate_verifier
+    return await self._verify_with_timeout(verifier, timeout_sec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1032, in _verify_with_timeout
+    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/verifier/verifier.py", line 270, in verify
+    await self.environment.exec(
+  File "/root/tb/umlguest.py", line 83, in exec
+    return ExecResult(stdout=read('out'),stderr=read('err'),return_code=int(read('rc')))
+                                                                            ^^^^^^^^^^
+  File "/root/tb/umlguest.py", line 81, in read
+    if not f.is_file() or f.is_symlink():raise RuntimeError('guest did not finish: '+out.decode(errors='replace')[-500:])
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: guest did not finish: inprm+0xfe/0x321
+ [<6019dd76>] ? copy_strings+0x0/0x247
+ [<6019d601>] ? count.constprop.0+0x0/0x8b
+ [<6019dabc>] bprm_execve.part.0+0xee/0x182
+ [<6019dbe5>] bprm_execve+0x95/0x9c
+ [<6019d1fa>] ? copy_string_kernel+0x0/0x119
+ [<6019d1fa>] ? copy_string_kernel+0x0/0x119
+ [<6019e633>] do_execveat_common+0x1f9/0x22d
+ [<6019f478>] sys_execve+0x36/0x3d
+ [<60030e0e>] handle_syscall+0x79/0xa7
+ [<60049831>] userspace+0x4c3/0x4f2
+ [<6002e899>] ? interrupt_end+0x0/0xe0
+ [<6002e7d0>] fork_handler+0x84/0x8b
+

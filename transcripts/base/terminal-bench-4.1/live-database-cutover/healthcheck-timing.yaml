@@ -1,0 +1,31 @@
+services:
+  customer:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  main:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  mysql-db:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  postgres-db:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s
+  redis:
+    healthcheck:
+      interval: 90s
+      start_interval: 15s
+      start_period: 150s
+      timeout: 60s

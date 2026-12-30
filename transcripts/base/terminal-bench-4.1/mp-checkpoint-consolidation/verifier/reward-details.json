@@ -1,0 +1,49 @@
+{
+  "reward": {
+    "kind": "group",
+    "score": 1.0,
+    "aggregation": "all-pass",
+    "components": [
+      {
+        "name": "checks",
+        "weight": 1.0,
+        "detail": {
+          "score": 1.0,
+          "criteria": [
+            {
+              "name": "output-file-exists",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "output_file_exists",
+              "reasoning": "Expected consolidated checkpoint at /app/output/model.safetensors"
+            },
+            {
+              "name": "state-dict-keys-match",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "state_dict_keys_match",
+              "reasoning": "Missing keys: []; unexpected keys: []"
+            },
+            {
+              "name": "parameter-shapes-correct",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "parameter_shapes_correct"
+            },
+            {
+              "name": "state-dict-values-match-reference",
+              "value": 1.0,
+              "raw": true,
+              "weight": 1.0,
+              "description": "state_dict_values_match_reference"
+            }
+          ],
+          "kind": "programmatic"
+        }
+      }
+    ]
+  }
+}

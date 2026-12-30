@@ -1,0 +1,137 @@
+Running healthcheck: python3 -c "import socket,sys;s=socket.create_connection(('127.0.0.1',9000),3);s.sendall(b'GET __baseline_done__'+bytes([10]));sys.exit(0 if b'VALUE' in s.recv(64) else 1)"
+Healthcheck passed
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+- Command 1 should end with newline when followed by another command. Otherwise the two commands will be concatenated together on the same line.
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+- Extra text detected after JSON object
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Trajectory dumped to jobs/kv-live-surgery-r2/kv-live-surgery__payRX2F/agent/trajectory.json
+Collecting main service artifacts
+Stopping main service before sidecar evidence collection
+Main service stopped
+Collecting sidecar artifacts from services: ['loadgen']

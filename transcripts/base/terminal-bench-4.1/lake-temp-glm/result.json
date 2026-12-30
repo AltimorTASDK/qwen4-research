@@ -1,0 +1,218 @@
+{
+    "schema_version": 1,
+    "id": "b9640b5b-6c8c-427c-aae8-0655b2c7c9c8",
+    "task_name": "terminal-bench/lake-temp-glm",
+    "trial_name": "lake-temp-glm__Tj6D2Ap",
+    "trial_uri": "file:///root/tb/jobs/lake-temp-glm/lake-temp-glm__Tj6D2Ap",
+    "task_id": {
+        "path": "tasks/terminal-bench/lake-temp-glm"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "9925dea16ad4ad6f9dc4e614453dd8ea97fc323dbf33fbb67f84b1b247e3361c",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/lake-temp-glm",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "lake-temp-glm__Tj6D2Ap",
+        "trials_dir": "jobs/lake-temp-glm",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "3269a497-f3d4-444d-90ae-85bebb080df3",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 4747700,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 296285,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 4747700,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 296285,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 66,
+            "api_request_times_msec": [
+                3113.2636070251465,
+                6593.757629394531,
+                5493.935823440552,
+                39261.18731498718,
+                9823.434114456177,
+                38578.49168777466,
+                238887.61401176453,
+                293372.8437423706,
+                162924.11136627197,
+                256939.0745162964,
+                312905.2064418793,
+                224654.20866012573,
+                100893.36252212524,
+                120276.96871757507,
+                11291.656732559204,
+                39378.766775131226,
+                1670.335292816162,
+                6247.94864654541,
+                1444.5209503173828,
+                22416.773080825806,
+                39933.85457992554,
+                32129.31489944458,
+                41497.159481048584,
+                56857.90824890137,
+                185815.74153900146,
+                110201.67064666748,
+                198140.01274108887,
+                94710.76512336731,
+                122689.76950645447,
+                96745.20969390869,
+                115293.28727722168,
+                83255.1281452179,
+                54042.208433151245,
+                61875.73528289795,
+                192216.30334854126,
+                95815.20891189575,
+                144030.31420707703,
+                123578.47833633423,
+                194876.67751312256,
+                101222.67818450928,
+                111989.08472061157,
+                80333.22262763977,
+                289476.60183906555,
+                105989.72773551941,
+                79850.62742233276,
+                194165.56072235107,
+                147691.1334991455,
+                139000.29015541077,
+                37657.45425224304,
+                167887.39848136902,
+                141896.9166278839,
+                56087.05019950867,
+                49419.68750953674,
+                28309.650182724,
+                19614.02177810669,
+                178567.10958480835,
+                39693.08280944824,
+                126547.8503704071,
+                36293.14732551575,
+                56849.86114501953,
+                80989.97807502747,
+                80313.9877319336,
+                84217.7984714508,
+                120645.37405967712,
+                119877.50387191772,
+                90384.05323028564
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-29T05:49:10.937346Z",
+    "finished_at": "2026-12-29T08:26:01.889074Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T05:49:10.960919Z",
+        "finished_at": "2026-12-29T05:49:37.517122Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T05:49:37.517223Z",
+        "finished_at": "2026-12-29T05:49:37.910610Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-29T05:49:37.911034Z",
+        "finished_at": "2026-12-29T08:24:14.192017Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-29T08:24:15.780151Z",
+        "finished_at": "2026-12-29T08:26:01.889044Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

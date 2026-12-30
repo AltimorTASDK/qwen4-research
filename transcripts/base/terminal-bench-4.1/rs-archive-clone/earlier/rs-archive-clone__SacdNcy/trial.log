@@ -1,0 +1,159 @@
+Trial rs-archive-clone__SacdNcy failed: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+Failed to download logs to jobs/rs-archive-clone-uml/rs-archive-clone__SacdNcy/agent: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1954, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1960, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 66, in start
+    result=await self.exec('id; tmux -V; test -w /logs/agent && test -x /usr/bin/tmux')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/taskguest.py", line 91, in exec
+    await a.wait_for(self.waiting('rc'),timeout_sec or 1200)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 71, in waiting
+    raise RuntimeError((self.temp/'boot').read_text(errors='replace')[-700:])
+RuntimeError: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 864, in _download_role_logs
+    await self.agent_environment.download_dir(
+  File "/root/tb/umlguest.py", line 107, in download_dir
+    await self.transfer('cp -R '+q(str(source_dir))+'/. /share/'+dest.name)
+  File "/root/tb/taskguest.py", line 98, in transfer
+    r=await self.exec(cmd,cwd='/',user='root')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/taskguest.py", line 91, in exec
+    await a.wait_for(self.waiting('rc'),timeout_sec or 1200)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 71, in waiting
+    raise RuntimeError((self.temp/'boot').read_text(errors='replace')[-700:])
+RuntimeError: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+Collecting main service artifacts
+Failed to download artifact '/logs/artifacts' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1954, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1960, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 66, in start
+    result=await self.exec('id; tmux -V; test -w /logs/agent && test -x /usr/bin/tmux')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/taskguest.py", line 91, in exec
+    await a.wait_for(self.waiting('rc'),timeout_sec or 1200)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 71, in waiting
+    raise RuntimeError((self.temp/'boot').read_text(errors='replace')[-700:])
+RuntimeError: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 351, in _download_artifact
+    await source_env.service_download_dir(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/base.py", line 1570, in service_download_dir
+    await self.download_dir(source_dir, target_dir)
+  File "/root/tb/umlguest.py", line 107, in download_dir
+    await self.transfer('cp -R '+q(str(source_dir))+'/. /share/'+dest.name)
+  File "/root/tb/taskguest.py", line 98, in transfer
+    r=await self.exec(cmd,cwd='/',user='root')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/taskguest.py", line 91, in exec
+    await a.wait_for(self.waiting('rc'),timeout_sec or 1200)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 71, in waiting
+    raise RuntimeError((self.temp/'boot').read_text(errors='replace')[-700:])
+RuntimeError: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+Failed to download artifact '/app/archive-clone' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 621, in run
+    await self._prepare()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 664, in _prepare
+    await self._setup_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1954, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1960, in _start_agent_environment
+    await asyncio.wait_for(
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 66, in start
+    result=await self.exec('id; tmux -V; test -w /logs/agent && test -x /usr/bin/tmux')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/taskguest.py", line 91, in exec
+    await a.wait_for(self.waiting('rc'),timeout_sec or 1200)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 71, in waiting
+    raise RuntimeError((self.temp/'boot').read_text(errors='replace')[-700:])
+RuntimeError: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 351, in _download_artifact
+    await source_env.service_download_dir(
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/environments/base.py", line 1570, in service_download_dir
+    await self.download_dir(source_dir, target_dir)
+  File "/root/tb/umlguest.py", line 107, in download_dir
+    await self.transfer('cp -R '+q(str(source_dir))+'/. /share/'+dest.name)
+  File "/root/tb/taskguest.py", line 98, in transfer
+    r=await self.exec(cmd,cwd='/',user='root')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/taskguest.py", line 91, in exec
+    await a.wait_for(self.waiting('rc'),timeout_sec or 1200)
+  File "/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/root/tb/taskguest.py", line 71, in waiting
+    raise RuntimeError((self.temp/'boot').read_text(errors='replace')[-700:])
+RuntimeError: Warning: tempdir /tmp/tb-agent-bnfeelza is not on tmpfs
+mmapper_init - find_iomem failed
+mount: mounting devtmpfs on /dev failed: Device or resource busy
+rm: remove '/share/go'? 

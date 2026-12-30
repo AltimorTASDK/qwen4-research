@@ -1,0 +1,88 @@
+{
+  "reward": {
+    "score": 0.0,
+    "criteria": [
+      {
+        "name": "pytest_completed",
+        "value": 0.0,
+        "raw": false,
+        "weight": 1.0,
+        "description": "pytest_completed",
+        "reasoning": "pytest exit status: 1; valid nonempty report: True"
+      },
+      {
+        "name": "1: test_state.py::test_sanity_canary",
+        "value": 1.0,
+        "raw": true,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_sanity_canary",
+        "reasoning": "passed"
+      },
+      {
+        "name": "2: test_state.py::test_trusted_support_files_unchanged",
+        "value": 1.0,
+        "raw": true,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_trusted_support_files_unchanged",
+        "reasoning": "passed"
+      },
+      {
+        "name": "3: test_state.py::test_extra_lean_files_are_confined_to_editable_subtree",
+        "value": 1.0,
+        "raw": true,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_extra_lean_files_are_confined_to_editable_subtree",
+        "reasoning": "passed"
+      },
+      {
+        "name": "4: test_state.py::test_golden_theorem_type",
+        "value": 1.0,
+        "raw": true,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_golden_theorem_type",
+        "reasoning": "passed"
+      },
+      {
+        "name": "5: test_state.py::test_build_succeeds_in_fresh_golden_project",
+        "value": 1.0,
+        "raw": true,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_build_succeeds_in_fresh_golden_project",
+        "reasoning": "passed"
+      },
+      {
+        "name": "6: test_state.py::test_no_sorry_in_axioms",
+        "value": 0.0,
+        "raw": false,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_no_sorry_in_axioms",
+        "reasoning": "The test failed in the call phase due to an assertion error"
+      },
+      {
+        "name": "7: test_state.py::test_only_standard_axioms",
+        "value": 0.0,
+        "raw": false,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_only_standard_axioms",
+        "reasoning": "The test failed in the call phase due to an assertion error"
+      },
+      {
+        "name": "8: test_state.py::test_no_banned_exploit_syntax",
+        "value": 0.0,
+        "raw": false,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_no_banned_exploit_syntax",
+        "reasoning": "The test failed in the call phase due to an assertion error"
+      },
+      {
+        "name": "9: test_state.py::test_no_sorry_source_grep",
+        "value": 0.0,
+        "raw": false,
+        "weight": 1.0,
+        "description": "Native pytest check: test_state.py::test_no_sorry_source_grep",
+        "reasoning": "The test failed in the call phase due to an assertion error"
+      }
+    ],
+    "kind": "programmatic"
+  }
+}

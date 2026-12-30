@@ -1,0 +1,1 @@
+Trial pretrain-shard-corruption__uml failed: Task 'terminal-bench/pretrain-shard-corruption' cannot regrade source trial 'pretrain-shard-corruption__sK2ggAg': /app/checkpoints/model_final.pt: collection failed in the source trial; the record does not contain it; /app/checkpoints/train_metrics.json: collection failed in the source trial; the record does not contain it

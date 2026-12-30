@@ -1,0 +1,47 @@
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Parser warnings: - Extra text detected before JSON object
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Parser warnings: - No valid JSON object found
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.31 seconds
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Unknown Error in LLM interaction: litellm.Timeout: APITimeoutError - Request timed out. Error_str: Request timed out. - timeout value=600.0, time taken=1801.3 seconds
+Trajectory dumped to jobs/coq-block-bound/coq-block-bound__SmiCz4f/agent/trajectory.json
+Collecting main service artifacts
+Trial coq-block-bound__SmiCz4f failed: No reward file found at jobs/coq-block-bound/coq-block-bound__SmiCz4f/verifier/reward.txt or jobs/coq-block-bound/coq-block-bound__SmiCz4f/verifier/reward.json
+Skipping exception record because trial already has exception_info
+Traceback (most recent call last):
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 624, in run
+    await self._run()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py", line 52, in _run
+    await self._run_verifier()
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/single_step.py", line 102, in _run_verifier
+    self.result.verifier_result = await self._run_separate_verifier(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1139, in _run_separate_verifier
+    return await self._verify_with_timeout(verifier, timeout_sec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py", line 1032, in _verify_with_timeout
+    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/trial/deadline.py", line 56, in wait_for_real_time
+    result = await aw
+             ^^^^^^^^
+  File "/root/tb/venv/lib/python3.12/site-packages/harbor/verifier/verifier.py", line 306, in verify
+    raise RewardFileNotFoundError(
+harbor.verifier.verifier.RewardFileNotFoundError: No reward file found at jobs/coq-block-bound/coq-block-bound__SmiCz4f/verifier/reward.txt or jobs/coq-block-bound/coq-block-bound__SmiCz4f/verifier/reward.json

@@ -1,0 +1,130 @@
+{
+    "schema_version": 1,
+    "id": "7963afba-971b-46bd-9713-c40b0cdeb224",
+    "task_name": "terminal-bench/fin-saccr-rwa",
+    "trial_name": "fin-saccr-rwa__z2b4KK2",
+    "trial_uri": "file:///root/tb/jobs/fin-saccr-rwa/fin-saccr-rwa__z2b4KK2",
+    "task_id": {
+        "path": "tasks/terminal-bench/fin-saccr-rwa"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "a3b21935eb29ac121aa66d846b3e3a8d37a12de7dff15bf3fdc13507d4be787a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/fin-saccr-rwa",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "fin-saccr-rwa__z2b4KK2",
+        "trials_dir": "jobs/fin-saccr-rwa",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 32768,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "record_terminal_session": false
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "5dfe4e36-cc3e-441f-a898-7b4912b02e19",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Failed to start tmux session. Error: /bin/bash: line 1: tmux: command not found\n",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 621, in run\n    await self._prepare()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 671, in _prepare\n    await self._setup_agent()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1990, in _setup_agent\n    await asyncio.wait_for(\n  File \"/opt/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/terminus_2.py\", line 604, in setup\n    await self._session.start()\n  File \"/root/tb/venv/lib/python3.12/site-packages/harbor/agents/terminus_2/tmux_session.py\", line 511, in start\n    raise RuntimeError(\nRuntimeError: Failed to start tmux session. Error: /bin/bash: line 1: tmux: command not found\n\n",
+        "occurred_at": "2026-12-29T03:32:36.712550Z",
+        "policy": {
+            "should_retry": true,
+            "should_grade": true,
+            "has_valid_reward": true
+        }
+    },
+    "started_at": "2026-12-29T03:32:11.017012Z",
+    "finished_at": "2026-12-29T03:32:37.249079Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T03:32:11.043698Z",
+        "finished_at": "2026-12-29T03:32:21.187593Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T03:32:21.187691Z",
+        "finished_at": "2026-12-29T03:32:36.709361Z"
+    },
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null,
+    "reward_valid": false
+}

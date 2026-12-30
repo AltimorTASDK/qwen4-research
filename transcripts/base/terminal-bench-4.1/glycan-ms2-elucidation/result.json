@@ -1,0 +1,218 @@
+{
+    "schema_version": 1,
+    "id": "d0a7ecad-d885-450f-9b9c-b59a7d61df50",
+    "task_name": "terminal-bench/glycan-ms2-elucidation",
+    "trial_name": "glycan-ms2-elucidation__VjxPtos",
+    "trial_uri": "file:///root/tb/jobs/glycan-ms2-elucidation/glycan-ms2-elucidation__VjxPtos",
+    "task_id": {
+        "path": "tasks/terminal-bench/glycan-ms2-elucidation"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "cf687db2a42d13da8c68098100ba6bb59dabe0cd2b709a2f11fffb3c7c72d64a",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks/terminal-bench/glycan-ms2-elucidation",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "glycan-ms2-elucidation__VjxPtos",
+        "trials_dir": "jobs/glycan-ms2-elucidation",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/nvidia/Qwen4-35B-A3B-NVFP4",
+            "base_url": "http://127.0.0.1:18141/v1",
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "model_info": {
+                    "max_input_tokens": 196608,
+                    "max_output_tokens": 131072,
+                    "input_cost_per_token": 0,
+                    "output_cost_per_token": 0
+                },
+                "proactive_summarization_threshold": 49152,
+                "record_terminal_session": false,
+                "reasoning_effort": "high"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "native:Native",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "6306e99a-70d8-49c9-ab53-4e54671a8972",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 4914325,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 673741,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/Qwen4-35B-A3B-NVFP4": {
+                "n_input_tokens": 4914325,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 673741,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 66,
+            "api_request_times_msec": [
+                3047.7240085601807,
+                2949.248790740967,
+                2608.8879108428955,
+                5220.638751983643,
+                10082.246780395508,
+                7178.501844406128,
+                33258.03732872009,
+                6007.289886474609,
+                8166.98694229126,
+                113731.84180259705,
+                15061.712265014648,
+                77607.28311538696,
+                360198.9047527313,
+                260998.3296394348,
+                47780.90214729309,
+                302681.30445480347,
+                418847.32723236084,
+                66682.59525299072,
+                55549.31831359863,
+                194707.61966705322,
+                165119.23122406006,
+                155957.58843421936,
+                198760.41221618652,
+                155294.89922523499,
+                32735.629081726074,
+                163273.43320846558,
+                138110.2488040924,
+                406837.9201889038,
+                125300.40383338928,
+                205769.87862586975,
+                161357.35273361206,
+                198309.96012687683,
+                168287.4345779419,
+                239806.7271709442,
+                565515.2614116669,
+                98011.82317733765,
+                111242.40970611572,
+                289473.27184677124,
+                83201.03216171265,
+                416481.31680488586,
+                262320.912361145,
+                552488.2924556732,
+                435821.81763648987,
+                545565.9689903259,
+                441220.929145813,
+                276094.2151546478,
+                284366.6548728943,
+                204308.3803653717,
+                595591.6175842285,
+                1269075.8283138275,
+                363176.3825416565,
+                458745.68939208984,
+                397347.5136756897,
+                145795.84622383118,
+                1538156.742811203,
+                308562.2341632843,
+                251938.2586479187,
+                499917.38963127136,
+                207878.58986854553,
+                2567757.794380188,
+                575056.0083389282,
+                1468120.7070350647,
+                1095606.2610149384,
+                368637.41540908813,
+                153302.63257026672,
+                219990.52906036377
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "separate",
+    "exception_info": null,
+    "started_at": "2026-12-29T05:46:54.209970Z",
+    "finished_at": "2026-12-29T12:29:15.396420Z",
+    "environment_setup": {
+        "started_at": "2026-12-29T05:46:54.224839Z",
+        "finished_at": "2026-12-29T05:47:10.888772Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-29T05:47:10.888860Z",
+        "finished_at": "2026-12-29T05:47:11.285833Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-29T05:47:11.286336Z",
+        "finished_at": "2026-12-29T12:28:22.379448Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-29T12:28:22.747079Z",
+        "finished_at": "2026-12-29T12:29:15.396384Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}
