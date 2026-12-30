@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The choice after if _ · Qwen4</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f5;color:#142e33;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:42px 4vw 72px}h1,h2{letter-spacing:-.035em;line-height:1.2}
+h1{font-size:clamp(32px,5vw,52px);margin:10px 0 20px}h2{font-size:26px;margin:8px 0}
+p{max-width:78ch}code,.num,td{font: .94em ui-monospace,Consolas,monospace}
+small,.caption{color:#4b6268;font-size:14px}.kicker{font-size:12px;font-weight:750;letter-spacing:.14em;color:#176854}
+section{border-top:1px solid #c7d1cc;margin-top:34px;padding-top:24px}
+label{font-weight:600;font-size:14px;display:grid;gap:5px}select{background:white;font:inherit;color:inherit;border:1px solid #a6b9b6;border-radius:6px;padding:8px;max-width:100%}
+.controls{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0} .panels{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{padding:18px;background:white;border:1px solid #dfe5e0;border-radius:10px}
+h3{margin:0 0 18px;font-size:16px}
+.row{display:grid;grid-template-columns:86px 1fr 65px;align-items:center;gap:8px;min-height:36px}
+.bar{background:#edf1ef;height:14px;position:relative;border-radius:2px}
+.fill{position:absolute;top:0;height:100%;border-radius:2px;background:#0c8377}
+.neg{background:#bc5033}.third{background:#52658e}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+#heads .bar:after{content:"";position:absolute;height:130%;top:-15%;left:50%;border-left:1px solid #899b98}
+#heads .row{min-height:26px;font-size:14px}.pair{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#516664}
+table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:9px 6px;border-bottom:1px solid #dde4df;font-size:14px}th{font-weight:600}.scroll{overflow:auto}
+#msg{font-weight:640}.tag{color:#0c7565;font-weight:650}.loss{color:#ab3920;font-weight:650}
+@media(max-width:700px){.panels{grid-template-columns:1fr}label{max-width:100%}main{padding-top:26px}}
+</style></head>
+<body><main>
+<div class="kicker">QWEN4 · TERMINAL-BENCH 4.1 · LINE 1511</div>
+<h1>Which name follows <code>if _</code>?</h1>
+<p>Two nearby checks start with the same tokens. Qwen repeats the regex even though the earlier plan calls for the full helper. Explore how stored context, position and individual heads change that decision.</p>
+<section><div class="kicker">01 &nbsp; AUXILIARY PREDICTION</div><h2>Change what the query can match</h2>
+<p>Every comparison predicts the name after the underscore. The selected key inputs change while the values stay fixed.</p>
+<div class="controls"><label>Backbone through<select id="depth"><option value="4">Closing bracket · 4 steps</option><option value="3">Newline · 3 steps</option><option value="2">Indentation · 2 steps</option><option value="1" selected>if · 1 step</option></select></label>
+<label>Historical keys<select id="edit"><option value="base">Original</option><option value="swap_pos">Swap helper and regex positions</option><option value="swap_name">Swap first name embeddings</option><option value="swap_state">Swap earlier underscore states</option><option value="swap_regex_pos">Swap positions of both regexes</option><option value="swap_regex_state">Swap states of both regexes</option><option value="equal_pos">Use the same rotary position for all three</option></select></label></div>
+<div class="panels"><article><h3>Mean attention on each source</h3><div id="att"></div></article><article><h3>Probability of the next name token</h3><div id="prob"></div></article></div>
+<p id="msg" aria-live="polite"></p>
+<p class="caption">The three displayed source rows and the three candidate tokens each cover part of a larger distribution. The uppercase URL spelling is undefined here. Forecasts were reconstructed offline.</p></section>
+<section><div class="kicker">02 &nbsp; BACKBONE · LAYER 39</div><h2>The same steering can help or hurt</h2>
+<p>Each row redirects one head toward the defining <code>url</code> token. The change shown is the effect on the final <code>url</code> minus <code>SC</code> logit gap. Bars measure isolated interventions and need not add.</p>
+<div class="controls"><label>Query edit scale<select id="scale"><option>3</option><option selected>6</option><option>9</option><option>12</option></select></label></div>
+<article><div class="pair"><span class="loss">← Favors SC</span><span class="tag">Favors url →</span></div><div id="heads"></div></article>
+<p id="total" aria-live="polite"></p><p class="caption">Teal head labels identify the seven heads selected at scale 6. These are offline estimates with the expert layer recomputed.</p></section>
+<section><div class="kicker">03 &nbsp; FRESH PREFIXES</div><h2>Which check gets read first?</h2>
+<p>Reorder the regex checks or change their context, then compare two forecasts and the next token from the main model. These are unedited weights. Every point comes from a new prefill.</p>
+<div class="controls"><label>First regex<select id="reverse"><option value="False">match</option><option value="True">search</option></select></label>
+<label>Change to the two blocks<select id="variant"><option value="none">Original content</option><option value="first">First SC → RX</option><option value="second">Second SC → RX</option><option value="both">Both SC → RX</option><option value="verbs">Swap .match and .search</option><option value="elif1">First if → elif</option><option value="elif2">Second if → elif</option><option value="elif_both">Both if → elif</option><option value="guard1">Repeat guard before first</option><option value="guard2">Repeat guard before second</option><option value="guard_after">Repeat guard after both</option><option value="move">Move guard between them</option><option value="false">First return True → False</option></select></label></div>
+<div class="panels"><article><h3>Mean attention from the if forecast</h3><div id="slots"></div></article><article><h3>Top name token at each point</h3><div id="reads"></div></article></div>
+<p class="caption">The guard checks for empty input. The RX substitutions are local spelling tests that leave earlier definitions unchanged. The verb and return changes are diagnostic and can change behavior. The two auxiliary rows depend on the tokenized prefix and selected sparse groups.</p></section>
+<section><div class="kicker">04 &nbsp; LIVE WEIGHT EDITS</div><h2>Does the edit preserve other calls?</h2>
+<div class="controls"><label>Layer-39 weight edit<select id="fit"><option value="local">Fitted to saved replay</option><option value="pod">Fitted on the pod</option><option value="protected">Protect the earlier calls</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Line</th><th>Baseline</th><th>Scale 6</th><th>Scale 9</th><th>Restored</th></tr></thead><tbody id="live"></tbody></table></div>
+<p class="caption">Each cell shows the top token and its probability. Changed tokens on line 1511 are highlighted in teal. Changes on other lines are highlighted in red. Each fit used the target case.</p>
+<p id="scan"></p></section>
+</main><script>
+const D=__MEASUREMENTS__, el=id=>document.getElementById(id);
+function pct(n){return (100*n).toFixed(n<.01?2:1)+'%'}
+function bar(label,val,color){return '<div class="row"><span>'+label+'</span><div class="bar"><i class="fill '+color+'" style="width:'+(100*val)+'%"></i></div><span class="num">'+pct(val)+'</span></div>'}
+function render(){
+const a=D.att.find(r=>r.steps===el("depth").value&&r.edit===el("edit").value), b=D.att.find(r=>r.steps===a.steps&&r.edit==="base");
+el("att").innerHTML=bar("1497 def",+a.m_url,"")+bar("1501 match",+a.m_SC,"neg")+bar("1503 search",+a.m_other,"third");
+el("prob").innerHTML=bar("url",+a.p_url,"")+bar("SC",+a.p_SC,"neg")+bar("URL",+a.p_cap,"third");
+el("msg").textContent="Top forecast "+a.best+" · P(url) "+pct(+b.p_url)+" → "+pct(+a.p_url)+" · P(SC) "+pct(+b.p_SC)+" → "+pct(+a.p_SC);
+const level=+el("scale").value, base=+D.heads[0].gap, group=D.group.find(r=>+r.scale===level&&r.edit==="heads:1,2,3,7,8,10,14");
+const active=group.edit.slice(6).split(',');
+el("heads").innerHTML=D.heads.filter(r=>+r.scale===level).map(r=>{
+const g=+r.gap-base,w=Math.min(50,11*Math.abs(g)),h=r.edit.slice(6);
+return '<div class="row"><span class="'+(active.includes(h)?'tag':'')+'">Head '+h+'</span><div class="bar"><i class="fill '+(g<0?'neg':'')+'" style="left:'+(g<0?50-w:50)+'%;width:'+w+'%"></i></div><span class="num">'+(g<0?'':'+')+g.toFixed(2)+'</span></div>'}).join("");
+el("total").textContent="Seven heads together · Gap "+base.toFixed(2)+" → "+(+group.gap).toFixed(2)+" · P(url) "+pct(+group.p_url);
+const tbody=el("live");tbody.replaceChildren();
+const ordered=D.order.filter(r=>r.edit===el('variant').value&&r.reverse===el('reverse').value), late=ordered.find(r=>r.steps==='1'), early=ordered.find(r=>r.steps==='3');
+const names={url:"aux_url",URL:"aux_cap",SC:"aux_SC",RX:"aux_RX"};
+el("slots").innerHTML=bar("Helper",+late.att_def,"")+bar("First",+late.att_first,"neg")+bar("Second",+late.att_second,"third");
+el("reads").innerHTML=bar("Early "+early.aux,+early[names[early.aux]],"")+bar("At if "+late.aux,+late[names[late.aux]],"neg")+bar("Main "+({3423:"SC",44287:"RX"})[late.winner],+late.p_first,"third");
+for(const [t,line] of [[27760,1511],[27641,1501],[27656,1503],[25826,0]]){
+const rs=D.live.filter(v=>v.fit===el("fit").value&&+v.t===t),tr=tbody.insertRow();
+tr.insertCell().textContent=line||'Other control';
+for(const r of rs){const td=tr.insertCell();td.textContent=({1050:"url",3423:"SC",24004:"SCRIPT"})[r.winner]||r.winner;td.textContent+=" "+pct(+r.p_first);td.title=r.continuation;if(r.winner!==rs[0].winner)td.className=line===1511?'tag':'loss'}
+}
+let others=D.scan.filter(r=>r.task!=='html-js-filter');
+el('scan').textContent="The unmodified forecast heuristic fired "+others.reduce((n,x)=>n+Number(x.fires),0)+" times across "+others.length+" other transcripts. The original calibration is excluded."
+}
+for(const id of ['depth','edit','scale','fit','reverse','variant'])el(id).onchange=render;render()
+</script></body></html>

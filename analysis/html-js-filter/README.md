@@ -1,5 +1,7 @@
 # Why both drafts use `flat.startswith`
 
+The [identifier study](address.md) separates positional effects from stored context and tests a rank-one change to attention weights. It includes live results and a cross-transcript check of the forecast rule.
+
 The [forecast study](forecast.md) traces the change from the full helper to the regex before line 1511's underscore. It tests an earlier correction and revisits the layer-35 result with recurrent and expert updates.
 
 The [line 1290 revision study](revisions.md) tests the three proposals separately with live prompt edits and compares them with other revisions.
