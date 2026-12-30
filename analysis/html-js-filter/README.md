@@ -1,5 +1,7 @@
 # Why both drafts use `flat.startswith`
 
+The [forecast study](forecast.md) traces the change from the full helper to the regex before line 1511's underscore. It tests an earlier correction and revisits the layer-35 result with recurrent and expert updates.
+
 The [line 1290 revision study](revisions.md) tests the three proposals separately with live prompt edits and compares them with other revisions.
 
 The [follow-up on line 1511](tail-check.md) traces the repetition and prefix signals at `if _` and tests which earlier identifiers influenced the choice between `SC` and `url`.

@@ -1,5 +1,7 @@
 # What Qwen reads at `if _` on line 1511
 
+The [forecast study](forecast.md) follows the full-helper signal back to the newline and tests why the late mask loses its effect when more layers respond.
+
 The [follow-up study](revisions.md#why-the-nearby-regex-matters) tests the earlier proposals on the live checkpoint. Allowing later attention queries to adjust preserves the layer-35 flip and changes the all-layer result.
 
 **The strongest interpretation is “check the extracted suffix again, starting at its beginning.”** There is good evidence for reusing a previous test, and a real competing signal for the enclosing helper's name. The evidence for a plan to call that helper recursively is weaker. I can separate the early repetition feature, the prefix feature and the later choice of identifier.

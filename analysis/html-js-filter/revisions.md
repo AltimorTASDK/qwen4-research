@@ -76,6 +76,8 @@ The earlier proposal therefore competes much more directly at the delimiter than
 
 ### Why the nearby regex matters
 
+**Follow-up.** The [broader replay](forecast.md#why-a-late-mask-is-fragile) finds that the layer-35 flip below disappears when recurrent and expert writes also respond. The [auxiliary forecast](forecast.md#what-changes-between-the-forecasts) shows a separate copy effect before the backbone processes the underscore.
+
 At 1511, removing the read of `SC` from [`_SCHEME_RE.match(flat)`](../../transcripts/base/terminal-bench-4.1/html-js-filter/trajectory.txt#L1501) at layer 35 alone still flips the winner when layer 39 adjusts. The gap goes from −4.13 to **+0.75**. The earlier frozen estimate was +1.18. Removing the identically spelled token from `.search(flat)` across all sparse layers changes the gap by only about 0.06.
 
 One qualification to the [previous result](tail-check.md#4-two-name-sources-compete) matters. When the `.match` token is masked **at all ten layers**, the frozen estimate is +3.11, but allowing later queries to adjust gives **−0.54**. Layer 31 is part of the explanation. Removing its read alone increases layer 35's attention to that same `SC` from 8.30% to 11.39% and decreases attention to `url` from 8.28% to 6.06%. Layer 31's direct effect alone would miss that compensation. The layer-35 result is more robust than the all-layer flip.

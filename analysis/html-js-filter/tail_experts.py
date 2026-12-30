@@ -17,30 +17,33 @@ def prefix(l):
 def gate(l):
     return weight(prefix(l)+'gate.weight').float()
 
-def collect(request):
+def collect(request,shard=3):
     # Neighboring input/second scales and each layer's block scales are contiguous.
+    header=CACHE/f'header{shard}.json'
+    meta=META if shard==3 else json.loads(header.read_bytes())
+    base=header.stat().st_size+8
     regions=[]
     for l,experts in request.items():
         for suffix in ['.input_scale','.weight_scale','.weight']:
-            ids=sorted(experts,key=lambda j:META[prefix(l)+f'experts.{j}.down_proj'+suffix]['data_offsets'][0])
+            ids=sorted(experts,key=lambda j:meta[prefix(l)+f'experts.{j}.down_proj'+suffix]['data_offsets'][0])
             groups=[ids] if suffix!='.weight' else [[j] for j in ids]
             for group in groups:
                 first=prefix(l)+f'experts.{group[0]}.down_proj'
                 last=prefix(l)+f'experts.{group[-1]}.up_proj'
-                a=META[first+suffix]['data_offsets'][0]
-                b=META[last+('.weight_scale_2' if suffix=='.input_scale' else suffix)]['data_offsets'][1]
+                a=meta[first+suffix]['data_offsets'][0]
+                b=meta[last+('.weight_scale_2' if suffix=='.input_scale' else suffix)]['data_offsets'][1]
                 assert 0 < b-a <= 51_000_000
                 regions.append((a,b))
     def dl(ab):
         a,b=ab
-        file=CACHE/f'exp-{a}-{b}'
+        file=CACHE/(f'exp-{a}-{b}' if shard==3 else f'exp{shard}-{a}-{b}')
         if not file.exists() or file.stat().st_size!=b-a:
-            file.write_bytes(fetch(3,BASE+a,BASE+b))
+            file.write_bytes(fetch(shard,base+a,base+b))
         return (a,b,file)
     with ThreadPoolExecutor(6) as pool:
         blobs=list(pool.map(dl,regions))
     def tensor(key):
-        m=META[key]
+        m=meta[key]
         start,end=m['data_offsets']
         a,b,path=next(row for row in blobs if row[0]<=start and row[1]>=end)
         dtype={'F32':torch.float32,'F8_E4M3':torch.float8_e4m3fn,'U8':torch.uint8}[m['dtype']]
