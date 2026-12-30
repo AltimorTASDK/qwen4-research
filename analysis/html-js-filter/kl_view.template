@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen4 · KL divergence at the next token</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#122f37;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1340px;margin:auto;padding:36px 3vw 56px}p{max-width:88ch;margin:8px 0 17px}h1,h2{letter-spacing:-.03em;line-height:1.15;margin:10px 0}
+h1{font-size:clamp(28px,4vw,45px)}h2{font-size:22px}small,.muted{color:#486069;font-size:13px}
+.eyebrow{font-size:12px;letter-spacing:.13em;color:#11604e;font-weight:750}
+a{color:#146754}label{font-size:13px;font-weight:620;display:grid;gap:4px;max-width:100%}
+select,input,button{color:inherit;border:1px solid #adbfbd;border-radius:5px;padding:8px;background:white;font:inherit;max-width:100%}
+select,input{min-width:0}button{cursor:pointer;font-weight:600}button:hover{background:#e7efeb}button:disabled{opacity:.5;cursor:default}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;border-top:1px solid #ccd6d3;padding:18px 0}
+#task{max-width:min(300px,84vw)}.metric{display:flex;flex-wrap:wrap;gap:26px;padding:14px 0 22px}.metric b{display:block;font-size:24px;font-weight:650;line-height:1.2;letter-spacing:-.03em}
+.numbers,table{font-variant-numeric:tabular-nums}.scroll{overflow:auto;max-height:635px;border:1px solid #d8e1dc;border-radius:8px}
+table{border-collapse:separate;border-spacing:0;width:100%;background:white;white-space:nowrap;text-align:right;font-size:13px}
+td,th{padding:9px;border-bottom:1px solid #e3e8e5}th{position:sticky;top:0;background:#e4eee8;z-index:2}
+td:first-child,th:first-child,td.token,th.token{text-align:left}
+td:first-child{max-width:245px;overflow:hidden;text-overflow:ellipsis}td.token{font-family:ui-monospace,Consolas,monospace;max-width:170px;overflow:hidden;text-overflow:ellipsis}
+tr[data-active] td{background:#d6ede7}tbody tr{cursor:pointer}tbody tr:hover td{background:#e5f3ee}
+td.up{color:#aa3618}td.down{color:#07755d}
+.pager{display:flex;gap:12px;align-items:center;padding:12px 0;flex-wrap:wrap}
+.detail{background:#fff;padding:18px 20px;border:1px solid #d8e1dc;border-radius:8px;margin-bottom:16px}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:25px;max-width:950px}.name{word-break:break-word;font:600 14px/1.5 ui-monospace,monospace}
+.line{display:grid;grid-template-columns:55px 1fr 70px;gap:8px;align-items:center;font-size:13px;margin:3px 0}
+.track{height:12px;background:#e9eeec}.track i{display:block;height:100%;background:#236d91}.track i.new{background:#b75528}
+@media(max-width:680px){.bars{grid-template-columns:1fr;gap:12px}main{padding-top:18px}.metric{gap:14px}}
+</style></head><body><main>
+<div class="eyebrow">QWEN4 · LAYER 39 · PROTECTED EDIT · SCALE 9</div>
+<h1>Where the next token changes</h1>
+<p>Compare the full base and edited distributions at the same transcript position. Higher KL means a larger redistribution of probability. The recorded continuation can itself contain an error.</p>
+<div class="filters">
+<label>Transcript<select id="task"><option value="*">All transcripts</option><option value="others">Exclude html-js-filter fit</option></select></label>
+<label>Predicted token role<select id="role"><option value="*">All roles</option><option value="assistant">Assistant only</option><option value="reasoning">Reasoning</option><option value="answer">Answer or action</option><option value="user">User or terminal</option><option value="system">System</option><option value="template">Template</option><option value="end">After last token</option></select></label>
+<label>Minimum KL, nats<select id="limit"><option>0.1</option><option>0.25</option><option>0.5</option><option>1</option><option>2</option></select></label>
+<label>Direction<select id="dir"><option value="max">Either</option><option value="f">Base to edit</option><option value="r">Edit to base</option></select></label>
+<label>Compare<select id="kind"><option value="*">All flags</option><option value="changed">Top token changed</option><option value="same">Top token held</option><option value="up">Recorded more likely</option><option value="down">Recorded less likely</option><option value="stable">Also flagged in FP32</option><option value="matched">Also flagged on repeat</option><option value="lost">Below threshold on repeat</option></select></label>
+<label>Token search<input id="term" type="search" placeholder="e.g. url" size="15"></label>
+<button id="reset">Reset</button></div>
+<div id="stats" class="metric numbers" aria-live="polite"></div>
+<div class="detail" id="detail"></div>
+<div class="muted">Select a row to compare its probabilities. Lines link to the local transcript. Position t is the input token whose state predicts t + 1.</div>
+<div class="pager"><button id="prev">Previous</button><span id="range"></span><button id="next">Next</button></div>
+<div class="scroll" id="scroll"><table><thead><tr><th>Transcript</th><th>Line</th><th>t</th><th>Role</th><th>KL B→E</th><th>KL E→B</th><th class="token">Input</th><th class="token">Base top</th><th class="token">Edit top</th><th class="token">Recorded</th><th>Δ NLL</th></tr></thead><tbody id="events"></tbody></table></div>
+<p class="muted">This page includes positions where at least one BF16 divergence reaches 0.1 nat. Lower Δ NLL means the edit made the recorded token more likely. FP32 uses the same model states before final rounding. Repeat filters cover only the 21 selected windows evaluated a second time. <a href="kl.md">Methods and all-position totals</a></p>
+</main><script>
+"use strict";
+const D=__DATA__;
+const $=id=>document.getElementById(id), fmt=x=>x.toLocaleString("en-US"), pct=x=>(100*x).toFixed(2)+"%";
+const options=Object.keys(D.names).sort((a,b)=>D.names[a].localeCompare(D.names[b]));
+for(const k of options)$("task").add(new Option(D.names[k],k));
+function score(r,dir,fp=false){let i=fp?15:8;return dir==="f"?r[i]:dir==="r"?r[i+1]:Math.max(r[i],r[i+1])}
+function match(r,task,role,limit,dir,kind,term){
+if(kind==="matched"||kind==="lost"){const again=D.reruns[r[0]+"/"+r[2]];if(!again)return false;const k=dir==="f"?again[0]:dir==="r"?again[1]:Math.max(again[0],again[1]);if((k>=limit)!==(kind==="matched"))return false}
+if(task!=="*"&&(task==="others"?r[0]===23:String(r[0])!==task))return false;
+if(role!=="*"&&(role==="assistant"?!["reasoning","answer"].includes(r[3]):role!==r[3]))return false;
+if(score(r,dir)<limit)return false;
+if(kind==="changed"&&!r[20]||kind==="same"&&r[20]||kind==="up"&&!(r[14]<0)||kind==="down"&&!(r[14]>0)||kind==="stable"&&score(r,dir,true)<limit)return false;
+return !term||r.slice(4,8).some(x=>x.toLowerCase().includes(term))}
+let seen=[],page=0,active=null;const count=75;
+function node(tag,s){let x=document.createElement(tag);x.textContent=s;return x}
+function bar(title,x,y){const wrap=node("div",""), h=node("div",title);h.className="name";wrap.append(h);
+for(const [name,p] of [["Base",x],["Edited",y]]){const l=node("div","");l.className="line";const t=node("div","");t.className="track";let b=node("i","");b.style.width=100*p+"%";if(name==="Edited")b.className="new";t.append(b);l.append(node("span",name),t,node("span",pct(p)));wrap.append(l)}return wrap}
+function select(r,tr){if(active)active.removeAttribute("data-active");tr.setAttribute("data-active","");active=tr;
+const d=$("detail");d.replaceChildren(node("div",D.names[r[0]]+" · line "+r[1]+" · position "+fmt(r[2])+" · "+r[3]));
+let bars=node("div","");bars.className="bars";bars.append(bar("Base choice "+r[6],r[10],r[13]));
+if(r[20])bars.append(bar("Edited choice "+r[7],r[12],r[11]));d.append(bars);
+d.append(node("small","Pre-rounding KL "+r[15].toFixed(4)+" / "+r[16].toFixed(4)+" nats · top "+r[18]+" → "+r[19]+" · signed projection on the edit input "+r[17].toFixed(3)));
+const again=D.reruns[r[0]+"/"+r[2]];
+if(again){d.append(node("div","Same window repeated · "+again[0].toFixed(4)+" / "+again[1].toFixed(4)+" nats · "+(again[2]?"both winners reproduced":"at least one winner changed")));
+if(again.length===5)d.append(node("div","Prefix ending here · "+again[3].toFixed(4)+" / "+again[4].toFixed(4)+" nats"))}}
+function display(){
+const start=page*count, tb=$("events");tb.replaceChildren();$("scroll").scrollTop=0;
+$("detail").textContent="No matching flags";
+for(const r of seen.slice(start,start+count)){const row=tb.insertRow();row.tabIndex=0;
+row.onclick=()=>select(r,row);row.onkeydown=e=>{if(e.key==="Enter")row.onclick()};
+const vals=[D.names[r[0]],r[1],r[2],r[3],r[8].toFixed(3),r[9].toFixed(3),r[4],r[6],r[7],r[5],r[14]===null?"—":r[14].toFixed(3)];
+vals.forEach((v,k)=>{const cell=row.insertCell();cell.title=String(v);if(k===1){const a=node("a",v);a.href="../../transcripts/base/terminal-bench-4.1/"+D.names[r[0]]+"/trajectory.txt#L"+v;a.target="_blank";a.rel="noopener";cell.append(a)}else cell.textContent=v;
+if(k>=6&&k<=9)cell.className="token";if(k===10&&r[14])cell.className=r[14]>0?"up":"down"});
+if(row===tb.firstChild)select(r,row)}
+$("prev").disabled=!page;$("next").disabled=start+count>=seen.length;$("range").textContent=seen.length?fmt(start+1)+"–"+fmt(Math.min(seen.length,start+count))+" of "+fmt(seen.length):"0 results"}
+function update(){
+let task=$("task").value,role=$("role").value,limit=+$("limit").value,dir=$("dir").value,kind=$("kind").value,term=$("term").value.toLowerCase();
+seen=D.flags.filter(r=>match(r,task,role,limit,dir,kind,term));seen.sort((a,b)=>score(b,dir)-score(a,dir));page=0;
+const stats=$("stats");stats.replaceChildren();
+for(const [label,v] of [["Matching flags",seen.length],["Transcripts",new Set(seen.map(r=>r[0])).size],["Top token changed",seen.filter(r=>r[20]).length],["Also flagged before rounding",seen.filter(r=>score(r,dir,true)>=limit).length],["At least 1 nat",seen.filter(r=>score(r,dir)>=1).length]]){let d=node("div","");d.append(node("b",fmt(v)),node("small",label));stats.append(d)}display()}
+$("prev").onclick=()=>{page--;display()};$("next").onclick=()=>{page++;display()};
+const selects=["task","role","limit","dir","kind"];for(const k of selects)$(k).onchange=update;
+$("term").oninput=update;$("reset").onclick=()=>{for(const k of selects)$(k).selectedIndex=0;$("term").value="";update()};update()
+</script></body></html>

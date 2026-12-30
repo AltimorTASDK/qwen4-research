@@ -1,5 +1,7 @@
 # Why both drafts use `flat.startswith`
 
+The [full KL scan](kl.md) compares the protected layer-39 edit with the original model over all 67 transcripts. [Explore flagged positions](kl.html).
+
 The [identifier study](address.md) separates positional effects from stored context and tests a rank-one change to attention weights. It includes live results and a cross-transcript check of the forecast rule.
 
 The [forecast study](forecast.md) traces the change from the full helper to the regex before line 1511's underscore. It tests an earlier correction and revisits the layer-35 result with recurrent and expert updates.
