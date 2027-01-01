@@ -1,0 +1,33 @@
+family,abc,forced,far_id,near_id,far,near,same_lines,same_regex,far_next,near_next
+0,ABC,0,8,0,01001,11100,0,0,"if tail.startswith(""D""):",if _TAG_RE.match(tail):
+0,ABC,1,9,1,11000,11100,2,1,return False,if _TAG_ALT_RE.search(tail):
+0,FGH,0,10,2,01110,11100,0,0,"if tail.startswith(""H""):",if _TAG_RE.match(tail):
+0,FGH,1,11,3,11000,11100,4,1,return False,"if tail.startswith(""H""):"
+0,AQC,0,12,4,01110,11100,0,0,"if tail.startswith(""C""):",if _audit_test(tail):
+0,AQC,1,13,5,11000,11100,0,0,if _TAG_RE.match(tail):,if _audit_test(tail):
+0,QMF,0,14,6,01110,11100,0,0,"if tail.startswith(""F""):",if _TAG_RE.match(tail):
+0,QMF,1,15,7,11000,11100,2,1,return False,if _TAG_ALT_RE.search(tail):
+1,ABC,0,24,16,01001,11100,0,0,"if tail.startswith(""D""):",if _CODE_RE.match(tail):
+1,ABC,1,25,17,11100,11100,4,1,"if tail.startswith(""C"") and not tail.startswith(""C-safe""):","if tail.startswith(""C""):"
+1,FGH,0,26,18,01110,11100,0,0,"if tail.startswith(""H""):",if _CODE_RE.match(tail):
+1,FGH,1,27,19,11100,11100,9,1,,
+1,AQC,0,28,20,01110,11100,0,0,"if tail.startswith(""C""):",if _CODE_RE.match(tail):
+1,AQC,1,29,21,11000,11100,4,1,return False,"if tail.startswith(""C""):"
+1,QMF,0,30,22,11110,11100,0,0,"if tail.startswith(""F""):",if _CODE_RE.match(tail):
+1,QMF,1,31,23,11000,11100,4,1,return False,"if tail.startswith(""F""):"
+2,ABC,0,40,32,01001,11100,0,0,"if tail.startswith(""D""):",if _ITEM_RE.match(tail):
+2,ABC,1,41,33,11000,11100,4,1,return False,"if tail.startswith(""C""):"
+2,FGH,0,42,34,01000,11100,0,0,"if tail.startswith(""J""):",if _ITEM_RE.match(tail):
+2,FGH,1,43,35,11000,11100,2,1,return False,if _ITEM_ALT_RE.search(tail):
+2,AQC,0,44,36,01110,11100,0,0,"if tail.startswith(""C""):",if _ITEM_RE.match(tail):
+2,AQC,1,45,37,11000,11100,4,1,return False,"if tail.startswith(""C""):"
+2,QMF,0,46,38,01110,11100,0,0,"if tail.startswith(""F""):",if _ITEM_RE.match(tail):
+2,QMF,1,47,39,11000,11100,4,1,return False,"if tail.startswith(""F""):"
+3,ABC,0,56,48,01001,11100,0,0,"if tail.startswith(""D""):",if _KEY_RE.match(tail):
+3,ABC,1,57,49,11000,11100,2,1,return False,if _KEY_ALT_RE.search(tail):
+3,FGH,0,58,50,11001,11100,0,0,"if tail.startswith(""H""):",if _check_test(tail):
+3,FGH,1,59,51,11000,11100,0,0,if _KEY_RE.match(tail):,if _check_test(tail):
+3,AQC,0,60,52,01100,11100,0,0,"if tail.startswith(""C"") and not tail.startswith(""C-safe""):",if _check_test(tail):
+3,AQC,1,61,53,11100,11100,3,0,,
+3,QMF,0,62,54,11001,11100,0,0,"if tail.startswith(""F""):",if _check_test(tail):
+3,QMF,1,63,55,11000,11100,0,0,if _KEY_RE.match(tail):,if _check_test(tail):

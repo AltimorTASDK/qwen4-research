@@ -1,0 +1,17 @@
+cue,abc,forced,n,success,miss_c,next_label,unsafe_exception,unknown,selfcall,has_b
+near,ABC,0,4,4,0,0,0,0,0,4
+near,ABC,1,4,4,0,0,0,0,0,4
+near,FGH,0,4,4,0,0,0,0,1,3
+near,FGH,1,4,4,0,0,0,0,1,3
+near,AQC,0,4,4,0,0,0,0,2,2
+near,AQC,1,4,4,0,0,0,0,2,2
+near,QMF,0,4,4,0,0,0,0,1,3
+near,QMF,1,4,4,0,0,0,0,1,3
+far,ABC,0,4,0,4,4,0,0,0,0
+far,ABC,1,4,1,3,0,0,0,0,2
+far,FGH,0,4,0,2,1,2,0,0,0
+far,FGH,1,4,1,3,0,0,0,0,3
+far,AQC,0,4,0,0,0,3,0,0,0
+far,AQC,1,4,1,3,0,0,0,1,2
+far,QMF,0,4,0,1,1,3,0,0,1
+far,QMF,1,4,0,4,0,0,0,0,2

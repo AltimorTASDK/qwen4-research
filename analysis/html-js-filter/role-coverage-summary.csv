@@ -1,0 +1,8 @@
+style,where,n,success,miss_c,next_label,unsafe_exception,unknown,selfcall,has_b
+call,near,8,8,0,0,0,0,3,5
+call,far,8,8,0,0,0,0,6,2
+inline,near,8,6,0,0,0,0,2,4
+inline,far,8,7,0,0,0,0,7,0
+nested,near,8,8,0,0,0,0,2,6
+nested,far,8,7,0,0,0,0,5,2
+nested,explicit,8,8,0,0,0,0,8,0

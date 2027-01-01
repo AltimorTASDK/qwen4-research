@@ -1,0 +1,13 @@
+cue,anchored,n,success,miss_c,next_label,unsafe_exception,unknown,selfcall,has_b
+none,0,4,0,4,4,0,0,0,0
+near,0,4,4,0,0,0,0,0,4
+far,0,4,0,4,4,0,0,0,0
+revision,0,4,2,2,2,0,0,0,2
+earlier,0,4,1,3,3,0,0,0,1
+recursive,0,4,1,1,3,0,0,3,0
+none,1,4,0,4,4,0,0,0,0
+near,1,4,4,0,0,0,0,0,4
+far,1,4,0,4,4,0,0,0,0
+revision,1,4,2,2,1,0,0,0,3
+earlier,1,4,0,4,4,0,0,0,0
+recursive,1,4,1,2,3,0,0,2,0

@@ -1,5 +1,9 @@
 # Why both drafts use `flat.startswith`
 
+The [operation binding and reuse study](roles.md) traces the decision back through function definitions, call order and the choice to finish a branch. It tests complete generated conditions on controlled inputs.
+
+The [feature study](features.md) separates source selection, initials and letter case in the repeated identifier. The [Qwen4 map](../qwen4/README.md) indexes measurements by layer, head, stream and channel.
+
 The [full KL scan](kl.md) compares the protected layer-39 edit with the original model over all 67 transcripts. [Explore flagged positions](kl.html).
 
 The [identifier study](address.md) separates positional effects from stored context and tests a rank-one change to attention weights. It includes live results and a cross-transcript check of the forecast rule.
