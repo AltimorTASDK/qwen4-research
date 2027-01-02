@@ -1,0 +1,10 @@
+run,n,different,mae,maximum
+clean,32,0,0.0,0.0
+restore_target,32,21,0.12890625,0.25
+identity_target,32,0,0.0,0.0
+restore_tail,32,22,0.1328125,0.25
+identity_tail,32,0,0.0,0.0
+restore_all,32,0,0.0,0.0
+identity_all,32,0,0.0,0.0
+identity_early,32,0,0.0,0.0
+clean2,32,0,0.0,0.0

@@ -1,0 +1,11 @@
+panel,mode,baseline,n,different,mae,maximum
+aligned,tail,clean,16,0,0.0,0.0
+aligned,first3,clean,16,0,0.0,0.0
+aligned,last,clean,16,0,0.0,0.0
+aligned,clean2,clean,16,0,0.0,0.0
+aligned,strict2,strict,16,0,0.0,0.0
+far,tail,clean,16,16,0.53125,1.875
+far,first3,clean,16,15,0.53125,1.125
+far,last,clean,16,15,0.6015625,1.5
+far,clean2,clean,16,13,0.7421875,2.875
+far,strict2,strict,16,15,0.703125,1.25

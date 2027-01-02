@@ -1,5 +1,7 @@
 # Why both drafts use `flat.startswith`
 
+The [proposal interference study](proposal.md) traces the old wording on line 1290 through the indentation before `if` and the last-layer choice between the helper and the regex.
+
 The [operation binding and reuse study](roles.md) traces the decision back through function definitions, call order and the choice to finish a branch. It tests complete generated conditions on controlled inputs.
 
 The [feature study](features.md) separates source selection, initials and letter case in the repeated identifier. The [Qwen4 map](../qwen4/README.md) indexes measurements by layer, head, stream and channel.

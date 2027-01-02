@@ -6,6 +6,8 @@ This is about the [draft on lines 1509–1511](../../transcripts/base/terminal-b
 
 ## Which plan was superseded?
 
+The [synthetic follow-up](proposal.md) isolates the contribution of A's last content word, tests which positions carry it forward and separates name selection from the later decision to end the branch.
+
 [Line 1290](../../transcripts/base/terminal-bench-4.1/html-js-filter/trajectory.txt#L1290) contains a diagnosis followed by three proposals. I kept the diagnosis, including the `0;url=` example, fixed unless indicated. Token positions are zero-based, half-open.
 
 | Label | Tokens | Proposed operation |

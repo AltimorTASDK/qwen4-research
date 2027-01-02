@@ -8,8 +8,8 @@ This index covers measured parts of Qwen4-35B-A3B in the [NVFP4 checkpoint](http
 |---|---|
 | 16–18 | Repetition, carryover through the residual mixer |
 | 22–27 | Whole-check cues, operation and call order, prefix test, name prediction |
-| 31–35 | Competing proposals and identifier reads |
-| 39 | Name and letter-case signals, last-layer query edit |
+| 31–35 | Competing proposals, earlier labels and contextual keys |
+| 39 | Name and letter-case signals, opposing queries, last-layer query edit |
 | MTP | Conditional lookahead, source addresses, spelling and case |
 
 Use [lookup.py](lookup.py) from this folder. It reads the [index](index.tsv) with just the Python standard library. Add filters together to narrow a result.
@@ -33,7 +33,7 @@ The default lists IDs by layer. A filtered query gives one claim per entry. A fe
 - Four residual streams of width 2,048 feed learned mixers. A stream tag marks a measured branch or write path. Roles can change with position and layer.
 - For routed MoE entries, `E` identifies an expert and `C` indexes its 512 intermediate units before down projection. See [operation binding and reuse](../html-js-filter/roles.md) for the distinction between a cue response and a causal effect on a name.
 - Layers 3, 7, …, 39 use sparse attention (QSA). Query heads 0–7 share KV0 and 8–15 share KV1. Each head has 256 dimensions. Q and K rotate pairs `j,j+32` for `j < 32`.
-- Other layers use Gated DeltaNet. Head numbers refer to the 32 value heads of width 128. Heads `2j` and `2j+1` share Q/K head `j`.
+- Other layers use Gated DeltaNet. Head numbers refer to the 32 value heads of width 128. Heads `2j` and `2j+1` share Q/K head `j`. The [proposal study](../html-js-filter/proposal.md) traces an earlier label through recurrent inputs just before a shared name prefix.
 - MTP is a separate auxiliary block with the QSA head layout. Row `i` combines the backbone through `i` with the next embedding and predicts token `i+2`.
 - `delta` is the normalized, gated recurrent write before output projection. `V` is a shared value before attention weighting. `gated` is one query head after weighting and gating, before projection. Searching a head includes its shared V entries. `QK` addresses selection. `moe`, `mlp-in`, `out` and `mix` label the feed-forward write, mixed input, residual output and stream mixing respectively.
 

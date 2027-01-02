@@ -1,0 +1,15 @@
+variant,metric,n,avg,pos,neg,lo,hi
+generic,free,8,1.140625,7,1,-0.25,2.125
+generic,gdn_restored,8,0.21875,8,0,0.0625,0.625
+generic,heads_restored,8,0.3125,6,1,-0.0625,0.6875
+generic,both_restored,8,0.0,4,3,-0.375,0.25
+generic,heads_effect,8,0.828125,7,1,-0.25,1.4375
+generic,heads_after_gdn,8,0.21875,8,0,0.0625,0.4375
+generic,interaction,8,0.609375,7,1,-0.4375,1.25
+other,free,8,0.765625,6,1,-0.75,2.0
+other,gdn_restored,8,-0.03125,4,4,-0.9375,0.375
+other,heads_restored,8,0.09375,5,3,-0.5,0.75
+other,both_restored,8,-0.0546875,4,4,-0.6875,0.3125
+other,heads_effect,8,0.671875,7,1,-0.3125,1.625
+other,heads_after_gdn,8,0.0234375,3,3,-0.25,0.25
+other,interaction,8,0.6484375,7,1,-0.0625,1.375
